@@ -1,0 +1,118 @@
+{
+  "mode": "stored result tables only",
+  "source_mode": "retained archive only",
+  "coverage": {
+    "S7": {
+      "volumes": 3,
+      "archive_bytes": 65522577,
+      "members": 6784,
+      "table_hash_matches": 5120,
+      "receipt_matches": 1664,
+      "anchor_matches": 0,
+      "unit_matches": 159744,
+      "each_arm_units": 79872,
+      "bootstrap_matches": 10000,
+      "bootstrap_CI": [
+        -211.2755408653846,
+        -87.22706330128206
+      ],
+      "delta": -196.68970352564065,
+      "curves_match": 32,
+      "arms": {
+        "G0": {
+          "H090": 7000,
+          "read": 8603.878705929486,
+          "INF": 280,
+          "ceiling_pass": 6138
+        },
+        "G2a": {
+          "H090": 6000,
+          "read": 8407.189002403846,
+          "INF": 180,
+          "ceiling_pass": 6138
+        }
+      },
+      "common_failures": [
+        [
+          21,
+          "TCG"
+        ],
+        [
+          49,
+          "GAG"
+        ]
+      ],
+      "common_failure_INF_units_per_arm": 78
+    },
+    "S8": {
+      "volumes": 15,
+      "archive_bytes": 66295255,
+      "members": 8448,
+      "table_hash_matches": 5120,
+      "receipt_matches": 1664,
+      "anchor_matches": 1664,
+      "unit_matches": 159744,
+      "each_arm_units": 79872,
+      "bootstrap_matches": 10000,
+      "bootstrap_CI": [
+        -212.87810496794873,
+        -88.87970753205128
+      ],
+      "delta": -197.85406650641016,
+      "curves_match": 32,
+      "arms": {
+        "G0": {
+          "H090": 7000,
+          "read": 8602.776943108975,
+          "INF": 336,
+          "ceiling_pass": 6132
+        },
+        "G2a": {
+          "H090": 6000,
+          "read": 8404.922876602564,
+          "INF": 247,
+          "ceiling_pass": 6132
+        }
+      },
+      "common_failures": [
+        [
+          28,
+          "TGA"
+        ],
+        [
+          39,
+          "CGT"
+        ],
+        [
+          45,
+          "CTC"
+        ],
+        [
+          59,
+          "GAG"
+        ]
+      ],
+      "common_failure_INF_units_per_arm": 156
+    }
+  },
+  "rank_peeling": {
+    "S1_REPRESENTATIVES": 6,
+    "S7": 2,
+    "S8": 16
+  },
+  "pmf": [
+    "RSD",
+    "RB1",
+    "G0",
+    "GLOBAL_G1",
+    "G2a",
+    "G2b",
+    "LOCAL_G1",
+    "LOCAL_G2"
+  ],
+  "analytical_models": {
+    "iid_coverage_rows": 8,
+    "residual_grid_rows": 68
+  },
+  "status": "PASS"
+}

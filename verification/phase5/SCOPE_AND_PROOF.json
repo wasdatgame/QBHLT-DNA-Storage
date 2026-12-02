@@ -1,0 +1,3114 @@
+{
+  "status": "PASS",
+  "key": "RB1/G0/B r02/t01 public",
+  "compiled": {
+    "loader_stdout_sha256": "684203aa0410730895db78b8f769394b1b8806a65e3f79b150387efe27cccbc3",
+    "byte_equal_stdout": true,
+    "binary_sha256": "e96d1a9ca6758f9796d11970187d7e9fcfa29f9020c0e783ff1a81bf3542e20e",
+    "existing_binary_sha256": "7f343b9fa2917253f1a0331888da0099d17b83b600101168aca816ffc82ae29c"
+  },
+  "seed_derivation": "SHA-256 sampling label first four big-endian bytes",
+  "outputs": {
+    "unit_matches": 96,
+    "raw_matches": 96,
+    "consensus_matches": 96,
+    "other_byte_matches": 298,
+    "metadata_or_other_byte_differences": [
+      "clustered/summary_all.csv",
+      "local/decode_results_all.csv",
+      "samples/ACAA/manifest.csv",
+      "samples/ACAC/manifest.csv",
+      "samples/ACAT/manifest.csv",
+      "samples/ACGA/manifest.csv",
+      "samples/ACGC/manifest.csv",
+      "samples/ACGT/manifest.csv",
+      "samples/ACTA/manifest.csv",
+      "samples/ACTC/manifest.csv",
+      "samples/ACTT/manifest.csv",
+      "samples/AGAA/manifest.csv",
+      "samples/AGAC/manifest.csv",
+      "samples/AGAT/manifest.csv",
+      "samples/AGCA/manifest.csv",
+      "samples/AGCC/manifest.csv",
+      "samples/AGCT/manifest.csv",
+      "samples/AGTA/manifest.csv",
+      "samples/AGTC/manifest.csv",
+      "samples/AGTT/manifest.csv",
+      "samples/ATCA/manifest.csv",
+      "samples/ATCC/manifest.csv",
+      "samples/ATCT/manifest.csv",
+      "samples/ATGA/manifest.csv",
+      "samples/ATGC/manifest.csv",
+      "samples/ATGT/manifest.csv",
+      "samples/CACA/manifest.csv",
+      "samples/CACC/manifest.csv",
+      "samples/CACT/manifest.csv",
+      "samples/CAGA/manifest.csv",
+      "samples/CAGC/manifest.csv",
+      "samples/CAGT/manifest.csv",
+      "samples/CATA/manifest.csv",
+      "samples/CATC/manifest.csv",
+      "samples/CATT/manifest.csv",
+      "samples/CGAA/manifest.csv",
+      "samples/CGAC/manifest.csv",
+      "samples/CGAT/manifest.csv",
+      "samples/CGTA/manifest.csv",
+      "samples/CGTC/manifest.csv",
+      "samples/CGTT/manifest.csv",
+      "samples/CTAA/manifest.csv",
+      "samples/CTAC/manifest.csv",
+      "samples/CTAT/manifest.csv",
+      "samples/CTCA/manifest.csv",
+      "samples/CTCC/manifest.csv",
+      "samples/CTCT/manifest.csv",
+      "samples/CTGA/manifest.csv",
+      "samples/CTGC/manifest.csv",
+      "samples/CTGT/manifest.csv",
+      "samples/GACA/manifest.csv",
+      "samples/GACC/manifest.csv",
+      "samples/GACT/manifest.csv",
+      "samples/GAGA/manifest.csv",
+      "samples/GAGC/manifest.csv",
+      "samples/GAGT/manifest.csv",
+      "samples/GATA/manifest.csv",
+      "samples/GATC/manifest.csv",
+      "samples/GATT/manifest.csv",
+      "samples/GCAA/manifest.csv",
+      "samples/GCAC/manifest.csv",
+      "samples/GCAT/manifest.csv",
+      "samples/GCTA/manifest.csv",
+      "samples/GCTC/manifest.csv",
+      "samples/GCTT/manifest.csv",
+      "samples/GTAA/manifest.csv",
+      "samples/GTAC/manifest.csv",
+      "samples/GTAT/manifest.csv",
+      "samples/GTCA/manifest.csv",
+      "samples/GTCC/manifest.csv",
+      "samples/GTCT/manifest.csv",
+      "samples/GTGA/manifest.csv",
+      "samples/GTGC/manifest.csv",
+      "samples/GTGT/manifest.csv",
+      "samples/TACA/manifest.csv",
+      "samples/TACC/manifest.csv",
+      "samples/TACT/manifest.csv",
+      "samples/TAGA/manifest.csv",
+      "samples/TAGC/manifest.csv",
+      "samples/TAGT/manifest.csv",
+      "samples/TCAA/manifest.csv",
+      "samples/TCAC/manifest.csv",
+      "samples/TCAT/manifest.csv",
+      "samples/TCGA/manifest.csv",
+      "samples/TCGC/manifest.csv",
+      "samples/TCGT/manifest.csv",
+      "samples/TCTA/manifest.csv",
+      "samples/TCTC/manifest.csv",
+      "samples/TCTT/manifest.csv",
+      "samples/TGAA/manifest.csv",
+      "samples/TGAC/manifest.csv",
+      "samples/TGAT/manifest.csv",
+      "samples/TGCA/manifest.csv",
+      "samples/TGCC/manifest.csv",
+      "samples/TGCT/manifest.csv",
+      "samples/TGTA/manifest.csv",
+      "samples/TGTC/manifest.csv",
+      "samples/TGTT/manifest.csv",
+      "samples/manifest_all.csv"
+    ],
+    "H090": 6000,
+    "read": 8281.25,
+    "curves": [
+      3,
+      13,
+      33,
+      56,
+      74,
+      82,
+      90,
+      94,
+      94,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95
+    ],
+    "all_comparisons": [
+      {
+        "relative": "ceiling/ceiling.csv",
+        "expected": "8521b006591c809b53b5e18d4ebfcc84d827c077e80febae0d9e207e5860b66a",
+        "actual": "8521b006591c809b53b5e18d4ebfcc84d827c077e80febae0d9e207e5860b66a",
+        "bytes": 3690,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/ACAA.txt",
+        "expected": "d92f44cba28326c8e53c11481f9c54c0148f6e5c0cdfcda7950e661e648ed9c9",
+        "actual": "d92f44cba28326c8e53c11481f9c54c0148f6e5c0cdfcda7950e661e648ed9c9",
+        "bytes": 73777,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/ACAC.txt",
+        "expected": "9b17b89b66d834973ce49d2a315e3d534286013fb5116f86a10c82103006639a",
+        "actual": "9b17b89b66d834973ce49d2a315e3d534286013fb5116f86a10c82103006639a",
+        "bytes": 72523,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/ACAT.txt",
+        "expected": "ffdeb84d2bdcb6b48fd85c99701f9cdf5fe99df944d200e8ee3969eaf64e4d34",
+        "actual": "ffdeb84d2bdcb6b48fd85c99701f9cdf5fe99df944d200e8ee3969eaf64e4d34",
+        "bytes": 73359,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/ACGA.txt",
+        "expected": "2cacf1269b032e9e3ef278371eb56db843052de34b54d372acf014340f616122",
+        "actual": "2cacf1269b032e9e3ef278371eb56db843052de34b54d372acf014340f616122",
+        "bytes": 75658,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/ACGC.txt",
+        "expected": "200322c898d73cd425c85b6614e31cdfa9a4d33660a00177e563566db4994574",
+        "actual": "200322c898d73cd425c85b6614e31cdfa9a4d33660a00177e563566db4994574",
+        "bytes": 72523,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/ACGT.txt",
+        "expected": "076aa55bde6674c93e4c41a2ce390d5e11382a1b7cca989a65e5e14ae2d96855",
+        "actual": "076aa55bde6674c93e4c41a2ce390d5e11382a1b7cca989a65e5e14ae2d96855",
+        "bytes": 75449,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/ACTA.txt",
+        "expected": "d0a99e21d1ca5776a94cd2eec303175a19d6cad917177dec2bd709e856e7e4e5",
+        "actual": "d0a99e21d1ca5776a94cd2eec303175a19d6cad917177dec2bd709e856e7e4e5",
+        "bytes": 79420,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/ACTC.txt",
+        "expected": "1c03975fac959212ffc89bf6fddb7069e98fffdb9f9dd256f436949024257244",
+        "actual": "1c03975fac959212ffc89bf6fddb7069e98fffdb9f9dd256f436949024257244",
+        "bytes": 76912,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/ACTT.txt",
+        "expected": "cdaa35e7c3b5b2a31ab5b9f519e3edffaa2aabce7c5cf658e4008539a46b142a",
+        "actual": "cdaa35e7c3b5b2a31ab5b9f519e3edffaa2aabce7c5cf658e4008539a46b142a",
+        "bytes": 78793,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/AGAA.txt",
+        "expected": "ad0a223fe0933175a849ea308255bb8987bffe32b69d225da097de7ec81d283c",
+        "actual": "ad0a223fe0933175a849ea308255bb8987bffe32b69d225da097de7ec81d283c",
+        "bytes": 76285,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/AGAC.txt",
+        "expected": "89eec9c8bb7f29684a0c35be1e37d7eb5168ef04f119c88e402df44d481869f2",
+        "actual": "89eec9c8bb7f29684a0c35be1e37d7eb5168ef04f119c88e402df44d481869f2",
+        "bytes": 78584,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/AGAT.txt",
+        "expected": "8085972001079b7b3609900efaf2d411467c2fb8249b466c08d9c1aa67a5cc04",
+        "actual": "8085972001079b7b3609900efaf2d411467c2fb8249b466c08d9c1aa67a5cc04",
+        "bytes": 74822,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/AGCA.txt",
+        "expected": "def232fd1b2f46a6adc7c09790d50f53e6569759ac3d108cf37490959132a4a5",
+        "actual": "def232fd1b2f46a6adc7c09790d50f53e6569759ac3d108cf37490959132a4a5",
+        "bytes": 76494,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/AGCC.txt",
+        "expected": "43580674710eea4fc082d18d8deb522629d7afa38a3a7e1014ba813e39d73116",
+        "actual": "43580674710eea4fc082d18d8deb522629d7afa38a3a7e1014ba813e39d73116",
+        "bytes": 73359,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/AGCT.txt",
+        "expected": "f01269426ba69623c47a43fb8ad2ff52f1db52df8a55552d8c6890804663dfa0",
+        "actual": "f01269426ba69623c47a43fb8ad2ff52f1db52df8a55552d8c6890804663dfa0",
+        "bytes": 72732,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/AGTA.txt",
+        "expected": "c8d2c782e37830198bf2b4e9874c53213f18ec5fc611397fb35da10a21bd4f59",
+        "actual": "c8d2c782e37830198bf2b4e9874c53213f18ec5fc611397fb35da10a21bd4f59",
+        "bytes": 73150,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/AGTC.txt",
+        "expected": "1ac2473267dd020772045580ae1360ecc204037c75936ea4d7b7caeeb5add677",
+        "actual": "1ac2473267dd020772045580ae1360ecc204037c75936ea4d7b7caeeb5add677",
+        "bytes": 77957,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/AGTT.txt",
+        "expected": "78014c0f9cd2a99dc5a45d4b302007f0c3949dbbbe8ef4c9c536c4dc2bce08cb",
+        "actual": "78014c0f9cd2a99dc5a45d4b302007f0c3949dbbbe8ef4c9c536c4dc2bce08cb",
+        "bytes": 76703,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/ATCA.txt",
+        "expected": "87d953a7d776ade2419abfcf85ceb7d0daf5018a45bf5af96c0014f1f7196f7a",
+        "actual": "87d953a7d776ade2419abfcf85ceb7d0daf5018a45bf5af96c0014f1f7196f7a",
+        "bytes": 72732,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/ATCC.txt",
+        "expected": "584b4521e7d12867164aa599a896a65291e0c97c4c4bd9883213389561e9dd9c",
+        "actual": "584b4521e7d12867164aa599a896a65291e0c97c4c4bd9883213389561e9dd9c",
+        "bytes": 74404,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/ATCT.txt",
+        "expected": "1ca37f326c94cbd0b4b8753dc6ec16f087e9232a1836263ca9059e0c92943d4a",
+        "actual": "1ca37f326c94cbd0b4b8753dc6ec16f087e9232a1836263ca9059e0c92943d4a",
+        "bytes": 72941,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/ATGA.txt",
+        "expected": "779bfc5f135b4bedffdd817b4d4b6cd5c5601caac715c87c2a671a8a8a333d27",
+        "actual": "779bfc5f135b4bedffdd817b4d4b6cd5c5601caac715c87c2a671a8a8a333d27",
+        "bytes": 74613,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/ATGC.txt",
+        "expected": "00d99394683b5f67a9707490585f727871cbac00a593ee526a52f56437719f3a",
+        "actual": "00d99394683b5f67a9707490585f727871cbac00a593ee526a52f56437719f3a",
+        "bytes": 75867,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/ATGT.txt",
+        "expected": "6841c5a7bd6f608da17dc6f28db988ebb75f7f498f421c63b5a8fecafc8c06ad",
+        "actual": "6841c5a7bd6f608da17dc6f28db988ebb75f7f498f421c63b5a8fecafc8c06ad",
+        "bytes": 75449,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/CACA.txt",
+        "expected": "ff2ce3fb59716f5f8f8f9676b5a229dc95db98a826f2a11596bd7875bee33f07",
+        "actual": "ff2ce3fb59716f5f8f8f9676b5a229dc95db98a826f2a11596bd7875bee33f07",
+        "bytes": 74195,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/CACC.txt",
+        "expected": "c7bec69592587230155cb60c40a17fe023f0e33aaed791e99ede6d5cc1bb09db",
+        "actual": "c7bec69592587230155cb60c40a17fe023f0e33aaed791e99ede6d5cc1bb09db",
+        "bytes": 74613,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/CACT.txt",
+        "expected": "24c28d48b5714fef66d51d63c62a5ce9ddff1edd54e49a0556360eb34d49cc43",
+        "actual": "24c28d48b5714fef66d51d63c62a5ce9ddff1edd54e49a0556360eb34d49cc43",
+        "bytes": 80047,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/CAGA.txt",
+        "expected": "fbda5383fbdd420de8215faaf4753097622b98a66e197e6468853231f0961810",
+        "actual": "fbda5383fbdd420de8215faaf4753097622b98a66e197e6468853231f0961810",
+        "bytes": 72105,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/CAGC.txt",
+        "expected": "26b720a1974cc78b445c67562f8fd12e81fc3b0a20190bd4ab4672ce99139a05",
+        "actual": "26b720a1974cc78b445c67562f8fd12e81fc3b0a20190bd4ab4672ce99139a05",
+        "bytes": 76703,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/CAGT.txt",
+        "expected": "ce1a121ff824ed6c9adc24fd25e9da8058a1c09d873bcca0138cad0ca0b90651",
+        "actual": "ce1a121ff824ed6c9adc24fd25e9da8058a1c09d873bcca0138cad0ca0b90651",
+        "bytes": 75658,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/CATA.txt",
+        "expected": "df090d12330cccd4d29b68d7280bcf9c90fc3e26a7312db77dd074a5ba3e2219",
+        "actual": "df090d12330cccd4d29b68d7280bcf9c90fc3e26a7312db77dd074a5ba3e2219",
+        "bytes": 72314,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/CATC.txt",
+        "expected": "5ebc5cb1b2dac78ce6141624f6d8362f4113d107c9d5371a5627b5c76ad785a4",
+        "actual": "5ebc5cb1b2dac78ce6141624f6d8362f4113d107c9d5371a5627b5c76ad785a4",
+        "bytes": 69597,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/CATT.txt",
+        "expected": "eadb65c48f3c6c486fb2f7a7cc19bb84c313b9baed60c12c380460827028494c",
+        "actual": "eadb65c48f3c6c486fb2f7a7cc19bb84c313b9baed60c12c380460827028494c",
+        "bytes": 73986,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/CGAA.txt",
+        "expected": "eb51979cf82f865df88303a18fd441f716db2013f7a7cff4ac44bb4c236ae2b9",
+        "actual": "eb51979cf82f865df88303a18fd441f716db2013f7a7cff4ac44bb4c236ae2b9",
+        "bytes": 77121,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/CGAC.txt",
+        "expected": "f75b128685ca7f9484f622c48cf51bf60c3456018bb9c23b528ccf4809778168",
+        "actual": "f75b128685ca7f9484f622c48cf51bf60c3456018bb9c23b528ccf4809778168",
+        "bytes": 73359,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/CGAT.txt",
+        "expected": "362942eed7ea2a36d5ae88271577a8c5962c2e65a921b73085c126596252358e",
+        "actual": "362942eed7ea2a36d5ae88271577a8c5962c2e65a921b73085c126596252358e",
+        "bytes": 72941,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/CGTA.txt",
+        "expected": "2614d01957f2d27cc3ac58709d7fbc174efc06ae29244fc0d48796c946d196db",
+        "actual": "2614d01957f2d27cc3ac58709d7fbc174efc06ae29244fc0d48796c946d196db",
+        "bytes": 79629,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/CGTC.txt",
+        "expected": "050e01a511c16f4f72dc5060a6003ee5f571cfe8f82d3df145361186786f092c",
+        "actual": "050e01a511c16f4f72dc5060a6003ee5f571cfe8f82d3df145361186786f092c",
+        "bytes": 73986,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/CGTT.txt",
+        "expected": "9f4cc9aa2307b631ec67de038a346c8172f2af67717ad2b5b358e2d78b32d49e",
+        "actual": "9f4cc9aa2307b631ec67de038a346c8172f2af67717ad2b5b358e2d78b32d49e",
+        "bytes": 72314,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/CTAA.txt",
+        "expected": "7a887f793428209fbc4dd3869ff03a09b4a8f8ab0ac090f40244f8130b4fef70",
+        "actual": "7a887f793428209fbc4dd3869ff03a09b4a8f8ab0ac090f40244f8130b4fef70",
+        "bytes": 74613,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/CTAC.txt",
+        "expected": "57e34588e8d2d15fe2578ae1c9dc6746471f4a780fea160d427c1dd1ea66c164",
+        "actual": "57e34588e8d2d15fe2578ae1c9dc6746471f4a780fea160d427c1dd1ea66c164",
+        "bytes": 81092,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/CTAT.txt",
+        "expected": "a89a983c642315ca182d8bcc739bba9f788e347a717ab1b17a0ae1fa139e5434",
+        "actual": "a89a983c642315ca182d8bcc739bba9f788e347a717ab1b17a0ae1fa139e5434",
+        "bytes": 77330,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/CTCA.txt",
+        "expected": "70bcfccd044e102f452923e1f59edd2a1060ca2a9f2942084a13385e5720c496",
+        "actual": "70bcfccd044e102f452923e1f59edd2a1060ca2a9f2942084a13385e5720c496",
+        "bytes": 79420,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/CTCC.txt",
+        "expected": "2a42c706ba4073df814df74d4e256e24604c5618cc94ab0fc1942c8e00af8c3f",
+        "actual": "2a42c706ba4073df814df74d4e256e24604c5618cc94ab0fc1942c8e00af8c3f",
+        "bytes": 76494,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/CTCT.txt",
+        "expected": "b1a11a1bdb472300bd2288fd74b37ebcc90f423d9376b6dc328819cd28c74ac6",
+        "actual": "b1a11a1bdb472300bd2288fd74b37ebcc90f423d9376b6dc328819cd28c74ac6",
+        "bytes": 77748,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/CTGA.txt",
+        "expected": "b7630693c49eca01d9e6ff6764b0b16844a63e5ad5be094381fcf502d4d962c8",
+        "actual": "b7630693c49eca01d9e6ff6764b0b16844a63e5ad5be094381fcf502d4d962c8",
+        "bytes": 73150,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/CTGC.txt",
+        "expected": "9f010aad829f70cc3e4ec58c69695ea2c4dcff08201bf3904deaf1f2961c6bbb",
+        "actual": "9f010aad829f70cc3e4ec58c69695ea2c4dcff08201bf3904deaf1f2961c6bbb",
+        "bytes": 78166,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/CTGT.txt",
+        "expected": "b96c0b598c739d37b7be187db92fcac22c97175f8bec85bef97e4ee904d6a719",
+        "actual": "b96c0b598c739d37b7be187db92fcac22c97175f8bec85bef97e4ee904d6a719",
+        "bytes": 79420,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/GACA.txt",
+        "expected": "899ca3eeb6743a55f70012f6c14c51b2e30b24c952315668ac4b11cd0a6ff5a9",
+        "actual": "899ca3eeb6743a55f70012f6c14c51b2e30b24c952315668ac4b11cd0a6ff5a9",
+        "bytes": 68970,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/GACC.txt",
+        "expected": "7641ad9a90b69b4accedabe6a8748af98a1d9e74da605ea7994b941fe15c07ec",
+        "actual": "7641ad9a90b69b4accedabe6a8748af98a1d9e74da605ea7994b941fe15c07ec",
+        "bytes": 74404,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/GACT.txt",
+        "expected": "bf47a26fe3567f5fe2a225eba5710d54abbcec96bb3dc6d2db5f6eb55e03a8ab",
+        "actual": "bf47a26fe3567f5fe2a225eba5710d54abbcec96bb3dc6d2db5f6eb55e03a8ab",
+        "bytes": 78166,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/GAGA.txt",
+        "expected": "dae77b0b7519e04b007d675dd48f2f17e547a7046555f9c9061966c6d8a798b8",
+        "actual": "dae77b0b7519e04b007d675dd48f2f17e547a7046555f9c9061966c6d8a798b8",
+        "bytes": 74613,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/GAGC.txt",
+        "expected": "71f44db9490082464f4529038785b8f9475669a8252c55cbf97cf397c80c1f4b",
+        "actual": "71f44db9490082464f4529038785b8f9475669a8252c55cbf97cf397c80c1f4b",
+        "bytes": 71060,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/GAGT.txt",
+        "expected": "21709b1b49402d522f4b75d5ad3dfc5df8c5e7eddc9ac80d70ea88b56f2f8e40",
+        "actual": "21709b1b49402d522f4b75d5ad3dfc5df8c5e7eddc9ac80d70ea88b56f2f8e40",
+        "bytes": 75031,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/GATA.txt",
+        "expected": "8495971e20bee99f9c28cbb108c3838ee36ea754ee0c5bbca860898e40101fc9",
+        "actual": "8495971e20bee99f9c28cbb108c3838ee36ea754ee0c5bbca860898e40101fc9",
+        "bytes": 77539,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/GATC.txt",
+        "expected": "22ac108bcdfd4d819f3ab3fb15a6cca5450d3e5231ba52bf3e50e6525d71c305",
+        "actual": "22ac108bcdfd4d819f3ab3fb15a6cca5450d3e5231ba52bf3e50e6525d71c305",
+        "bytes": 81092,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/GATT.txt",
+        "expected": "9c5f9bbb73895a3bc00f4c321aa1a2edb0536b72e337ba9de4b4b70ede97ed85",
+        "actual": "9c5f9bbb73895a3bc00f4c321aa1a2edb0536b72e337ba9de4b4b70ede97ed85",
+        "bytes": 78166,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/GCAA.txt",
+        "expected": "e89aaa476b2fae553638441a39d89b942a5cedade76a0e26ed136062b10c54ff",
+        "actual": "e89aaa476b2fae553638441a39d89b942a5cedade76a0e26ed136062b10c54ff",
+        "bytes": 76076,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/GCAC.txt",
+        "expected": "d75894c80f096a114c970c854505561679a2e9285d404191b2445377615d53ff",
+        "actual": "d75894c80f096a114c970c854505561679a2e9285d404191b2445377615d53ff",
+        "bytes": 73986,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/GCAT.txt",
+        "expected": "51b7268f72dc5582a88d6d4cb030d28cf34cb94b899f45ef8bebd3b8864abe90",
+        "actual": "51b7268f72dc5582a88d6d4cb030d28cf34cb94b899f45ef8bebd3b8864abe90",
+        "bytes": 76703,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/GCTA.txt",
+        "expected": "d5502cb9ebb465cca455307c97f2425d97098cbec6f009c4813ece73f985b3e0",
+        "actual": "d5502cb9ebb465cca455307c97f2425d97098cbec6f009c4813ece73f985b3e0",
+        "bytes": 76912,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/GCTC.txt",
+        "expected": "5a43009966cd226860772b8c641b09ae041b88b62e214eb889413c1dfaca3ceb",
+        "actual": "5a43009966cd226860772b8c641b09ae041b88b62e214eb889413c1dfaca3ceb",
+        "bytes": 78584,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/GCTT.txt",
+        "expected": "39aa57f119d660911fe81b7eb9c6415efc1c91b9ada4fb90d7cbb8e6bff96af3",
+        "actual": "39aa57f119d660911fe81b7eb9c6415efc1c91b9ada4fb90d7cbb8e6bff96af3",
+        "bytes": 76494,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/GTAA.txt",
+        "expected": "021c6c3ff1bae9b2440f1b2b18c4f2e1e99a95c2a665611518f94577dfd375fe",
+        "actual": "021c6c3ff1bae9b2440f1b2b18c4f2e1e99a95c2a665611518f94577dfd375fe",
+        "bytes": 73777,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/GTAC.txt",
+        "expected": "b909c34f773a710692be997d72d79bc9df680dc57b7e123e53ca26e6b2b36883",
+        "actual": "b909c34f773a710692be997d72d79bc9df680dc57b7e123e53ca26e6b2b36883",
+        "bytes": 76076,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/GTAT.txt",
+        "expected": "99de13278136cf1cc8ba6ae2e07ea8024d9b60229f6ea5b5686e731e3a8c81b2",
+        "actual": "99de13278136cf1cc8ba6ae2e07ea8024d9b60229f6ea5b5686e731e3a8c81b2",
+        "bytes": 74195,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/GTCA.txt",
+        "expected": "e241262197e4d7d75d773d35407af6f97f2f650624f7c04f1b0159600b7b91e2",
+        "actual": "e241262197e4d7d75d773d35407af6f97f2f650624f7c04f1b0159600b7b91e2",
+        "bytes": 75240,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/GTCC.txt",
+        "expected": "b887b20f00957063fc8706fb963f6d20238639f8dc2797c3f30486052b7ca08a",
+        "actual": "b887b20f00957063fc8706fb963f6d20238639f8dc2797c3f30486052b7ca08a",
+        "bytes": 70015,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/GTCT.txt",
+        "expected": "1658a3c06917f2031011a28aef4296ff4ff74e639affba0d4286e6b6e87d2549",
+        "actual": "1658a3c06917f2031011a28aef4296ff4ff74e639affba0d4286e6b6e87d2549",
+        "bytes": 68970,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/GTGA.txt",
+        "expected": "2456e7da234ea87510e071dd13e8292c8c122d5b4f6e7b8a925fd64de988bcf8",
+        "actual": "2456e7da234ea87510e071dd13e8292c8c122d5b4f6e7b8a925fd64de988bcf8",
+        "bytes": 75240,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/GTGC.txt",
+        "expected": "43028a28c6182566c6388331f4357c18d5448e6151a3c7988ff3a3446c9375ac",
+        "actual": "43028a28c6182566c6388331f4357c18d5448e6151a3c7988ff3a3446c9375ac",
+        "bytes": 73150,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/GTGT.txt",
+        "expected": "42fff9b679369b2dc2cf4eaeda58de5a01defaa9bc5715e349eec747326345ee",
+        "actual": "42fff9b679369b2dc2cf4eaeda58de5a01defaa9bc5715e349eec747326345ee",
+        "bytes": 77121,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/TACA.txt",
+        "expected": "120e50c9602a6e6ede84de2a960d581fdc406ae6bb5ab4029df4ede1b09c46b2",
+        "actual": "120e50c9602a6e6ede84de2a960d581fdc406ae6bb5ab4029df4ede1b09c46b2",
+        "bytes": 75658,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/TACC.txt",
+        "expected": "f20f7e138e72c961eb09773868d0243ad7bc7c49e9add3f87bbc0046832d5de2",
+        "actual": "f20f7e138e72c961eb09773868d0243ad7bc7c49e9add3f87bbc0046832d5de2",
+        "bytes": 72941,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/TACT.txt",
+        "expected": "d28f07408450d6091912b96ffad56310d7f29e4acd9866cc5f3b990e00c9d96a",
+        "actual": "d28f07408450d6091912b96ffad56310d7f29e4acd9866cc5f3b990e00c9d96a",
+        "bytes": 73568,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/TAGA.txt",
+        "expected": "c8f63666882bba9f8facf80c905e417ae2509d4c9a5c98456178f2e94d7915f8",
+        "actual": "c8f63666882bba9f8facf80c905e417ae2509d4c9a5c98456178f2e94d7915f8",
+        "bytes": 74613,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/TAGC.txt",
+        "expected": "3af5b20cb0ec22f2cb0dc7d4c2e0e91ceaf1748f698b7266d4aa2b193a34275a",
+        "actual": "3af5b20cb0ec22f2cb0dc7d4c2e0e91ceaf1748f698b7266d4aa2b193a34275a",
+        "bytes": 75031,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/TAGT.txt",
+        "expected": "15570a5e6cb42ee285ce091131c68e05d63226a7bbfd3a7f7461668a8183c849",
+        "actual": "15570a5e6cb42ee285ce091131c68e05d63226a7bbfd3a7f7461668a8183c849",
+        "bytes": 72314,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/TCAA.txt",
+        "expected": "b65e188795818d8beda450acc2a6ff4e5970b2b17e80c74c0235d2735a3e0f9b",
+        "actual": "b65e188795818d8beda450acc2a6ff4e5970b2b17e80c74c0235d2735a3e0f9b",
+        "bytes": 76076,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/TCAC.txt",
+        "expected": "a952051b8523821091ffd1f83b295a7511dfcdc9422b36ffa5107609200f2397",
+        "actual": "a952051b8523821091ffd1f83b295a7511dfcdc9422b36ffa5107609200f2397",
+        "bytes": 69388,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/TCAT.txt",
+        "expected": "1e3845470ddaf7792c7a10a8555b7b997ab167cf6d02805d92188eeda9550331",
+        "actual": "1e3845470ddaf7792c7a10a8555b7b997ab167cf6d02805d92188eeda9550331",
+        "bytes": 74613,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/TCGA.txt",
+        "expected": "65ebabf8f772d54f65aa2017a60277e5931d95b7c461919008e380c4c1dcb5d6",
+        "actual": "65ebabf8f772d54f65aa2017a60277e5931d95b7c461919008e380c4c1dcb5d6",
+        "bytes": 72941,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/TCGC.txt",
+        "expected": "22ab11d42f6ed0fde7b50fdfa31188655cee6b9e81615b125feb771431c62021",
+        "actual": "22ab11d42f6ed0fde7b50fdfa31188655cee6b9e81615b125feb771431c62021",
+        "bytes": 76703,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/TCGT.txt",
+        "expected": "333a118b9703d1c37c82eb32edff41a148ec0df7012dfe7b2c323f7e85227afc",
+        "actual": "333a118b9703d1c37c82eb32edff41a148ec0df7012dfe7b2c323f7e85227afc",
+        "bytes": 81719,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/TCTA.txt",
+        "expected": "4d8353d5f3293a1c8472d871f987d5a23509bdbe6c1a77119fbece45763f3925",
+        "actual": "4d8353d5f3293a1c8472d871f987d5a23509bdbe6c1a77119fbece45763f3925",
+        "bytes": 72523,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/TCTC.txt",
+        "expected": "b480f29abd9bb608eb09b855183dcfaba44d47e4ead80c6ae2fe30aea6b33db4",
+        "actual": "b480f29abd9bb608eb09b855183dcfaba44d47e4ead80c6ae2fe30aea6b33db4",
+        "bytes": 71687,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/TCTT.txt",
+        "expected": "9b52f774aa23852e3f7f7906329f953678fdc1656d2830c2f0c67aa494626551",
+        "actual": "9b52f774aa23852e3f7f7906329f953678fdc1656d2830c2f0c67aa494626551",
+        "bytes": 75240,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/TGAA.txt",
+        "expected": "9f0a8ea81b70c807082125067221e521ebeffb95b0d12f1ad3e591bc1ff838c6",
+        "actual": "9f0a8ea81b70c807082125067221e521ebeffb95b0d12f1ad3e591bc1ff838c6",
+        "bytes": 77330,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/TGAC.txt",
+        "expected": "a0c9385372647b23513aa557b6be198a1790be32517d103d83a6181b3ee7d269",
+        "actual": "a0c9385372647b23513aa557b6be198a1790be32517d103d83a6181b3ee7d269",
+        "bytes": 78793,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/TGAT.txt",
+        "expected": "0c9410fff608ab0ce1f6e5c4b58c6f77e222252e87dc1c9f7fd31bb00bbb5681",
+        "actual": "0c9410fff608ab0ce1f6e5c4b58c6f77e222252e87dc1c9f7fd31bb00bbb5681",
+        "bytes": 73986,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/TGCA.txt",
+        "expected": "3567c95e12eef61b153a54a2f63c76933ad4f65b45f23aa7790cd4fd0d00fab9",
+        "actual": "3567c95e12eef61b153a54a2f63c76933ad4f65b45f23aa7790cd4fd0d00fab9",
+        "bytes": 72314,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/TGCC.txt",
+        "expected": "a23c35ad062e7dde93f45a9f7792a701514baae484ba9587c800609f76ecd0f7",
+        "actual": "a23c35ad062e7dde93f45a9f7792a701514baae484ba9587c800609f76ecd0f7",
+        "bytes": 78375,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/TGCT.txt",
+        "expected": "64c248999ad9ddf782f27d882743ea0d0339e65c4496f29565ca724205ed9d01",
+        "actual": "64c248999ad9ddf782f27d882743ea0d0339e65c4496f29565ca724205ed9d01",
+        "bytes": 75031,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/TGTA.txt",
+        "expected": "39d4077f659f52267f5a8e411c33d177e599cbeea5d49bcd261777cfa0f2ea4f",
+        "actual": "39d4077f659f52267f5a8e411c33d177e599cbeea5d49bcd261777cfa0f2ea4f",
+        "bytes": 80256,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/TGTC.txt",
+        "expected": "7b4b0e376bed86e6e29705097081852ae74ab98bcfe2cc3649d50f6e4cd145c8",
+        "actual": "7b4b0e376bed86e6e29705097081852ae74ab98bcfe2cc3649d50f6e4cd145c8",
+        "bytes": 70642,
+        "match": true
+      },
+      {
+        "relative": "ceiling/local_positive/TGTT.txt",
+        "expected": "28e8c23c39dad382cfb874ae7c6b346fdea3ac0349c878755275b5ae3aad8a19",
+        "actual": "28e8c23c39dad382cfb874ae7c6b346fdea3ac0349c878755275b5ae3aad8a19",
+        "bytes": 72523,
+        "match": true
+      },
+      {
+        "relative": "clustered/ACAA/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "10ac19f178f073348efeedd5ace4ccb9c2bb5ac1741c1d869f628b85dd9c1452",
+        "actual": "10ac19f178f073348efeedd5ace4ccb9c2bb5ac1741c1d869f628b85dd9c1452",
+        "bytes": 62282,
+        "match": true
+      },
+      {
+        "relative": "clustered/ACAC/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "4b3f5c5c987c5f98e95d573c3c3d1ca955b8457422ac0b6ff7f802a93f484cf5",
+        "actual": "4b3f5c5c987c5f98e95d573c3c3d1ca955b8457422ac0b6ff7f802a93f484cf5",
+        "bytes": 62491,
+        "match": true
+      },
+      {
+        "relative": "clustered/ACAT/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "c939a4abf1cf8e08c3c6131e26e6e134c3762ea9d8e3d5f94769ae1f8d5619de",
+        "actual": "c939a4abf1cf8e08c3c6131e26e6e134c3762ea9d8e3d5f94769ae1f8d5619de",
+        "bytes": 59565,
+        "match": true
+      },
+      {
+        "relative": "clustered/ACGA/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "069af4114f5d5c6f2c5f33dd33094a3bce94039fcfe69634826ded7c614812b7",
+        "actual": "069af4114f5d5c6f2c5f33dd33094a3bce94039fcfe69634826ded7c614812b7",
+        "bytes": 62700,
+        "match": true
+      },
+      {
+        "relative": "clustered/ACGC/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "a4fb3f738f536ad10d990b8faede709e9ba5dc491ca626798583a1bdc96b4e85",
+        "actual": "a4fb3f738f536ad10d990b8faede709e9ba5dc491ca626798583a1bdc96b4e85",
+        "bytes": 61655,
+        "match": true
+      },
+      {
+        "relative": "clustered/ACGT/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "e9ab08e2c1241868236f22928dd1266244ed20ff234053321f7744e4d01d3960",
+        "actual": "e9ab08e2c1241868236f22928dd1266244ed20ff234053321f7744e4d01d3960",
+        "bytes": 62282,
+        "match": true
+      },
+      {
+        "relative": "clustered/ACTA/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "feb3af02caaba57717f0023a96f385c823c2168eca28e7b7eb7b0180b755c367",
+        "actual": "feb3af02caaba57717f0023a96f385c823c2168eca28e7b7eb7b0180b755c367",
+        "bytes": 67925,
+        "match": true
+      },
+      {
+        "relative": "clustered/ACTC/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "ebbc8face296b3ff1a06c26ef4b7656f9ffddb667a0e4eac8fb6efae7cdc9db7",
+        "actual": "ebbc8face296b3ff1a06c26ef4b7656f9ffddb667a0e4eac8fb6efae7cdc9db7",
+        "bytes": 66462,
+        "match": true
+      },
+      {
+        "relative": "clustered/ACTT/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "46bdb27992fa3342ece83a10a6965a27fa9a12e073e3c2feaa44678a3c9f2f24",
+        "actual": "46bdb27992fa3342ece83a10a6965a27fa9a12e073e3c2feaa44678a3c9f2f24",
+        "bytes": 68343,
+        "match": true
+      },
+      {
+        "relative": "clustered/AGAA/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "c24aecc6f21f36acb33f4ff075eee734f79c2de77f9705c6db450092ad00dbdc",
+        "actual": "c24aecc6f21f36acb33f4ff075eee734f79c2de77f9705c6db450092ad00dbdc",
+        "bytes": 63118,
+        "match": true
+      },
+      {
+        "relative": "clustered/AGAC/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "3ea213976927cbb423b104316b842e3f8caeeada0436013e1b6140a14b49cbca",
+        "actual": "3ea213976927cbb423b104316b842e3f8caeeada0436013e1b6140a14b49cbca",
+        "bytes": 65208,
+        "match": true
+      },
+      {
+        "relative": "clustered/AGAT/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "76276a5c3764f51f709b3b0619d570a60dfb25324e09a65b08c0f27221731a1d",
+        "actual": "76276a5c3764f51f709b3b0619d570a60dfb25324e09a65b08c0f27221731a1d",
+        "bytes": 63954,
+        "match": true
+      },
+      {
+        "relative": "clustered/AGCA/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "2d45fe6aa3a7ce53f75f40c87aec7ab717a06faf1fc24073be8d2c0ba8d1af85",
+        "actual": "2d45fe6aa3a7ce53f75f40c87aec7ab717a06faf1fc24073be8d2c0ba8d1af85",
+        "bytes": 64581,
+        "match": true
+      },
+      {
+        "relative": "clustered/AGCC/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "24a187157438836949cb668d29a3367963014db6d0abe335e06cb5eabe342775",
+        "actual": "24a187157438836949cb668d29a3367963014db6d0abe335e06cb5eabe342775",
+        "bytes": 61446,
+        "match": true
+      },
+      {
+        "relative": "clustered/AGCT/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "288cadd70a4dfa244498cbed018748ee4ef4e7d0711a74ec666f30ae60fab95f",
+        "actual": "288cadd70a4dfa244498cbed018748ee4ef4e7d0711a74ec666f30ae60fab95f",
+        "bytes": 63118,
+        "match": true
+      },
+      {
+        "relative": "clustered/AGTA/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "f749e9b49a081dc1ff0d82589fcf8b40d3b55e044a26533657d54d2fe29c1d9a",
+        "actual": "f749e9b49a081dc1ff0d82589fcf8b40d3b55e044a26533657d54d2fe29c1d9a",
+        "bytes": 63954,
+        "match": true
+      },
+      {
+        "relative": "clustered/AGTC/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "ef34d5e50189fd4e2866cd2b11f217996b3b9ed2ec11eb66fd7c4651ce955fd1",
+        "actual": "ef34d5e50189fd4e2866cd2b11f217996b3b9ed2ec11eb66fd7c4651ce955fd1",
+        "bytes": 66253,
+        "match": true
+      },
+      {
+        "relative": "clustered/AGTT/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "fc79785c60f869e328c4af0349766049e2d862408277d2f5218d057a3b9bd983",
+        "actual": "fc79785c60f869e328c4af0349766049e2d862408277d2f5218d057a3b9bd983",
+        "bytes": 61446,
+        "match": true
+      },
+      {
+        "relative": "clustered/ATCA/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "de13ead9b813c8c5060f1a2e4bdd2cb04fd7436b7b7d6ed1f63c9c82962dfba7",
+        "actual": "de13ead9b813c8c5060f1a2e4bdd2cb04fd7436b7b7d6ed1f63c9c82962dfba7",
+        "bytes": 62700,
+        "match": true
+      },
+      {
+        "relative": "clustered/ATCC/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "c877f06785b23fdfe215228c3b01c76d1a809cd90fca97946771a8b1ff2edb96",
+        "actual": "c877f06785b23fdfe215228c3b01c76d1a809cd90fca97946771a8b1ff2edb96",
+        "bytes": 63745,
+        "match": true
+      },
+      {
+        "relative": "clustered/ATCT/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "e2efe21f670fccbd51b1fd05bceb198e36a9bf788f0871f8e1d6b246f77f5116",
+        "actual": "e2efe21f670fccbd51b1fd05bceb198e36a9bf788f0871f8e1d6b246f77f5116",
+        "bytes": 61446,
+        "match": true
+      },
+      {
+        "relative": "clustered/ATGA/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "1dfc79775d8e97d3b5a66d888501f803fbaaac8cd427b796512cf9680737e594",
+        "actual": "1dfc79775d8e97d3b5a66d888501f803fbaaac8cd427b796512cf9680737e594",
+        "bytes": 64999,
+        "match": true
+      },
+      {
+        "relative": "clustered/ATGC/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "54ec93d6ad53ccb1f60a56d862e7bf044b7ed84d031cc94deb7576e8cad9b4af",
+        "actual": "54ec93d6ad53ccb1f60a56d862e7bf044b7ed84d031cc94deb7576e8cad9b4af",
+        "bytes": 62282,
+        "match": true
+      },
+      {
+        "relative": "clustered/ATGT/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "adee492b5bf026f7fe64ca0a1798f55cd5b2cb60a163e5c4e311989b0e918a67",
+        "actual": "adee492b5bf026f7fe64ca0a1798f55cd5b2cb60a163e5c4e311989b0e918a67",
+        "bytes": 66253,
+        "match": true
+      },
+      {
+        "relative": "clustered/CACA/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "2ed3b3f14dcef7b8deac30bf3585d1f1afee65422c5f03b680de061fb8d00466",
+        "actual": "2ed3b3f14dcef7b8deac30bf3585d1f1afee65422c5f03b680de061fb8d00466",
+        "bytes": 62073,
+        "match": true
+      },
+      {
+        "relative": "clustered/CACC/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "3660acd69edf396030f74d00361986b66dcddae17dcec5d7ad15d4a30282864d",
+        "actual": "3660acd69edf396030f74d00361986b66dcddae17dcec5d7ad15d4a30282864d",
+        "bytes": 64163,
+        "match": true
+      },
+      {
+        "relative": "clustered/CACT/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "01a0d8c05669d29838a7edcbbd7283130fbc57a7c0507378dff91cde3f471e77",
+        "actual": "01a0d8c05669d29838a7edcbbd7283130fbc57a7c0507378dff91cde3f471e77",
+        "bytes": 67298,
+        "match": true
+      },
+      {
+        "relative": "clustered/CAGA/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "96611e1517de8127f56862e8c432708730e02d8f7d8b92a3fd25072fc14a15ef",
+        "actual": "96611e1517de8127f56862e8c432708730e02d8f7d8b92a3fd25072fc14a15ef",
+        "bytes": 61864,
+        "match": true
+      },
+      {
+        "relative": "clustered/CAGC/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "af844c5ab4145a41fd5aee479ca99b69bd7f728d8229bd5b5fb1913e1e38acd2",
+        "actual": "af844c5ab4145a41fd5aee479ca99b69bd7f728d8229bd5b5fb1913e1e38acd2",
+        "bytes": 66880,
+        "match": true
+      },
+      {
+        "relative": "clustered/CAGT/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "148d80348d6a2a19e79817719c715813c678fc0dc0510f71925f2712a4b4f396",
+        "actual": "148d80348d6a2a19e79817719c715813c678fc0dc0510f71925f2712a4b4f396",
+        "bytes": 64581,
+        "match": true
+      },
+      {
+        "relative": "clustered/CATA/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "2c5877ed56148ea810a8223e72eb7b4091807ac506854ebb09e4eb7619ff792c",
+        "actual": "2c5877ed56148ea810a8223e72eb7b4091807ac506854ebb09e4eb7619ff792c",
+        "bytes": 61028,
+        "match": true
+      },
+      {
+        "relative": "clustered/CATC/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "73cd8237cc78a93e2aa577fdd9781b1dba0be352a2fb1394c8424e4475fc035f",
+        "actual": "73cd8237cc78a93e2aa577fdd9781b1dba0be352a2fb1394c8424e4475fc035f",
+        "bytes": 58311,
+        "match": true
+      },
+      {
+        "relative": "clustered/CATT/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "585c053727346c942aaf7ef1d976daad9cb551f9faacdaed89807f39332dc0e5",
+        "actual": "585c053727346c942aaf7ef1d976daad9cb551f9faacdaed89807f39332dc0e5",
+        "bytes": 62491,
+        "match": true
+      },
+      {
+        "relative": "clustered/CGAA/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "a5fcb0d91d163250674f5404724fb6feb9f7e52ee3c7eba548d79f1105ae9ba5",
+        "actual": "a5fcb0d91d163250674f5404724fb6feb9f7e52ee3c7eba548d79f1105ae9ba5",
+        "bytes": 67507,
+        "match": true
+      },
+      {
+        "relative": "clustered/CGAC/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "5e452fa3d4317cf74677e4773ea5428f202823b2980238998187fc6f8d9adf93",
+        "actual": "5e452fa3d4317cf74677e4773ea5428f202823b2980238998187fc6f8d9adf93",
+        "bytes": 61655,
+        "match": true
+      },
+      {
+        "relative": "clustered/CGAT/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "75c5c8e35bf99604d6a54ba79b0f50aa5b204d5b2a9257c20c985d669b392e5e",
+        "actual": "75c5c8e35bf99604d6a54ba79b0f50aa5b204d5b2a9257c20c985d669b392e5e",
+        "bytes": 60819,
+        "match": true
+      },
+      {
+        "relative": "clustered/CGTA/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "21cd1aa74f2b6253d41379599719232c5920616c1d6291230d0cee98b6aeb0cc",
+        "actual": "21cd1aa74f2b6253d41379599719232c5920616c1d6291230d0cee98b6aeb0cc",
+        "bytes": 66880,
+        "match": true
+      },
+      {
+        "relative": "clustered/CGTC/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "40dd8924d2bf834b9f6de5f5d1a650748948d32fd9ecb71f83da704e618ea75c",
+        "actual": "40dd8924d2bf834b9f6de5f5d1a650748948d32fd9ecb71f83da704e618ea75c",
+        "bytes": 65626,
+        "match": true
+      },
+      {
+        "relative": "clustered/CGTT/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "7b79e0499087ac105d36c1dab1a0c76f6430a35e19c2103eac93b013a4318235",
+        "actual": "7b79e0499087ac105d36c1dab1a0c76f6430a35e19c2103eac93b013a4318235",
+        "bytes": 62491,
+        "match": true
+      },
+      {
+        "relative": "clustered/CTAA/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "8110cd5ce7d98d83f8b679ade148241d7f617fbe13775335b29ea5c3a51e4ba8",
+        "actual": "8110cd5ce7d98d83f8b679ade148241d7f617fbe13775335b29ea5c3a51e4ba8",
+        "bytes": 64581,
+        "match": true
+      },
+      {
+        "relative": "clustered/CTAC/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "f78c825ee5aef0ccbcc7690e6c9a932b43a2ebd56f0cbbf32ddd4dd789e75439",
+        "actual": "f78c825ee5aef0ccbcc7690e6c9a932b43a2ebd56f0cbbf32ddd4dd789e75439",
+        "bytes": 67298,
+        "match": true
+      },
+      {
+        "relative": "clustered/CTAT/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "d5daeb57d450387dc806086335a0caeebf3562a40f97d890899ffc9268425e8b",
+        "actual": "d5daeb57d450387dc806086335a0caeebf3562a40f97d890899ffc9268425e8b",
+        "bytes": 66671,
+        "match": true
+      },
+      {
+        "relative": "clustered/CTCA/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "5530f5817b74f7710d9a8087a1a5eef1bcf84b1ea9990d557be255c9a02186cf",
+        "actual": "5530f5817b74f7710d9a8087a1a5eef1bcf84b1ea9990d557be255c9a02186cf",
+        "bytes": 68343,
+        "match": true
+      },
+      {
+        "relative": "clustered/CTCC/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "e3335a090bfa4b57b6b02238b18cd89612320aa13cba95c9c5a7add0003a946f",
+        "actual": "e3335a090bfa4b57b6b02238b18cd89612320aa13cba95c9c5a7add0003a946f",
+        "bytes": 66462,
+        "match": true
+      },
+      {
+        "relative": "clustered/CTCT/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "b255a094999dab0817a675d44248f08c228bca5cd8ce75fe74ca98b7909046e0",
+        "actual": "b255a094999dab0817a675d44248f08c228bca5cd8ce75fe74ca98b7909046e0",
+        "bytes": 65417,
+        "match": true
+      },
+      {
+        "relative": "clustered/CTGA/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "acf4e68158dc5e5a67e76cbbc0671afe8b61175d4a61936c6de00692e1aaf97d",
+        "actual": "acf4e68158dc5e5a67e76cbbc0671afe8b61175d4a61936c6de00692e1aaf97d",
+        "bytes": 62700,
+        "match": true
+      },
+      {
+        "relative": "clustered/CTGC/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "1e2ec6682c4b37d8db9c381d9c7a8b88962e730bc37e24fa9b575cab553596a0",
+        "actual": "1e2ec6682c4b37d8db9c381d9c7a8b88962e730bc37e24fa9b575cab553596a0",
+        "bytes": 65626,
+        "match": true
+      },
+      {
+        "relative": "clustered/CTGT/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "bc75fb9ab4a6529d7f66512f18c9d79f7fd2311a464dec38320bcf4c32ee9ade",
+        "actual": "bc75fb9ab4a6529d7f66512f18c9d79f7fd2311a464dec38320bcf4c32ee9ade",
+        "bytes": 65208,
+        "match": true
+      },
+      {
+        "relative": "clustered/GACA/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "32b26f33389d4c4428ff89fba859bafd25e533775f10965f6c5394019fe10985",
+        "actual": "32b26f33389d4c4428ff89fba859bafd25e533775f10965f6c5394019fe10985",
+        "bytes": 60401,
+        "match": true
+      },
+      {
+        "relative": "clustered/GACC/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "9bd11d40b3fa2bdc5cfd1ad214cb4d0a1a9dae400875e4685828baf704b08f7f",
+        "actual": "9bd11d40b3fa2bdc5cfd1ad214cb4d0a1a9dae400875e4685828baf704b08f7f",
+        "bytes": 63954,
+        "match": true
+      },
+      {
+        "relative": "clustered/GACT/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "e7d39933f299a55f06346fc11283f6f8d9279f54e2eacff50475f7af1a85f212",
+        "actual": "e7d39933f299a55f06346fc11283f6f8d9279f54e2eacff50475f7af1a85f212",
+        "bytes": 65626,
+        "match": true
+      },
+      {
+        "relative": "clustered/GAGA/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "c964643f560522f0698ae2512469731461cd382fed81ffc737038eddca4c3873",
+        "actual": "c964643f560522f0698ae2512469731461cd382fed81ffc737038eddca4c3873",
+        "bytes": 64163,
+        "match": true
+      },
+      {
+        "relative": "clustered/GAGC/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "5793a7a598c9acacd9a27b3359fe5bc19fc5601cf3abd96856c3d2c543a2b147",
+        "actual": "5793a7a598c9acacd9a27b3359fe5bc19fc5601cf3abd96856c3d2c543a2b147",
+        "bytes": 59983,
+        "match": true
+      },
+      {
+        "relative": "clustered/GAGT/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "44f4ab89b71c0d3812298d96354b37a9b007a3c820542ca847b4d5b6f18384fc",
+        "actual": "44f4ab89b71c0d3812298d96354b37a9b007a3c820542ca847b4d5b6f18384fc",
+        "bytes": 63954,
+        "match": true
+      },
+      {
+        "relative": "clustered/GATA/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "32d71920d75246f82236c27415d45e29c9397a2d54190683a88724b73c74c0d4",
+        "actual": "32d71920d75246f82236c27415d45e29c9397a2d54190683a88724b73c74c0d4",
+        "bytes": 66462,
+        "match": true
+      },
+      {
+        "relative": "clustered/GATC/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "2131bb0da722a26570f2cffa97377396e1b26edfeeb92c7439b81f9dd3eac7cb",
+        "actual": "2131bb0da722a26570f2cffa97377396e1b26edfeeb92c7439b81f9dd3eac7cb",
+        "bytes": 68761,
+        "match": true
+      },
+      {
+        "relative": "clustered/GATT/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "39e93c4fe95a2489e4b0ae52ade47e2905c9ff504076f1454ea95cb48097c37e",
+        "actual": "39e93c4fe95a2489e4b0ae52ade47e2905c9ff504076f1454ea95cb48097c37e",
+        "bytes": 65417,
+        "match": true
+      },
+      {
+        "relative": "clustered/GCAA/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "45d7188c6bb06d997d3f947097a3132923cd637693740b4639f8ff44ea2b21e9",
+        "actual": "45d7188c6bb06d997d3f947097a3132923cd637693740b4639f8ff44ea2b21e9",
+        "bytes": 62909,
+        "match": true
+      },
+      {
+        "relative": "clustered/GCAC/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "63b863a249713eece1742dca01b003021f73ce6f82d3c72a9eb198d60736e297",
+        "actual": "63b863a249713eece1742dca01b003021f73ce6f82d3c72a9eb198d60736e297",
+        "bytes": 63536,
+        "match": true
+      },
+      {
+        "relative": "clustered/GCAT/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "a55c44770d0d3a7324fc1c9e64f4a31b7dd48e7730d1f3314d4ffe31312dd2a7",
+        "actual": "a55c44770d0d3a7324fc1c9e64f4a31b7dd48e7730d1f3314d4ffe31312dd2a7",
+        "bytes": 63954,
+        "match": true
+      },
+      {
+        "relative": "clustered/GCTA/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "b88055886c5a74d46411d6c4502dc1976bea8c68a02f1fb3e1a1023302a6fd5c",
+        "actual": "b88055886c5a74d46411d6c4502dc1976bea8c68a02f1fb3e1a1023302a6fd5c",
+        "bytes": 64581,
+        "match": true
+      },
+      {
+        "relative": "clustered/GCTC/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "adc2e2e886b0e1ad9d7914e31fdb1bec3c1472a650a165879aa03bc7fd3b740a",
+        "actual": "adc2e2e886b0e1ad9d7914e31fdb1bec3c1472a650a165879aa03bc7fd3b740a",
+        "bytes": 65626,
+        "match": true
+      },
+      {
+        "relative": "clustered/GCTT/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "1f2beab4dcb40d35ac8f349305e6ebbfd824d340fca00ad47c42cc4dfccf88ed",
+        "actual": "1f2beab4dcb40d35ac8f349305e6ebbfd824d340fca00ad47c42cc4dfccf88ed",
+        "bytes": 64581,
+        "match": true
+      },
+      {
+        "relative": "clustered/GTAA/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "e7f967e0132b1053299fcb2a281bb875d766daf9d1b43264540be977114ab3dc",
+        "actual": "e7f967e0132b1053299fcb2a281bb875d766daf9d1b43264540be977114ab3dc",
+        "bytes": 60610,
+        "match": true
+      },
+      {
+        "relative": "clustered/GTAC/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "59dc92a64bc38c6e8a7887a04573ed29597bcf6f12a7f9793cad109f31537bb2",
+        "actual": "59dc92a64bc38c6e8a7887a04573ed29597bcf6f12a7f9793cad109f31537bb2",
+        "bytes": 62282,
+        "match": true
+      },
+      {
+        "relative": "clustered/GTAT/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "c4d840eb8e944fdba9d324eeb1f7e4a5591bb24e0757c0b5086d9b79528aaf5b",
+        "actual": "c4d840eb8e944fdba9d324eeb1f7e4a5591bb24e0757c0b5086d9b79528aaf5b",
+        "bytes": 61028,
+        "match": true
+      },
+      {
+        "relative": "clustered/GTCA/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "c2a12992c6e042f3286026ba92dadcc0766e7590636a77f98b9d271662fc08c7",
+        "actual": "c2a12992c6e042f3286026ba92dadcc0766e7590636a77f98b9d271662fc08c7",
+        "bytes": 61864,
+        "match": true
+      },
+      {
+        "relative": "clustered/GTCC/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "3ad90266f472aec2b517136d8f00b31df6b65c27b7af7d42793b6e92dd4504c0",
+        "actual": "3ad90266f472aec2b517136d8f00b31df6b65c27b7af7d42793b6e92dd4504c0",
+        "bytes": 59565,
+        "match": true
+      },
+      {
+        "relative": "clustered/GTCT/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "3dcb8f14ff0235cd18428ff1ae88f4dcf290af875bb3ad19e6b2f1da917ed94e",
+        "actual": "3dcb8f14ff0235cd18428ff1ae88f4dcf290af875bb3ad19e6b2f1da917ed94e",
+        "bytes": 57684,
+        "match": true
+      },
+      {
+        "relative": "clustered/GTGA/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "b7fd8fe6cc5a16c3e339b635c15e37caef95c921c5ed4363ef252ce99cf727f1",
+        "actual": "b7fd8fe6cc5a16c3e339b635c15e37caef95c921c5ed4363ef252ce99cf727f1",
+        "bytes": 63327,
+        "match": true
+      },
+      {
+        "relative": "clustered/GTGC/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "b5b16506a96589d81fadd6046c19b0e846686d57d0d7ae31aba48458ae2a7616",
+        "actual": "b5b16506a96589d81fadd6046c19b0e846686d57d0d7ae31aba48458ae2a7616",
+        "bytes": 61864,
+        "match": true
+      },
+      {
+        "relative": "clustered/GTGT/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "75801fcc27ba46f264d7e259b2c90a5bd3926acf1bb9c6716b24037331721a52",
+        "actual": "75801fcc27ba46f264d7e259b2c90a5bd3926acf1bb9c6716b24037331721a52",
+        "bytes": 64999,
+        "match": true
+      },
+      {
+        "relative": "clustered/TACA/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "540438759500ba9137d2018f04e5d8abe2b1c9bd5febea41745624039363ec6a",
+        "actual": "540438759500ba9137d2018f04e5d8abe2b1c9bd5febea41745624039363ec6a",
+        "bytes": 62491,
+        "match": true
+      },
+      {
+        "relative": "clustered/TACC/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "caa7b70cbfe529b47c36f3e63af22ad1001521e6568247aa372b5799ed73259d",
+        "actual": "caa7b70cbfe529b47c36f3e63af22ad1001521e6568247aa372b5799ed73259d",
+        "bytes": 61237,
+        "match": true
+      },
+      {
+        "relative": "clustered/TACT/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "b2ad044057dbc77757782247e548d810c9ec0b2bf1c083a7c6edbec86d0c9d9e",
+        "actual": "b2ad044057dbc77757782247e548d810c9ec0b2bf1c083a7c6edbec86d0c9d9e",
+        "bytes": 62282,
+        "match": true
+      },
+      {
+        "relative": "clustered/TAGA/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "415044f3945da423e978aae078aca9808c3af568039f9225a72458e8a2470676",
+        "actual": "415044f3945da423e978aae078aca9808c3af568039f9225a72458e8a2470676",
+        "bytes": 62282,
+        "match": true
+      },
+      {
+        "relative": "clustered/TAGC/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "514aa3fc054578e8c18f3a2a61479ae388a153928b2a78edfc0bd7a7da8d8ee2",
+        "actual": "514aa3fc054578e8c18f3a2a61479ae388a153928b2a78edfc0bd7a7da8d8ee2",
+        "bytes": 62909,
+        "match": true
+      },
+      {
+        "relative": "clustered/TAGT/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "46a1349383b9fce69250e69729c212f67a43361195cb2c6163b3cb5d0c3e6386",
+        "actual": "46a1349383b9fce69250e69729c212f67a43361195cb2c6163b3cb5d0c3e6386",
+        "bytes": 60192,
+        "match": true
+      },
+      {
+        "relative": "clustered/TCAA/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "f3b8a4d6c8f71c7e9c3c30d455f1c3c21af6f1d63af4cdfd83b6a9bfec48efa2",
+        "actual": "f3b8a4d6c8f71c7e9c3c30d455f1c3c21af6f1d63af4cdfd83b6a9bfec48efa2",
+        "bytes": 62073,
+        "match": true
+      },
+      {
+        "relative": "clustered/TCAC/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "03218eb0fbcd5310bd7d00e473f66ea0567f39292f8054221407bd1c46314fbe",
+        "actual": "03218eb0fbcd5310bd7d00e473f66ea0567f39292f8054221407bd1c46314fbe",
+        "bytes": 58729,
+        "match": true
+      },
+      {
+        "relative": "clustered/TCAT/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "071b9339fd230adbe132ce45f933322c0be4eab76837743f172991d76bff4ef9",
+        "actual": "071b9339fd230adbe132ce45f933322c0be4eab76837743f172991d76bff4ef9",
+        "bytes": 64163,
+        "match": true
+      },
+      {
+        "relative": "clustered/TCGA/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "bfff7ae86d72325ff6876bf753d781b8d9c4eae8a3a5304619554e5ff1a14269",
+        "actual": "bfff7ae86d72325ff6876bf753d781b8d9c4eae8a3a5304619554e5ff1a14269",
+        "bytes": 59147,
+        "match": true
+      },
+      {
+        "relative": "clustered/TCGC/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "549e76995dea06f391f15bc7f69982a3190b042b53cf068ed7b5861c3f9d8041",
+        "actual": "549e76995dea06f391f15bc7f69982a3190b042b53cf068ed7b5861c3f9d8041",
+        "bytes": 63118,
+        "match": true
+      },
+      {
+        "relative": "clustered/TCGT/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "f56391314a4cac1a6fce547e5c194b4e914070b9a80ecc9e4b27dc16d5f5ac05",
+        "actual": "f56391314a4cac1a6fce547e5c194b4e914070b9a80ecc9e4b27dc16d5f5ac05",
+        "bytes": 71060,
+        "match": true
+      },
+      {
+        "relative": "clustered/TCTA/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "a1c2fcada46efcc13c93b9540b1ce4a34666d1df3e9a6de1648cd11801d7e5e0",
+        "actual": "a1c2fcada46efcc13c93b9540b1ce4a34666d1df3e9a6de1648cd11801d7e5e0",
+        "bytes": 60401,
+        "match": true
+      },
+      {
+        "relative": "clustered/TCTC/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "3c665bebd95e6802717d77bab6cf8dbe0133933534dd421a8ca8dd9cd121f51c",
+        "actual": "3c665bebd95e6802717d77bab6cf8dbe0133933534dd421a8ca8dd9cd121f51c",
+        "bytes": 62073,
+        "match": true
+      },
+      {
+        "relative": "clustered/TCTT/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "f641ef974f0b8ee6ef5e4b9a78ea79718ff33267b22dc4b2117d3ec762a0f376",
+        "actual": "f641ef974f0b8ee6ef5e4b9a78ea79718ff33267b22dc4b2117d3ec762a0f376",
+        "bytes": 63536,
+        "match": true
+      },
+      {
+        "relative": "clustered/TGAA/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "3d89b9db4fd0fec21fb8d6025129370af04fad8ae1370023da874614382c7b1a",
+        "actual": "3d89b9db4fd0fec21fb8d6025129370af04fad8ae1370023da874614382c7b1a",
+        "bytes": 66880,
+        "match": true
+      },
+      {
+        "relative": "clustered/TGAC/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "941f53cd68a1a827f85bccf5b9fbe6588025d0db61c0c7f2b6cfad88e444d5cb",
+        "actual": "941f53cd68a1a827f85bccf5b9fbe6588025d0db61c0c7f2b6cfad88e444d5cb",
+        "bytes": 65208,
+        "match": true
+      },
+      {
+        "relative": "clustered/TGAT/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "772d5e260a13e17cda134339a510bcdfb0b2b55ef90504e97ea0ca4041b1a8be",
+        "actual": "772d5e260a13e17cda134339a510bcdfb0b2b55ef90504e97ea0ca4041b1a8be",
+        "bytes": 62491,
+        "match": true
+      },
+      {
+        "relative": "clustered/TGCA/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "af07a58263d41ab747cbf891e61cf76cab016bb027e8b0dbf8af5c4c2f539216",
+        "actual": "af07a58263d41ab747cbf891e61cf76cab016bb027e8b0dbf8af5c4c2f539216",
+        "bytes": 61237,
+        "match": true
+      },
+      {
+        "relative": "clustered/TGCC/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "5b71a8fc48ee391f52c3d46f798448c25414f450b566fd0a1ac4423c190c4141",
+        "actual": "5b71a8fc48ee391f52c3d46f798448c25414f450b566fd0a1ac4423c190c4141",
+        "bytes": 68552,
+        "match": true
+      },
+      {
+        "relative": "clustered/TGCT/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "7036650cbdf8656b0fb6d869934fe2dfc0dc7dee0667b9f662e9368fc7a78e52",
+        "actual": "7036650cbdf8656b0fb6d869934fe2dfc0dc7dee0667b9f662e9368fc7a78e52",
+        "bytes": 61028,
+        "match": true
+      },
+      {
+        "relative": "clustered/TGTA/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "421e7c9af1c79231a544df6e938956f3551fe21c624c9cdb4d873837f1af7d61",
+        "actual": "421e7c9af1c79231a544df6e938956f3551fe21c624c9cdb4d873837f1af7d61",
+        "bytes": 66044,
+        "match": true
+      },
+      {
+        "relative": "clustered/TGTC/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "0c29f23a0953776aaac7045f46df770b23b49a8899da3697f5b897b335aaddd7",
+        "actual": "0c29f23a0953776aaac7045f46df770b23b49a8899da3697f5b897b335aaddd7",
+        "bytes": 59147,
+        "match": true
+      },
+      {
+        "relative": "clustered/TGTT/sampling_5000/sample_001_crc_passed_consensus.txt",
+        "expected": "465e30df1a1c3921fec8f8f2f42fdde2a8252a82d87469b1c79476cc535d30b1",
+        "actual": "465e30df1a1c3921fec8f8f2f42fdde2a8252a82d87469b1c79476cc535d30b1",
+        "bytes": 61237,
+        "match": true
+      },
+      {
+        "relative": "clustered/summary_all.csv",
+        "expected": "98d1230d81698f680cfbba216a4cf6fd690163e708ef100a458dd81ee5062b2b",
+        "actual": "2d738549875659adb1a0d9e95fdbc860e2cbca9cc0a98b341ccff337ee535f72",
+        "bytes": 29317,
+        "match": false
+      },
+      {
+        "relative": "fallback/fallback_decoding_results.csv",
+        "expected": "18a399c75bdc1972ac320e6b070cb391b11c848cecf42796853311f42e5955b6",
+        "actual": "18a399c75bdc1972ac320e6b070cb391b11c848cecf42796853311f42e5955b6",
+        "bytes": 1584,
+        "match": true
+      },
+      {
+        "relative": "fallback/fallback_per_trial.csv",
+        "expected": "32f8201b335ad06389c49c4f69c1d3bbfff6a2c143728a73b7b5d886651bf4b0",
+        "actual": "32f8201b335ad06389c49c4f69c1d3bbfff6a2c143728a73b7b5d886651bf4b0",
+        "bytes": 90720,
+        "match": true
+      },
+      {
+        "relative": "fallback/folder_bias_summary.csv",
+        "expected": "69362e0a41091bb5dd31da30b37a78ea39162e4c901a51ed79953ed2876e11d6",
+        "actual": "69362e0a41091bb5dd31da30b37a78ea39162e4c901a51ed79953ed2876e11d6",
+        "bytes": 19647,
+        "match": true
+      },
+      {
+        "relative": "fallback/oligo_abundance_profile.csv",
+        "expected": "61ff6009f2f19c98f392b89906e0a62a956ded0486b7938b290dca61e5d1faa7",
+        "actual": "61ff6009f2f19c98f392b89906e0a62a956ded0486b7938b290dca61e5d1faa7",
+        "bytes": 14313752,
+        "match": true
+      },
+      {
+        "relative": "local/decode_results_all.csv",
+        "expected": "488becd6e7e4ab7be5fe2a616432078eaa69f20f55693f3bee4c78d6ec93a309",
+        "actual": "302096487a2d4ffc78b9cc2799546f29fb4433c4bec287ba68d188a15c2099a7",
+        "bytes": 16915,
+        "match": false
+      },
+      {
+        "relative": "local/success_rate_by_barcode_depth.csv",
+        "expected": "f97a210d303be7b54af8cfc17b42818e0cde6a134360f6a9e4ac62ad3b642ee4",
+        "actual": "f97a210d303be7b54af8cfc17b42818e0cde6a134360f6a9e4ac62ad3b642ee4",
+        "bytes": 3864,
+        "match": true
+      },
+      {
+        "relative": "local/success_rate_by_depth.csv",
+        "expected": "4ce746957e7edd3748243e42d6d93e304a303669392c892f73a9d2236d21b241",
+        "actual": "4ce746957e7edd3748243e42d6d93e304a303669392c892f73a9d2236d21b241",
+        "bytes": 171,
+        "match": true
+      },
+      {
+        "relative": "r02_t01.csv",
+        "expected": "2c33ae1e33edf9582f2ab308e1146a135e8775eb72bd5f29c34ac9c9c0d5d5a4",
+        "actual": "2c33ae1e33edf9582f2ab308e1146a135e8775eb72bd5f29c34ac9c9c0d5d5a4",
+        "bytes": 10674607,
+        "match": true
+      },
+      {
+        "relative": "samples/ACAA/manifest.csv",
+        "expected": "d12b8799b6cdba1b9edd4d591891f662581ee7722daf774522e6ca343edde568",
+        "actual": "aaa6bb5e85ed6f55cba109c65be7c1cfe683b5770d7d1f3452840f9c3e88c46c",
+        "bytes": 721,
+        "match": false
+      },
+      {
+        "relative": "samples/ACAA/sampling_5000/sample_001.txt",
+        "expected": "55dea7354008993a18d4ed82496e5c2616f341880bd0d3b1b37df6fefc365c50",
+        "actual": "55dea7354008993a18d4ed82496e5c2616f341880bd0d3b1b37df6fefc365c50",
+        "bytes": 1044133,
+        "match": true
+      },
+      {
+        "relative": "samples/ACAC/manifest.csv",
+        "expected": "0a9134acce7676501a802fa3c9fbe2f8e1160d9cb66214bfdd42927bb601e5bf",
+        "actual": "c50d9ceb10a8f2162d8ed43b7f9e3c44e10172f0755c7cf191c073f11ddd8662",
+        "bytes": 736,
+        "match": false
+      },
+      {
+        "relative": "samples/ACAC/sampling_5000/sample_001.txt",
+        "expected": "4d418760123c228e9be51a3d1d43c99400ff425a31687c14bd27879c3d98f747",
+        "actual": "4d418760123c228e9be51a3d1d43c99400ff425a31687c14bd27879c3d98f747",
+        "bytes": 1044100,
+        "match": true
+      },
+      {
+        "relative": "samples/ACAT/manifest.csv",
+        "expected": "a1b44c88729800dc78ff948da1a529f8278a3c054540cd88bef417d8c44eb4e6",
+        "actual": "738140fa7e7c8fd4f25ddd34651abaa40f65c373645ab278603bff5ff0ed9894",
+        "bytes": 737,
+        "match": false
+      },
+      {
+        "relative": "samples/ACAT/sampling_5000/sample_001.txt",
+        "expected": "459bd68cecde9d74789909adcd53e8b94431b6efd43558078bb2d9520ec4914d",
+        "actual": "459bd68cecde9d74789909adcd53e8b94431b6efd43558078bb2d9520ec4914d",
+        "bytes": 1044070,
+        "match": true
+      },
+      {
+        "relative": "samples/ACGA/manifest.csv",
+        "expected": "2e4f0a00dc638759782856aca29eb51d11d2fd280fe7935a0089241a362fa872",
+        "actual": "bd476e153d363465241326904c57a40d7354fe6252b9d77ab1f27a2f8b62c562",
+        "bytes": 734,
+        "match": false
+      },
+      {
+        "relative": "samples/ACGA/sampling_5000/sample_001.txt",
+        "expected": "40ae1f8a17c489a41aa9282abe10d2017a59a0fb392fa06e7ad0e5f45f223f5f",
+        "actual": "40ae1f8a17c489a41aa9282abe10d2017a59a0fb392fa06e7ad0e5f45f223f5f",
+        "bytes": 1044113,
+        "match": true
+      },
+      {
+        "relative": "samples/ACGC/manifest.csv",
+        "expected": "c026f9415f6a6df826738736143feeff646472f73150bdd8051f39ea2e586107",
+        "actual": "d7335e01362c2063a0af28710c22b92abb3cbe330a9c4d82571e2a3fa7228450",
+        "bytes": 734,
+        "match": false
+      },
+      {
+        "relative": "samples/ACGC/sampling_5000/sample_001.txt",
+        "expected": "adb15ecaa665375b4e408b468e1ed47b22e7e5fbf2cf08d009b2afdb9ac8c01c",
+        "actual": "adb15ecaa665375b4e408b468e1ed47b22e7e5fbf2cf08d009b2afdb9ac8c01c",
+        "bytes": 1044113,
+        "match": true
+      },
+      {
+        "relative": "samples/ACGT/manifest.csv",
+        "expected": "55da99d66af3f5024f775fb54eeeb0ade996e9ab463ac18dc0c1b62eba4acf45",
+        "actual": "8349e171dd33af8548cbdcc6f9ef5332bd7b039520f517ec7568a16b11c8ac4f",
+        "bytes": 721,
+        "match": false
+      },
+      {
+        "relative": "samples/ACGT/sampling_5000/sample_001.txt",
+        "expected": "0ad419f0db126b9e0dc47b93037e8642b11a9610bbda76dd761f5cbf7ccb67ee",
+        "actual": "0ad419f0db126b9e0dc47b93037e8642b11a9610bbda76dd761f5cbf7ccb67ee",
+        "bytes": 1044091,
+        "match": true
+      },
+      {
+        "relative": "samples/ACTA/manifest.csv",
+        "expected": "56b3254633da4d670d5404f95f15b048a90c16eb201f09d3c11c21e898f42035",
+        "actual": "01f5799d0866c8b92e50d8a2f613370f3131aae2af8aea02fe90c7620df4948d",
+        "bytes": 734,
+        "match": false
+      },
+      {
+        "relative": "samples/ACTA/sampling_5000/sample_001.txt",
+        "expected": "deda6def01bf9dda197c4c8dbb4658f688d37720e76c0f772b9ffb11f0a3c433",
+        "actual": "deda6def01bf9dda197c4c8dbb4658f688d37720e76c0f772b9ffb11f0a3c433",
+        "bytes": 1044068,
+        "match": true
+      },
+      {
+        "relative": "samples/ACTC/manifest.csv",
+        "expected": "29456e81e9f1c534474d07efbb60ad1b74b9c7ed1d71c7e92650450a26c52981",
+        "actual": "4726fdb7e8a9179bf2d9a8b5a02942de1be48c0ae15b7a182dff76fb2792f54d",
+        "bytes": 733,
+        "match": false
+      },
+      {
+        "relative": "samples/ACTC/sampling_5000/sample_001.txt",
+        "expected": "0cde9dc1a2b19e2ab50828742cb5abcaa0a61c3dce8bbaf3f5cd56f968a5cb03",
+        "actual": "0cde9dc1a2b19e2ab50828742cb5abcaa0a61c3dce8bbaf3f5cd56f968a5cb03",
+        "bytes": 1044089,
+        "match": true
+      },
+      {
+        "relative": "samples/ACTT/manifest.csv",
+        "expected": "9776c2eabafa2f5bf6d17cad87642487a08bdeed2ceee38846f71f86a1ccf673",
+        "actual": "d5fb5c90a35d1d68969563e46f75e0f2e9b6aa7b3cf95026c3cf737180ac7f13",
+        "bytes": 734,
+        "match": false
+      },
+      {
+        "relative": "samples/ACTT/sampling_5000/sample_001.txt",
+        "expected": "71fa40d6bfd58634b6f2f67d753614422f956af0213548ac46dd1ad9584c418d",
+        "actual": "71fa40d6bfd58634b6f2f67d753614422f956af0213548ac46dd1ad9584c418d",
+        "bytes": 1044161,
+        "match": true
+      },
+      {
+        "relative": "samples/AGAA/manifest.csv",
+        "expected": "506b802d7a83131b3482ed8a1579b873604dada312bae2c344c7d2548b19a082",
+        "actual": "630cf01ec6f4d59fe04b76d1d07b47ce55ae05a544ba0b9f676721f1b228e970",
+        "bytes": 732,
+        "match": false
+      },
+      {
+        "relative": "samples/AGAA/sampling_5000/sample_001.txt",
+        "expected": "7e5e9a7303b165072ffafe32c1a0fac25ea46189289c2fd46eb9cdfbdbd88f99",
+        "actual": "7e5e9a7303b165072ffafe32c1a0fac25ea46189289c2fd46eb9cdfbdbd88f99",
+        "bytes": 1044162,
+        "match": true
+      },
+      {
+        "relative": "samples/AGAC/manifest.csv",
+        "expected": "747a393b0f01cca5c2472f9887217b1922769248dccf91974381162d26771e3d",
+        "actual": "a62beb274bbc4e2a7b07502c56790da0282e00a9d016823b82503b2fa9f3e8fb",
+        "bytes": 734,
+        "match": false
+      },
+      {
+        "relative": "samples/AGAC/sampling_5000/sample_001.txt",
+        "expected": "26ddc99a593f709bd800321e1c02216f35efabc280827eb51b854ae1133799f8",
+        "actual": "26ddc99a593f709bd800321e1c02216f35efabc280827eb51b854ae1133799f8",
+        "bytes": 1044155,
+        "match": true
+      },
+      {
+        "relative": "samples/AGAT/manifest.csv",
+        "expected": "198a6b92b61c7997c0c22f8b471da2a45005727c6bb2b450fa75dc7f5657c848",
+        "actual": "0bed217a71620a7c7a5e1dd0652de94a83b061c95d6885da807b485b2a83157b",
+        "bytes": 733,
+        "match": false
+      },
+      {
+        "relative": "samples/AGAT/sampling_5000/sample_001.txt",
+        "expected": "1926b9c2999519fc8b3f97540fa6b9d957c7e9d50f645403976fba172c639f7c",
+        "actual": "1926b9c2999519fc8b3f97540fa6b9d957c7e9d50f645403976fba172c639f7c",
+        "bytes": 1044181,
+        "match": true
+      },
+      {
+        "relative": "samples/AGCA/manifest.csv",
+        "expected": "d88a11b8ed40c51706eef033f9795b162ea0fadb60e284d6bbe2ecac33c83df2",
+        "actual": "eb29ac42640bbce529e20f0e0f048e60f743e1ffcd852f29e091301f993c4138",
+        "bytes": 731,
+        "match": false
+      },
+      {
+        "relative": "samples/AGCA/sampling_5000/sample_001.txt",
+        "expected": "14df4fcffe53f719c8b8a8b1e2406e55e3d41f67deb76e867d8eb25965657f47",
+        "actual": "14df4fcffe53f719c8b8a8b1e2406e55e3d41f67deb76e867d8eb25965657f47",
+        "bytes": 1044101,
+        "match": true
+      },
+      {
+        "relative": "samples/AGCC/manifest.csv",
+        "expected": "4868c0df7b92da83fa2e6ed31b7227188ba936a205adad59b2fd46b251acaed3",
+        "actual": "5dcf7d631a576156ee1fe4937dfb72dd21f484707fce23cd0e94569b4c358b97",
+        "bytes": 723,
+        "match": false
+      },
+      {
+        "relative": "samples/AGCC/sampling_5000/sample_001.txt",
+        "expected": "c2a0fc69ef5a31c239728b49506c15eb036f2ba8cd29c97d7812d3db4eca019c",
+        "actual": "c2a0fc69ef5a31c239728b49506c15eb036f2ba8cd29c97d7812d3db4eca019c",
+        "bytes": 1044154,
+        "match": true
+      },
+      {
+        "relative": "samples/AGCT/manifest.csv",
+        "expected": "5caa2686344045b5349d6e662a6a1464f0aff85bbbe260dfb5fff919f458c62d",
+        "actual": "2594a5aa4a0666f8485b40e99314f6ffd0ccdde216af31a0c3714694257d950a",
+        "bytes": 720,
+        "match": false
+      },
+      {
+        "relative": "samples/AGCT/sampling_5000/sample_001.txt",
+        "expected": "6d60ffcee9fc360d783b1b3a0748e696d1cedd5df0b09af0d2c7d5479dc8935b",
+        "actual": "6d60ffcee9fc360d783b1b3a0748e696d1cedd5df0b09af0d2c7d5479dc8935b",
+        "bytes": 1044189,
+        "match": true
+      },
+      {
+        "relative": "samples/AGTA/manifest.csv",
+        "expected": "c1e8cfb93b390daabce8623ad0e68407f7e12cd4f75e4c5386d5a54f35e663de",
+        "actual": "a639bdb606e614aa148993e51eff2885f473d5ecde896f400337a7ab7ce90da7",
+        "bytes": 734,
+        "match": false
+      },
+      {
+        "relative": "samples/AGTA/sampling_5000/sample_001.txt",
+        "expected": "d445c9811a62de163d41629a4dab21c2c0e3e66137846778f9ea589d65d51b6a",
+        "actual": "d445c9811a62de163d41629a4dab21c2c0e3e66137846778f9ea589d65d51b6a",
+        "bytes": 1044103,
+        "match": true
+      },
+      {
+        "relative": "samples/AGTC/manifest.csv",
+        "expected": "467025f30ad64859c78e5dad9cf41df7a3a0ea1ac05df2a0f335f3e361a47167",
+        "actual": "2cc4657e2a277eb55cd64fe5458eb02e7b6b1971aa6679d1de6f1e238d002ba5",
+        "bytes": 733,
+        "match": false
+      },
+      {
+        "relative": "samples/AGTC/sampling_5000/sample_001.txt",
+        "expected": "ef656884d93a79b0037fd19ceda73063e19ec005c843e6f5a62ddad674687ce9",
+        "actual": "ef656884d93a79b0037fd19ceda73063e19ec005c843e6f5a62ddad674687ce9",
+        "bytes": 1044054,
+        "match": true
+      },
+      {
+        "relative": "samples/AGTT/manifest.csv",
+        "expected": "7adfb1c80ca3cc632bb73b1ef2c2c58eba7cd0b3ce6ef0ae13b50f36beb0a345",
+        "actual": "59ffeb0d4ed95c4158b89cf8792578708019569136b8aad20bb7f2ac13e6a6c8",
+        "bytes": 736,
+        "match": false
+      },
+      {
+        "relative": "samples/AGTT/sampling_5000/sample_001.txt",
+        "expected": "5d03514cfe62daa64276468230933856fe4ab0b3d130869a94cde9dbc1274ac1",
+        "actual": "5d03514cfe62daa64276468230933856fe4ab0b3d130869a94cde9dbc1274ac1",
+        "bytes": 1044093,
+        "match": true
+      },
+      {
+        "relative": "samples/ATCA/manifest.csv",
+        "expected": "d8819f8406d4fc6c9599bc69c4c3781fa0dad39ca6e6254c8e5b0d1dc3def17d",
+        "actual": "59fe91a6fac442c1c713d94b5e5cdd2ccd98090b1cb023e8238fae0bc72cea1a",
+        "bytes": 732,
+        "match": false
+      },
+      {
+        "relative": "samples/ATCA/sampling_5000/sample_001.txt",
+        "expected": "70611b6353ca77cf7307178fa9262b1bd1368f55542b8b904ef6a5c196fcd696",
+        "actual": "70611b6353ca77cf7307178fa9262b1bd1368f55542b8b904ef6a5c196fcd696",
+        "bytes": 1044110,
+        "match": true
+      },
+      {
+        "relative": "samples/ATCC/manifest.csv",
+        "expected": "d57dd5f912295e083c38ffe8de95742083789f1f9db0e3cef2d569c141a50aef",
+        "actual": "c7d6460ff63c8646b60029bc897353b51dd2a73dde76f115c87a670e497f47ae",
+        "bytes": 726,
+        "match": false
+      },
+      {
+        "relative": "samples/ATCC/sampling_5000/sample_001.txt",
+        "expected": "3cd039ddbbb9d3a15851328add18090d4407f59c3158521d31e0545411b66e24",
+        "actual": "3cd039ddbbb9d3a15851328add18090d4407f59c3158521d31e0545411b66e24",
+        "bytes": 1044048,
+        "match": true
+      },
+      {
+        "relative": "samples/ATCT/manifest.csv",
+        "expected": "a04580fc1e1845a3fd19f24dfb2a26e751a39acd870a71a94a5172143d2b2a6e",
+        "actual": "4436e8368f9d524369cc288154a35d928b597da3ca734ad912fc54d3dd3d4f21",
+        "bytes": 719,
+        "match": false
+      },
+      {
+        "relative": "samples/ATCT/sampling_5000/sample_001.txt",
+        "expected": "bba0e7f1f7a4c9fb422389e5ffa808b7276a77fdc8c9c02ddae9ea546fe42587",
+        "actual": "bba0e7f1f7a4c9fb422389e5ffa808b7276a77fdc8c9c02ddae9ea546fe42587",
+        "bytes": 1044201,
+        "match": true
+      },
+      {
+        "relative": "samples/ATGA/manifest.csv",
+        "expected": "029318cb122633b58c790ef46f6957110843c58e4b39611d4863d4f7a302a9ad",
+        "actual": "f26b3bbb430acc476c59f2dfe4c0e62a900eb95a118656efdf2d0c0d7b692746",
+        "bytes": 734,
+        "match": false
+      },
+      {
+        "relative": "samples/ATGA/sampling_5000/sample_001.txt",
+        "expected": "6bfd372f14de63b62ae867fb3c7f7545523c3f4b996327535d9c88dd39560bb5",
+        "actual": "6bfd372f14de63b62ae867fb3c7f7545523c3f4b996327535d9c88dd39560bb5",
+        "bytes": 1044167,
+        "match": true
+      },
+      {
+        "relative": "samples/ATGC/manifest.csv",
+        "expected": "d27a8617272627bf24ec37e247c9afbcc3e78d5ce1ed39f5dcef825c997f688b",
+        "actual": "b5b1cdbd54253ba3dc10be670d2a0287b24cd91bcd1cdeef2551ebeecb73ba74",
+        "bytes": 735,
+        "match": false
+      },
+      {
+        "relative": "samples/ATGC/sampling_5000/sample_001.txt",
+        "expected": "1bc9c8ec52796da0e0fed27cef3278c30244d30e6a14d580af1edd6846eedaa1",
+        "actual": "1bc9c8ec52796da0e0fed27cef3278c30244d30e6a14d580af1edd6846eedaa1",
+        "bytes": 1044169,
+        "match": true
+      },
+      {
+        "relative": "samples/ATGT/manifest.csv",
+        "expected": "16da222fb5b8946338b088646fb8feba989b6a5484ea738e3d328765352937ac",
+        "actual": "9c1b7fa378ba08ba45d0f29ac592786dd994612f2dbf255d9d3cd1a0c23dcf3b",
+        "bytes": 734,
+        "match": false
+      },
+      {
+        "relative": "samples/ATGT/sampling_5000/sample_001.txt",
+        "expected": "ccd078c83ee1e4b1a35137543ba59a6961aed2f7aa73317b96804bc6b915bedb",
+        "actual": "ccd078c83ee1e4b1a35137543ba59a6961aed2f7aa73317b96804bc6b915bedb",
+        "bytes": 1044049,
+        "match": true
+      },
+      {
+        "relative": "samples/CACA/manifest.csv",
+        "expected": "c38ca6f4cb2ae856d5d114ef9f65cb723ed2bdfdb68bce509503f52f3856bd56",
+        "actual": "aaa63dda74135f9ca9f2a33aef98e463524f7269b92b445c60d0bd7c5624055d",
+        "bytes": 735,
+        "match": false
+      },
+      {
+        "relative": "samples/CACA/sampling_5000/sample_001.txt",
+        "expected": "c94a8303835431043bc0e32b0cccba2801cecc0f8024c5252a9979188a649ae3",
+        "actual": "c94a8303835431043bc0e32b0cccba2801cecc0f8024c5252a9979188a649ae3",
+        "bytes": 1044121,
+        "match": true
+      },
+      {
+        "relative": "samples/CACC/manifest.csv",
+        "expected": "a3c6fac83315a65ed07b1146b0daff6d7afb44833e9b323319b7c3da9bb12678",
+        "actual": "374f371f0c8f8aa0fec04a227d38caaeae4f01accc515af84d3fdf3a2f0cc565",
+        "bytes": 734,
+        "match": false
+      },
+      {
+        "relative": "samples/CACC/sampling_5000/sample_001.txt",
+        "expected": "92d0082f272bdff77649dfca10e34d7bcbe94c07f7372d2c8df72bb3fd0ba016",
+        "actual": "92d0082f272bdff77649dfca10e34d7bcbe94c07f7372d2c8df72bb3fd0ba016",
+        "bytes": 1044092,
+        "match": true
+      },
+      {
+        "relative": "samples/CACT/manifest.csv",
+        "expected": "22cefaa9a6d3fbaa54761b15cd24cc56f298dc5864f54c1a4c530c601d5ab7f4",
+        "actual": "cfb4f26b1f954c22999c14d77dcb973f06c0e353c3b47a4a7079ef52baab4d13",
+        "bytes": 719,
+        "match": false
+      },
+      {
+        "relative": "samples/CACT/sampling_5000/sample_001.txt",
+        "expected": "4a5f8daa03073a5b757d12d50daa83c314a481fa924db0028cd0bce10b5a14e6",
+        "actual": "4a5f8daa03073a5b757d12d50daa83c314a481fa924db0028cd0bce10b5a14e6",
+        "bytes": 1044141,
+        "match": true
+      },
+      {
+        "relative": "samples/CAGA/manifest.csv",
+        "expected": "954a872b465e0470fa7ec26bed6527282a41be07e127879faa3fe19ffd8ddbef",
+        "actual": "49a440aac2d22cd3e401bc774f7a0ebe2e2a2dd7a89c9f329bfc72765b6bbc7a",
+        "bytes": 734,
+        "match": false
+      },
+      {
+        "relative": "samples/CAGA/sampling_5000/sample_001.txt",
+        "expected": "df5bfe14d1f0f6600bc48bd226162aba9b3010d0a8e4e25269674277c706b204",
+        "actual": "df5bfe14d1f0f6600bc48bd226162aba9b3010d0a8e4e25269674277c706b204",
+        "bytes": 1044147,
+        "match": true
+      },
+      {
+        "relative": "samples/CAGC/manifest.csv",
+        "expected": "1bab778302c1dc13bc2de8500d9ed83854a266a53cb963806cb174a310680feb",
+        "actual": "2110a161e53ca17075a1ec6ef3371648a34c63db63ccb1da2f462533e6567e9b",
+        "bytes": 732,
+        "match": false
+      },
+      {
+        "relative": "samples/CAGC/sampling_5000/sample_001.txt",
+        "expected": "dc20ce0b410f0cb763f3c72b8e685431b9780753d6a3a446c40d3b4ee19a67f3",
+        "actual": "dc20ce0b410f0cb763f3c72b8e685431b9780753d6a3a446c40d3b4ee19a67f3",
+        "bytes": 1044151,
+        "match": true
+      },
+      {
+        "relative": "samples/CAGT/manifest.csv",
+        "expected": "19d2f47f04c8dada382858651115234a17deebba21a525bddbb0890b6a4310a1",
+        "actual": "b9b7807a1a29a39d4f68b5c0af7e4253c0e14286154dbdb9a07c6410b0e7d1df",
+        "bytes": 710,
+        "match": false
+      },
+      {
+        "relative": "samples/CAGT/sampling_5000/sample_001.txt",
+        "expected": "16faf7d45b8e3830a2b320282212c23c97001d4eb0cd8763595559d1a692237e",
+        "actual": "16faf7d45b8e3830a2b320282212c23c97001d4eb0cd8763595559d1a692237e",
+        "bytes": 1044136,
+        "match": true
+      },
+      {
+        "relative": "samples/CATA/manifest.csv",
+        "expected": "35db730ae97d99b40e225c6b8e626af54c2006408316d7c7135001a9059025b6",
+        "actual": "255936cf121922e8fdde3706807bafa1e5507cfbab98b75ea303966681a9236d",
+        "bytes": 732,
+        "match": false
+      },
+      {
+        "relative": "samples/CATA/sampling_5000/sample_001.txt",
+        "expected": "a7790396ec64c954baead6c62795814b852f6d92bd63e497a67761df47ec9f9d",
+        "actual": "a7790396ec64c954baead6c62795814b852f6d92bd63e497a67761df47ec9f9d",
+        "bytes": 1044096,
+        "match": true
+      },
+      {
+        "relative": "samples/CATC/manifest.csv",
+        "expected": "a61bed95935bd60845da034a09a972d2d7ed3c44dbcb9735e5cffb79731186cd",
+        "actual": "34cecb9691cbf9dbd2c12b6779f287a08c47d0b9e5a64a2230182194c8b08b85",
+        "bytes": 735,
+        "match": false
+      },
+      {
+        "relative": "samples/CATC/sampling_5000/sample_001.txt",
+        "expected": "467466c8f132e6fd5ef17f63f2b5e13572fe830d047d9a7ad9ff02d56f7d0dc1",
+        "actual": "467466c8f132e6fd5ef17f63f2b5e13572fe830d047d9a7ad9ff02d56f7d0dc1",
+        "bytes": 1044052,
+        "match": true
+      },
+      {
+        "relative": "samples/CATT/manifest.csv",
+        "expected": "31dad253fcdfca69332ac978e37f032144334fd088f687ed1e3e3f20d6143243",
+        "actual": "4828134114b55f3fca15fffbdd122eb4ff6b93acdee6be07288fe833586eeff1",
+        "bytes": 735,
+        "match": false
+      },
+      {
+        "relative": "samples/CATT/sampling_5000/sample_001.txt",
+        "expected": "f62bf4486390fc94f6edd325998b26c83cec93442d6293473631c028ee0ad9f1",
+        "actual": "f62bf4486390fc94f6edd325998b26c83cec93442d6293473631c028ee0ad9f1",
+        "bytes": 1044132,
+        "match": true
+      },
+      {
+        "relative": "samples/CGAA/manifest.csv",
+        "expected": "826c5a2986cff1f1a127f73929eb8cd1bc30a4e574e37501804ea7ce21408922",
+        "actual": "ae1b2b90704b72c8b0a6a9a19e1f9d9873a16ecc554c1865a5e4c93c41bcb2d2",
+        "bytes": 735,
+        "match": false
+      },
+      {
+        "relative": "samples/CGAA/sampling_5000/sample_001.txt",
+        "expected": "db03f3f67119d38f8a6393a60abb3477e47f05fd7373c6c32bfcd0a3030a7c52",
+        "actual": "db03f3f67119d38f8a6393a60abb3477e47f05fd7373c6c32bfcd0a3030a7c52",
+        "bytes": 1044084,
+        "match": true
+      },
+      {
+        "relative": "samples/CGAC/manifest.csv",
+        "expected": "701d0139108bfb0f94e7ff48de1e412ff16bfac9bdc334acec844582b5a73d7b",
+        "actual": "5f43992b8893fed6e390bff272a4166f2d2356bf8648b6811791db5161a7197e",
+        "bytes": 722,
+        "match": false
+      },
+      {
+        "relative": "samples/CGAC/sampling_5000/sample_001.txt",
+        "expected": "6919d0caf220a00c8e7c623a8f8c3534f83549f09e9c6bf6504afca7b5783c5e",
+        "actual": "6919d0caf220a00c8e7c623a8f8c3534f83549f09e9c6bf6504afca7b5783c5e",
+        "bytes": 1044114,
+        "match": true
+      },
+      {
+        "relative": "samples/CGAT/manifest.csv",
+        "expected": "65cfbfbb4617b635b4880408d334206674f916baeb55a93d6b40aa6683a6a76f",
+        "actual": "db01a3694ad1fc9bd294a131a2ec9a91ea6dd9c5ed22feeef70004e7dbcf438a",
+        "bytes": 736,
+        "match": false
+      },
+      {
+        "relative": "samples/CGAT/sampling_5000/sample_001.txt",
+        "expected": "ebe2a7ccaffbd41f50c7ce7bccf6e10f7917228447a897b71807795268a96adb",
+        "actual": "ebe2a7ccaffbd41f50c7ce7bccf6e10f7917228447a897b71807795268a96adb",
+        "bytes": 1044130,
+        "match": true
+      },
+      {
+        "relative": "samples/CGTA/manifest.csv",
+        "expected": "68d995d6fc2997c99611268009251f4ac4886ad9d62442be7d83cd921dc52692",
+        "actual": "0b10d8eae02b90528de8ca3e38bd359c2832cf47d898f55d03fe868f5e09d8af",
+        "bytes": 731,
+        "match": false
+      },
+      {
+        "relative": "samples/CGTA/sampling_5000/sample_001.txt",
+        "expected": "60e3ac346c5fcaab84207c8f81cdd3e0de342fd25b34a3dbe2204235d1dd98b5",
+        "actual": "60e3ac346c5fcaab84207c8f81cdd3e0de342fd25b34a3dbe2204235d1dd98b5",
+        "bytes": 1044082,
+        "match": true
+      },
+      {
+        "relative": "samples/CGTC/manifest.csv",
+        "expected": "1f9791d6767d4aef815a06161f8d39568fae1647f0693e0e1c176c017f6a462f",
+        "actual": "36806279884210ba71a6c5101b538e75e29a2c41b92155807c52db81f7b53102",
+        "bytes": 709,
+        "match": false
+      },
+      {
+        "relative": "samples/CGTC/sampling_5000/sample_001.txt",
+        "expected": "2fb7a079c676730aed882a8ac2e141628bf0a6d62b3b03c5fc9a2d670abbeacb",
+        "actual": "2fb7a079c676730aed882a8ac2e141628bf0a6d62b3b03c5fc9a2d670abbeacb",
+        "bytes": 1044000,
+        "match": true
+      },
+      {
+        "relative": "samples/CGTT/manifest.csv",
+        "expected": "5a50df221f55ef655c38aea6776a67d98fcfcc0a0c25e98e9e39fbed5ae2dd20",
+        "actual": "c8366564ce9dd4313f7553125bd798c19742be1a4336f974e09da09ca7cbe13b",
+        "bytes": 707,
+        "match": false
+      },
+      {
+        "relative": "samples/CGTT/sampling_5000/sample_001.txt",
+        "expected": "934ccfe84fc2a4165be8c27c58214d4963a9ab6fffb9eefc5d744c04d5cc99c2",
+        "actual": "934ccfe84fc2a4165be8c27c58214d4963a9ab6fffb9eefc5d744c04d5cc99c2",
+        "bytes": 1044171,
+        "match": true
+      },
+      {
+        "relative": "samples/CTAA/manifest.csv",
+        "expected": "e5ba7b7191d5525e709f3ccba222bd3234cfcb1fdfbbe1dbdc7cbad607858a31",
+        "actual": "34b358dbbf8666e100b19cfff245ce74a551ca743c9de56a457a269e86473c59",
+        "bytes": 731,
+        "match": false
+      },
+      {
+        "relative": "samples/CTAA/sampling_5000/sample_001.txt",
+        "expected": "8a0db5759e1c6a1e53a186de98680f7e0b86cd4934c3cedb67f0f595f656480a",
+        "actual": "8a0db5759e1c6a1e53a186de98680f7e0b86cd4934c3cedb67f0f595f656480a",
+        "bytes": 1044154,
+        "match": true
+      },
+      {
+        "relative": "samples/CTAC/manifest.csv",
+        "expected": "cf120da7ff39b1c0e121cb81a1cef0d893e46a1263e9cc39c778095eb8e0f16c",
+        "actual": "bd3e49f2809125ac1f51d84942561bcb4e9f37c1867eebbeced8b11551f09407",
+        "bytes": 734,
+        "match": false
+      },
+      {
+        "relative": "samples/CTAC/sampling_5000/sample_001.txt",
+        "expected": "20408c333c6457c1edc8f67b5c3edb4bbe3fcca30d3417755fd128cc8ead7f75",
+        "actual": "20408c333c6457c1edc8f67b5c3edb4bbe3fcca30d3417755fd128cc8ead7f75",
+        "bytes": 1044130,
+        "match": true
+      },
+      {
+        "relative": "samples/CTAT/manifest.csv",
+        "expected": "31bb34c655a7fa82a5280dd2fe0cfb1326305b0c8492791b4f9192e0db02d966",
+        "actual": "82f6c7f826ff671a3b70be550e20cc1f984434983eaebb60dbcec587f0933ac9",
+        "bytes": 734,
+        "match": false
+      },
+      {
+        "relative": "samples/CTAT/sampling_5000/sample_001.txt",
+        "expected": "decfd28b80881e324f0b514f9a604620b99d267e6abfd072fbaa3778651b20d7",
+        "actual": "decfd28b80881e324f0b514f9a604620b99d267e6abfd072fbaa3778651b20d7",
+        "bytes": 1044074,
+        "match": true
+      },
+      {
+        "relative": "samples/CTCA/manifest.csv",
+        "expected": "e4d2ed49ff9050eed690dd534a3d115ee578f2d61922689d0639151068fd5e27",
+        "actual": "3a3c8839985cbe9ed9ccb53f5f629582590e1059e0037e0abfb672bb499b7f11",
+        "bytes": 720,
+        "match": false
+      },
+      {
+        "relative": "samples/CTCA/sampling_5000/sample_001.txt",
+        "expected": "22a95f66c1b3923473cd1d358de6b911b194243d3633580bdc14c8622dc9bbb2",
+        "actual": "22a95f66c1b3923473cd1d358de6b911b194243d3633580bdc14c8622dc9bbb2",
+        "bytes": 1044179,
+        "match": true
+      },
+      {
+        "relative": "samples/CTCC/manifest.csv",
+        "expected": "b052f0bec0ed131c8f809c62155e3c802c1e57c73da6034c6a454825a10dced9",
+        "actual": "ed8f92085d7f6b1123232d966e31d37a2d4177df5e9976bc7e889de326957714",
+        "bytes": 734,
+        "match": false
+      },
+      {
+        "relative": "samples/CTCC/sampling_5000/sample_001.txt",
+        "expected": "dc6c386e4fbbbae7627f49cb7ed1140e5998473338c2064dace62aaf3ea362ad",
+        "actual": "dc6c386e4fbbbae7627f49cb7ed1140e5998473338c2064dace62aaf3ea362ad",
+        "bytes": 1044070,
+        "match": true
+      },
+      {
+        "relative": "samples/CTCT/manifest.csv",
+        "expected": "fa60b2b33856634ccb539c1967053cd2a346f7dbbf6b1fa0afeda3aae2068a10",
+        "actual": "eab31d35462ce9d470cea55a119297d3733e75e8e32787603770661aa6c0f10a",
+        "bytes": 723,
+        "match": false
+      },
+      {
+        "relative": "samples/CTCT/sampling_5000/sample_001.txt",
+        "expected": "a3165cead27a142d72b7c4ebe7e7a7f52fa8f6d88356e98c0c8be54d839c97b1",
+        "actual": "a3165cead27a142d72b7c4ebe7e7a7f52fa8f6d88356e98c0c8be54d839c97b1",
+        "bytes": 1044131,
+        "match": true
+      },
+      {
+        "relative": "samples/CTGA/manifest.csv",
+        "expected": "2b7a8614e9fdf8fec54e14238419056498ebd46f843ecbb8e52928c30a373013",
+        "actual": "8effe8c2c8af9525fb77676c7140c42d3b6e68c2816d2afbfa4e6c2bd2a13e3f",
+        "bytes": 734,
+        "match": false
+      },
+      {
+        "relative": "samples/CTGA/sampling_5000/sample_001.txt",
+        "expected": "c761160338d32bb19e0560142f03284a2af827719335f4a36b15c58538fda3e0",
+        "actual": "c761160338d32bb19e0560142f03284a2af827719335f4a36b15c58538fda3e0",
+        "bytes": 1044134,
+        "match": true
+      },
+      {
+        "relative": "samples/CTGC/manifest.csv",
+        "expected": "3393b9063a75f3eadcca0c61ffc3042b5c7a4b4e93722ec675bee67f35b367a7",
+        "actual": "131ee06a869e283de318c7efa617a8831d651ff7a428f6d6a03620a322cef1d1",
+        "bytes": 735,
+        "match": false
+      },
+      {
+        "relative": "samples/CTGC/sampling_5000/sample_001.txt",
+        "expected": "3c19378cfe92768bb908ac2a4b8e1c16fe2734ef2cbb40a6cb730664aebe9957",
+        "actual": "3c19378cfe92768bb908ac2a4b8e1c16fe2734ef2cbb40a6cb730664aebe9957",
+        "bytes": 1044075,
+        "match": true
+      },
+      {
+        "relative": "samples/CTGT/manifest.csv",
+        "expected": "77bdbd8a7253b7f9dc85d160521c6d6acf162009c3b79858191b3feddaf06898",
+        "actual": "9b11fcfbe59328069d4df4db4e1e197570bedeae03025eab114c6a582505912e",
+        "bytes": 733,
+        "match": false
+      },
+      {
+        "relative": "samples/CTGT/sampling_5000/sample_001.txt",
+        "expected": "5d1fe74d9721c702ca39471ce892791735fde73fd7d2e299864f5dda95196611",
+        "actual": "5d1fe74d9721c702ca39471ce892791735fde73fd7d2e299864f5dda95196611",
+        "bytes": 1044107,
+        "match": true
+      },
+      {
+        "relative": "samples/GACA/manifest.csv",
+        "expected": "dd6d95a0f42b92622cd5ddb68f48d2bc4e974ae0a941ab987bfdbbc2103301cd",
+        "actual": "399c9c08ac9d5e4af4b68852c089af6e2e233c99299b040ed061a2434c52fcb4",
+        "bytes": 736,
+        "match": false
+      },
+      {
+        "relative": "samples/GACA/sampling_5000/sample_001.txt",
+        "expected": "6224735e8e00705b4f562c34d87c4bd693c36d40fc5d5cf5c741902692197f36",
+        "actual": "6224735e8e00705b4f562c34d87c4bd693c36d40fc5d5cf5c741902692197f36",
+        "bytes": 1044122,
+        "match": true
+      },
+      {
+        "relative": "samples/GACC/manifest.csv",
+        "expected": "aa5b4e264f17c16f61f7b120f7b265fecfa7e2e051d353c459c17e84ae7938f9",
+        "actual": "e9c68ae389bec2c455e9f80995b5b7588af86074ad66802f5ca354963e07597b",
+        "bytes": 736,
+        "match": false
+      },
+      {
+        "relative": "samples/GACC/sampling_5000/sample_001.txt",
+        "expected": "d22b48c06fc6ee296b9b99dd9fc06d93d3bc6887219a3bca8fd67ae0c1aabe10",
+        "actual": "d22b48c06fc6ee296b9b99dd9fc06d93d3bc6887219a3bca8fd67ae0c1aabe10",
+        "bytes": 1044093,
+        "match": true
+      },
+      {
+        "relative": "samples/GACT/manifest.csv",
+        "expected": "c4edfdad6adb38bda22d7caebf0ee5254123541c655909d9e8e1cd8ab8bff651",
+        "actual": "a85d43ec8c0e88f4e5ae80215ffbd3d688eb7be917076e477c0630898a9c9ab4",
+        "bytes": 732,
+        "match": false
+      },
+      {
+        "relative": "samples/GACT/sampling_5000/sample_001.txt",
+        "expected": "ed13de7ac9d8beb58b1abc365ad36f793c772360b113c7914d89ef2ea882e804",
+        "actual": "ed13de7ac9d8beb58b1abc365ad36f793c772360b113c7914d89ef2ea882e804",
+        "bytes": 1044091,
+        "match": true
+      },
+      {
+        "relative": "samples/GAGA/manifest.csv",
+        "expected": "9ca2bf449733e90860ff6b2bf00ea44ccf4c5739d3b1cdb148f7bb2667e83634",
+        "actual": "107fd6b3bff854e25e583dc2c3f5fb2ba53f5116c56f55f1a05f919e2b7a46b6",
+        "bytes": 720,
+        "match": false
+      },
+      {
+        "relative": "samples/GAGA/sampling_5000/sample_001.txt",
+        "expected": "bda83e55add31907a26c85e61a712d1e160b066aa85c18867263904231cc834d",
+        "actual": "bda83e55add31907a26c85e61a712d1e160b066aa85c18867263904231cc834d",
+        "bytes": 1044097,
+        "match": true
+      },
+      {
+        "relative": "samples/GAGC/manifest.csv",
+        "expected": "a1501be15ddaa604e67daf9cfcf05fe6ecd465099bbcf30832c3a25a9c122f9f",
+        "actual": "7e638dffb8ec7ae33bcf5a38390c2628f6eebc2f3d336f6f054a730e7fd49eda",
+        "bytes": 734,
+        "match": false
+      },
+      {
+        "relative": "samples/GAGC/sampling_5000/sample_001.txt",
+        "expected": "f99b9db0838e0962e6d5ecd85ac157451a54ab78534f015d1b184a97b3a4a763",
+        "actual": "f99b9db0838e0962e6d5ecd85ac157451a54ab78534f015d1b184a97b3a4a763",
+        "bytes": 1044074,
+        "match": true
+      },
+      {
+        "relative": "samples/GAGT/manifest.csv",
+        "expected": "a3e4934cfda19f5a3c3929c57fd558a234bdcd9cb73e997789f9f9125219b583",
+        "actual": "260c65abc0369a3c2671da2695cafa278d8f62f5c344cc89c39a9d25210433e0",
+        "bytes": 736,
+        "match": false
+      },
+      {
+        "relative": "samples/GAGT/sampling_5000/sample_001.txt",
+        "expected": "38d8b67d384106f6c479bba8aaf8ac3ea759b8a8116f2b2a88cf1d5764381ffb",
+        "actual": "38d8b67d384106f6c479bba8aaf8ac3ea759b8a8116f2b2a88cf1d5764381ffb",
+        "bytes": 1044123,
+        "match": true
+      },
+      {
+        "relative": "samples/GATA/manifest.csv",
+        "expected": "ecc9e8f1285f806679857474bf5ae64a13d52cb2f40b793c19f352c1e7dd93a7",
+        "actual": "bec635407559cf9f90cec0020ab75ad0121cef9fc56f2ffa78a3eceb36bd9073",
+        "bytes": 733,
+        "match": false
+      },
+      {
+        "relative": "samples/GATA/sampling_5000/sample_001.txt",
+        "expected": "89d6167e322f3c0db6b2f60383504c8018a77b0999ac920ee68f6fcfd4a8b09b",
+        "actual": "89d6167e322f3c0db6b2f60383504c8018a77b0999ac920ee68f6fcfd4a8b09b",
+        "bytes": 1044109,
+        "match": true
+      },
+      {
+        "relative": "samples/GATC/manifest.csv",
+        "expected": "e022f781f10297d822fa414bfbef7f48c249072a9e132f75d7af9a6984c92a29",
+        "actual": "0d2b9043bc46e9124b0a2f184710d0125166486ef752e68b72def88f5062d13b",
+        "bytes": 736,
+        "match": false
+      },
+      {
+        "relative": "samples/GATC/sampling_5000/sample_001.txt",
+        "expected": "7c01f7bf14a20d8ac8d2e0a8d547582fa0e8348422e974e45361a29554e2c5c8",
+        "actual": "7c01f7bf14a20d8ac8d2e0a8d547582fa0e8348422e974e45361a29554e2c5c8",
+        "bytes": 1044106,
+        "match": true
+      },
+      {
+        "relative": "samples/GATT/manifest.csv",
+        "expected": "8b6da03c03033e26cfceb84230839411da217622aafd9733357bd891da96f35b",
+        "actual": "222c748b3806f00feaab4c0054e8857d7f73a6de3e132a2b0aaa808799620987",
+        "bytes": 719,
+        "match": false
+      },
+      {
+        "relative": "samples/GATT/sampling_5000/sample_001.txt",
+        "expected": "d5e530ce01232f5090a04da0336cd3f306a8412098752673268ce153d724312b",
+        "actual": "d5e530ce01232f5090a04da0336cd3f306a8412098752673268ce153d724312b",
+        "bytes": 1044118,
+        "match": true
+      },
+      {
+        "relative": "samples/GCAA/manifest.csv",
+        "expected": "28364363d5cc092f9fd443ae044fc8e19bc0d818183dba007509e8bedfd92984",
+        "actual": "578b0ce22e5187f2fad4c922574d3110c38d40faeedc136b60b62f4c89cb1d8b",
+        "bytes": 736,
+        "match": false
+      },
+      {
+        "relative": "samples/GCAA/sampling_5000/sample_001.txt",
+        "expected": "ccab1067614f461d82592d83f7d249e8fd69bbf48b1be601c9bf920b8b13b252",
+        "actual": "ccab1067614f461d82592d83f7d249e8fd69bbf48b1be601c9bf920b8b13b252",
+        "bytes": 1044090,
+        "match": true
+      },
+      {
+        "relative": "samples/GCAC/manifest.csv",
+        "expected": "e8354f730880a41d2667179c6bf1dfece71778851bcef006b3e66921c99f2598",
+        "actual": "6f25de0c37663c3ecca4e5e8131f389e390d75721b49661db7393554c74a5521",
+        "bytes": 733,
+        "match": false
+      },
+      {
+        "relative": "samples/GCAC/sampling_5000/sample_001.txt",
+        "expected": "b4b6ff8e2f28c6f0c98afa41a891a30044705a42ec31004db74ef0c5d9de1a95",
+        "actual": "b4b6ff8e2f28c6f0c98afa41a891a30044705a42ec31004db74ef0c5d9de1a95",
+        "bytes": 1044139,
+        "match": true
+      },
+      {
+        "relative": "samples/GCAT/manifest.csv",
+        "expected": "50d5d0e8a7512b212927d3e6404d1aeebd63488bc74fa6c6cbdb4b590840334e",
+        "actual": "624e44604cb5a633dd3e66e94ab157ee6768f0151b00455668ad993954e5cea1",
+        "bytes": 735,
+        "match": false
+      },
+      {
+        "relative": "samples/GCAT/sampling_5000/sample_001.txt",
+        "expected": "aa96382f582382b4979fd3a6450611ea5ee5a15de58280e0f9796036ebf4f949",
+        "actual": "aa96382f582382b4979fd3a6450611ea5ee5a15de58280e0f9796036ebf4f949",
+        "bytes": 1044118,
+        "match": true
+      },
+      {
+        "relative": "samples/GCTA/manifest.csv",
+        "expected": "d2d654dc13dae849c81f2df8221d13d23fb9ac73f708dd0b8b28a61c52b9b3f0",
+        "actual": "49bc44daddfe643ef2c17e17c6afaeb08fcfdb93251e46efb1eb94e34a5e8d67",
+        "bytes": 732,
+        "match": false
+      },
+      {
+        "relative": "samples/GCTA/sampling_5000/sample_001.txt",
+        "expected": "9d1f25872d5ac8d2aa962d4e48aa7c97c62c6eae34c4dde5c6f6c662abc4c464",
+        "actual": "9d1f25872d5ac8d2aa962d4e48aa7c97c62c6eae34c4dde5c6f6c662abc4c464",
+        "bytes": 1044055,
+        "match": true
+      },
+      {
+        "relative": "samples/GCTC/manifest.csv",
+        "expected": "cf026fd4e8509c37d030b4ef88952f49c7a4139295450fba17755530436028da",
+        "actual": "7b0af6fb4f0c9ae3cd1883c9f20644a00b13f7db38cc3ba2080d7720c557b7ab",
+        "bytes": 719,
+        "match": false
+      },
+      {
+        "relative": "samples/GCTC/sampling_5000/sample_001.txt",
+        "expected": "df67742b813ae6f180005afeee523de680c8961eb4a7de7bdc3ce531c55f401f",
+        "actual": "df67742b813ae6f180005afeee523de680c8961eb4a7de7bdc3ce531c55f401f",
+        "bytes": 1044108,
+        "match": true
+      },
+      {
+        "relative": "samples/GCTT/manifest.csv",
+        "expected": "f587b4a63af16f7cac5d9ca483d19110197a70b27d1fcf119395b8b24de97ed3",
+        "actual": "ca5d9d5a801e9642b281b883a15d836fae268501f57b9e0bd420aff3c608817b",
+        "bytes": 723,
+        "match": false
+      },
+      {
+        "relative": "samples/GCTT/sampling_5000/sample_001.txt",
+        "expected": "b5173282122178743add58b3d35289605d4af7abeee1f725a38a64ef561136cc",
+        "actual": "b5173282122178743add58b3d35289605d4af7abeee1f725a38a64ef561136cc",
+        "bytes": 1044121,
+        "match": true
+      },
+      {
+        "relative": "samples/GTAA/manifest.csv",
+        "expected": "8e307d44e9f3c88cc39d4288154775f1927ccacddcfdd238d57b844923dc30bc",
+        "actual": "f90c7678286e2946ed3edfbedc4144c8104d2777c3b0d1c2adc80dadc0693602",
+        "bytes": 735,
+        "match": false
+      },
+      {
+        "relative": "samples/GTAA/sampling_5000/sample_001.txt",
+        "expected": "7c7068f3fb0d50889b202c46153dbb6d3c1274ae8cc19c842538dcb435b2da5c",
+        "actual": "7c7068f3fb0d50889b202c46153dbb6d3c1274ae8cc19c842538dcb435b2da5c",
+        "bytes": 1044148,
+        "match": true
+      },
+      {
+        "relative": "samples/GTAC/manifest.csv",
+        "expected": "e5cba365290b98dc21e6a5332c00879a189a34632a4df61067f742c68db65c5e",
+        "actual": "234bc293cf2a243d8328450072ff4ee6448423b5fd38fd1e46e6b2f3e9fa6e26",
+        "bytes": 731,
+        "match": false
+      },
+      {
+        "relative": "samples/GTAC/sampling_5000/sample_001.txt",
+        "expected": "e2e3f8e3bf34b5110ffb827dcf24bfcaf93e299bcb5a7c6015c5da34fd096258",
+        "actual": "e2e3f8e3bf34b5110ffb827dcf24bfcaf93e299bcb5a7c6015c5da34fd096258",
+        "bytes": 1044050,
+        "match": true
+      },
+      {
+        "relative": "samples/GTAT/manifest.csv",
+        "expected": "99d7d12e4fb001d385cda2ad7f79cea55afe84a878b778e98ae4aa8f7496f15d",
+        "actual": "b8f0228e812d67f3e2998fb1e621781b2bc94e9738cd76925b4847293458f37b",
+        "bytes": 723,
+        "match": false
+      },
+      {
+        "relative": "samples/GTAT/sampling_5000/sample_001.txt",
+        "expected": "448fb7778d65aa91c260e38a7c0eb07d87ab8e0ba526e54132ea18fdc07c9bd8",
+        "actual": "448fb7778d65aa91c260e38a7c0eb07d87ab8e0ba526e54132ea18fdc07c9bd8",
+        "bytes": 1044151,
+        "match": true
+      },
+      {
+        "relative": "samples/GTCA/manifest.csv",
+        "expected": "5d85e17bdae234b383acba09d467c07df7c49eda7d7a15027df37fb6e2e5e563",
+        "actual": "7e01dabc0063c36fae45698ec11db1f61dfbee62650eee836878c76890ddd367",
+        "bytes": 735,
+        "match": false
+      },
+      {
+        "relative": "samples/GTCA/sampling_5000/sample_001.txt",
+        "expected": "af43fb85c19c41ba3009fc30b2c732dfb6857146f151a7589a039919e1cccd0e",
+        "actual": "af43fb85c19c41ba3009fc30b2c732dfb6857146f151a7589a039919e1cccd0e",
+        "bytes": 1044068,
+        "match": true
+      },
+      {
+        "relative": "samples/GTCC/manifest.csv",
+        "expected": "1e661c2924e7c3fc872b5c0475c74469907fd8847f56a6576d21ae8273f26253",
+        "actual": "b36c80b1d4c1021ea65b421c7548d4130e3270473a4f3ec114e6c36c361a4b72",
+        "bytes": 735,
+        "match": false
+      },
+      {
+        "relative": "samples/GTCC/sampling_5000/sample_001.txt",
+        "expected": "46a5ded611992133f79ee8ed7d15b7ff4394b5b20fd9c26530b3237eddf6c278",
+        "actual": "46a5ded611992133f79ee8ed7d15b7ff4394b5b20fd9c26530b3237eddf6c278",
+        "bytes": 1044132,
+        "match": true
+      },
+      {
+        "relative": "samples/GTCT/manifest.csv",
+        "expected": "99563937c6f80940e42dc2ccc10c8ded7bc0663da4ef66dd1b1ccc3e8ed02343",
+        "actual": "33ae6d248aaf90ad236417854efdfae3ce6211ab43c778ef3d0d0c7db822a042",
+        "bytes": 725,
+        "match": false
+      },
+      {
+        "relative": "samples/GTCT/sampling_5000/sample_001.txt",
+        "expected": "675e764af13163497338720195adeec868637099e413277e15c17b0040b32fbf",
+        "actual": "675e764af13163497338720195adeec868637099e413277e15c17b0040b32fbf",
+        "bytes": 1044132,
+        "match": true
+      },
+      {
+        "relative": "samples/GTGA/manifest.csv",
+        "expected": "80599177774b4482e571b1d1f77f624c9250b93c179b5288ecb0aac69ec0bdfe",
+        "actual": "c1b0cf55b721a59ef91b527ae1772b6586b3f0f9a38f97be4ea8ba28c28c79c5",
+        "bytes": 738,
+        "match": false
+      },
+      {
+        "relative": "samples/GTGA/sampling_5000/sample_001.txt",
+        "expected": "0900545b35e11332e803d71571b5ab93e1ab06bd6f149cac9a933a03f2f5f694",
+        "actual": "0900545b35e11332e803d71571b5ab93e1ab06bd6f149cac9a933a03f2f5f694",
+        "bytes": 1044153,
+        "match": true
+      },
+      {
+        "relative": "samples/GTGC/manifest.csv",
+        "expected": "96f09de62bb989f69a0ca10b29d9856525e4ac85bad5745babe8f555fb42c079",
+        "actual": "b0db507a3fc7acc235033eabcdb01d00b566b30e225c6fc63479a2d78775987f",
+        "bytes": 731,
+        "match": false
+      },
+      {
+        "relative": "samples/GTGC/sampling_5000/sample_001.txt",
+        "expected": "cc58ca0ad9998871e860fe97483ad64a5b94a8eed529f1ebefa11f547b616254",
+        "actual": "cc58ca0ad9998871e860fe97483ad64a5b94a8eed529f1ebefa11f547b616254",
+        "bytes": 1044092,
+        "match": true
+      },
+      {
+        "relative": "samples/GTGT/manifest.csv",
+        "expected": "5eb6c88c746703404e05f5ca6871e12d19b4b031ae01988be7c3cccff47108eb",
+        "actual": "aa986b170e146e35dfd2fcfdc401a76266c17fcfc50609e0c89ea8598e78bd88",
+        "bytes": 732,
+        "match": false
+      },
+      {
+        "relative": "samples/GTGT/sampling_5000/sample_001.txt",
+        "expected": "133dc1cd44ea2a43a590e6e9729614b1e10183c273b336be383098028c0c5c09",
+        "actual": "133dc1cd44ea2a43a590e6e9729614b1e10183c273b336be383098028c0c5c09",
+        "bytes": 1044121,
+        "match": true
+      },
+      {
+        "relative": "samples/TACA/manifest.csv",
+        "expected": "adb194c94ff749ac0a5d2826a545f0e6ba1561206111fc86d30bfd018c50c90f",
+        "actual": "95d5662d3d07e6389af93c477d4369a4da892e277fd8340d69817d0181041dbb",
+        "bytes": 734,
+        "match": false
+      },
+      {
+        "relative": "samples/TACA/sampling_5000/sample_001.txt",
+        "expected": "31e9e0e6fd3e9280d7f01fd40211616bf693e0d904b5bee4d3c1fc1bb3e33c3a",
+        "actual": "31e9e0e6fd3e9280d7f01fd40211616bf693e0d904b5bee4d3c1fc1bb3e33c3a",
+        "bytes": 1044062,
+        "match": true
+      },
+      {
+        "relative": "samples/TACC/manifest.csv",
+        "expected": "5ebe730b97ad759a2fc04d498cb86606dc3bccd001408ac09943f71b98425781",
+        "actual": "88501ab6334e2756486f0997b7fc28f8bcfe2a8988e21ea58bb876024d7319d4",
+        "bytes": 731,
+        "match": false
+      },
+      {
+        "relative": "samples/TACC/sampling_5000/sample_001.txt",
+        "expected": "ad5e81ce4b7161f151f9ecfdd6084dedb7f86793dea803a937f11ce861a4f8c6",
+        "actual": "ad5e81ce4b7161f151f9ecfdd6084dedb7f86793dea803a937f11ce861a4f8c6",
+        "bytes": 1044166,
+        "match": true
+      },
+      {
+        "relative": "samples/TACT/manifest.csv",
+        "expected": "94cba9997a742414d6783ced3f8d97411f182acae264422b28cda1c3d2b5f9b7",
+        "actual": "d29fe6effe3d7f9ab9f99c226781a663fc242ddfbeeb32ce2799d1e0314e7810",
+        "bytes": 735,
+        "match": false
+      },
+      {
+        "relative": "samples/TACT/sampling_5000/sample_001.txt",
+        "expected": "ea923a6ffb6177fdab9561e5064500a6bb2ceec8e39ff9517fb9ee885dd65236",
+        "actual": "ea923a6ffb6177fdab9561e5064500a6bb2ceec8e39ff9517fb9ee885dd65236",
+        "bytes": 1044160,
+        "match": true
+      },
+      {
+        "relative": "samples/TAGA/manifest.csv",
+        "expected": "8e9d27a1e3094219b7aeadb26d61aebde3e092fb402c1bf8b164aeeffc30d04b",
+        "actual": "f595f12afd82b6c61bc76fa2a98afdb1805822319b40f948ac640bcc94a5647f",
+        "bytes": 734,
+        "match": false
+      },
+      {
+        "relative": "samples/TAGA/sampling_5000/sample_001.txt",
+        "expected": "1cc78b29af1258cb881557968ca3c3061f4175150e8f70734ef8e22adf1c722d",
+        "actual": "1cc78b29af1258cb881557968ca3c3061f4175150e8f70734ef8e22adf1c722d",
+        "bytes": 1044155,
+        "match": true
+      },
+      {
+        "relative": "samples/TAGC/manifest.csv",
+        "expected": "300195c339e8a12a7f15c82393838229ad5bd274c2d1ae03dcc03048efd9d105",
+        "actual": "19fa85866c181a82cf6c121cfd9c2c84b17d5e017a56a2322bba96c88f029d83",
+        "bytes": 734,
+        "match": false
+      },
+      {
+        "relative": "samples/TAGC/sampling_5000/sample_001.txt",
+        "expected": "4fbfb799ee9f6fc7426d660c6184dfeb3c7e001937754c1b1c1f5cdd162f3ac9",
+        "actual": "4fbfb799ee9f6fc7426d660c6184dfeb3c7e001937754c1b1c1f5cdd162f3ac9",
+        "bytes": 1044117,
+        "match": true
+      },
+      {
+        "relative": "samples/TAGT/manifest.csv",
+        "expected": "5dccc0286c064bc8d2088eb5ac9ae50d51187a4182cf019045c7e4ec2e9d432b",
+        "actual": "e558f772029347bb70f05e7ca4ee3cd52b2e872eceddc5d7f6abea1394302190",
+        "bytes": 737,
+        "match": false
+      },
+      {
+        "relative": "samples/TAGT/sampling_5000/sample_001.txt",
+        "expected": "ee15b65f457bb1f80b45d7eac2250bd460513ad9be244ea165df296023076d3e",
+        "actual": "ee15b65f457bb1f80b45d7eac2250bd460513ad9be244ea165df296023076d3e",
+        "bytes": 1044064,
+        "match": true
+      },
+      {
+        "relative": "samples/TCAA/manifest.csv",
+        "expected": "0dbca7f7a5b814f7f203425af4d2e679705a4350c6ee1ed68f8f9ef22c323df6",
+        "actual": "10eb5cd73bebacd4e67f558551b8b1b20233e75bf5cc5b612c27378b1a756da2",
+        "bytes": 736,
+        "match": false
+      },
+      {
+        "relative": "samples/TCAA/sampling_5000/sample_001.txt",
+        "expected": "03ecb5608bbffa5587f4ff0c8fabd48611f1cb581724f809ea7b73e62a620375",
+        "actual": "03ecb5608bbffa5587f4ff0c8fabd48611f1cb581724f809ea7b73e62a620375",
+        "bytes": 1044134,
+        "match": true
+      },
+      {
+        "relative": "samples/TCAC/manifest.csv",
+        "expected": "e9184cc1ca3f7d8d5a024bb7e5bae18b01916060d89a9bced0bbbb20b7e0b79c",
+        "actual": "af63c9f8f0325a66ee8102e37718dc0c67c56d5355dc09736f4a8ea50695b918",
+        "bytes": 735,
+        "match": false
+      },
+      {
+        "relative": "samples/TCAC/sampling_5000/sample_001.txt",
+        "expected": "9a7e543218a51391de0191bb820d2b24d6f64edbfe4b9f24bbfcb787e6f00c9b",
+        "actual": "9a7e543218a51391de0191bb820d2b24d6f64edbfe4b9f24bbfcb787e6f00c9b",
+        "bytes": 1044135,
+        "match": true
+      },
+      {
+        "relative": "samples/TCAT/manifest.csv",
+        "expected": "1989cfbbe71c0c85f24c76381cf05f8ed554cf4e56e99515b393577b01534a2a",
+        "actual": "1799fd2a6465872a034ffe4d45aa2440d05ebd647e0f5b29817ead59a2c13234",
+        "bytes": 720,
+        "match": false
+      },
+      {
+        "relative": "samples/TCAT/sampling_5000/sample_001.txt",
+        "expected": "2d1d529031f7a8d39d96b2598afe5682ac23dda76682a761bfc1b0258d573248",
+        "actual": "2d1d529031f7a8d39d96b2598afe5682ac23dda76682a761bfc1b0258d573248",
+        "bytes": 1044159,
+        "match": true
+      },
+      {
+        "relative": "samples/TCGA/manifest.csv",
+        "expected": "302698ef34f673c2bc8a8ce20c3dc15fda0189b483e276e3d5a8e89cc99b2bbb",
+        "actual": "20c42c575d070f38bed1a1762aa1544b802151c9ee08bba6cfbb586de7d762bc",
+        "bytes": 707,
+        "match": false
+      },
+      {
+        "relative": "samples/TCGA/sampling_5000/sample_001.txt",
+        "expected": "71707f82a844431ee049fa3cedcb624c6ad91af108932570593903f208e0d414",
+        "actual": "71707f82a844431ee049fa3cedcb624c6ad91af108932570593903f208e0d414",
+        "bytes": 1044101,
+        "match": true
+      },
+      {
+        "relative": "samples/TCGC/manifest.csv",
+        "expected": "f7473d4a2b437963e5899685cf67555dfc52bbf7e0e69ddcbc70c2ed195e7eb2",
+        "actual": "29b495cd7803780609ff31db3c51f808752617bade755c33c1162ac62c96763c",
+        "bytes": 736,
+        "match": false
+      },
+      {
+        "relative": "samples/TCGC/sampling_5000/sample_001.txt",
+        "expected": "a1a25bc3d1c71cbe0729c00b60feb4b8bdda840e1b0391df394f7d470336de4d",
+        "actual": "a1a25bc3d1c71cbe0729c00b60feb4b8bdda840e1b0391df394f7d470336de4d",
+        "bytes": 1044098,
+        "match": true
+      },
+      {
+        "relative": "samples/TCGT/manifest.csv",
+        "expected": "54cb150516a868f9af7d02db5cb1a9120ccf7e7660007290349218f232949089",
+        "actual": "86b4eb659426624029f2d423347bda3e3d5492fdef5249e69fea9dcbeecc1e24",
+        "bytes": 735,
+        "match": false
+      },
+      {
+        "relative": "samples/TCGT/sampling_5000/sample_001.txt",
+        "expected": "e719982ebd7d1dd6132cad3dfa7f4bad373bd13536455885d3c4cf51609f4a3f",
+        "actual": "e719982ebd7d1dd6132cad3dfa7f4bad373bd13536455885d3c4cf51609f4a3f",
+        "bytes": 1044124,
+        "match": true
+      },
+      {
+        "relative": "samples/TCTA/manifest.csv",
+        "expected": "7b05aadaaa1d0c3b8aee2d1e96adbffc744ce6ba6a5e61bb1d807d5309cf1067",
+        "actual": "f294fe3caac3c1a61c6c22dc086afbca363d7d2588037f89076d6a4a99b9976f",
+        "bytes": 721,
+        "match": false
+      },
+      {
+        "relative": "samples/TCTA/sampling_5000/sample_001.txt",
+        "expected": "cd2ec972f0a9f86603238aa4fb199386771ac00f958c680099b3086581e2e174",
+        "actual": "cd2ec972f0a9f86603238aa4fb199386771ac00f958c680099b3086581e2e174",
+        "bytes": 1044128,
+        "match": true
+      },
+      {
+        "relative": "samples/TCTC/manifest.csv",
+        "expected": "c69f2c88b10f0489dabf5b31d0b6a875d87521189c3051e485e77bb4f47706a4",
+        "actual": "7c49e5b5235497c6b0ef9dccabd5a31fb6f542eaedadd136b1983be03eb1957a",
+        "bytes": 738,
+        "match": false
+      },
+      {
+        "relative": "samples/TCTC/sampling_5000/sample_001.txt",
+        "expected": "7eeecf95904f151106d727651ca6cf35c2ef21ea7c78c850fe4402b7db78790f",
+        "actual": "7eeecf95904f151106d727651ca6cf35c2ef21ea7c78c850fe4402b7db78790f",
+        "bytes": 1044138,
+        "match": true
+      },
+      {
+        "relative": "samples/TCTT/manifest.csv",
+        "expected": "3489999023f9a17a97499aef6cb261db42ab9b91432bedfa36e0b21d5988d03c",
+        "actual": "d9f6174e4cff078bb69c5499c306f8bdb841f3f77e8cc9252d600e1981dde6b7",
+        "bytes": 734,
+        "match": false
+      },
+      {
+        "relative": "samples/TCTT/sampling_5000/sample_001.txt",
+        "expected": "f1d4c71dc5f2f5e3931c1a5b9a623fd8b4381a2b51579b16d8180ba537297a04",
+        "actual": "f1d4c71dc5f2f5e3931c1a5b9a623fd8b4381a2b51579b16d8180ba537297a04",
+        "bytes": 1044105,
+        "match": true
+      },
+      {
+        "relative": "samples/TGAA/manifest.csv",
+        "expected": "1a1a3e8aa9c173282a3185bef013b09c3819892fe3ae59b850b50737303b6331",
+        "actual": "d1bdffd329cb929f5e3ad636fbc20d33e0e7b832f52ccb8a274ee1bda8f0e02f",
+        "bytes": 735,
+        "match": false
+      },
+      {
+        "relative": "samples/TGAA/sampling_5000/sample_001.txt",
+        "expected": "21af7b4c61f059ccab4f1d3acaba17f38659496caa8dc7bf8164a4c004a25bdf",
+        "actual": "21af7b4c61f059ccab4f1d3acaba17f38659496caa8dc7bf8164a4c004a25bdf",
+        "bytes": 1044189,
+        "match": true
+      },
+      {
+        "relative": "samples/TGAC/manifest.csv",
+        "expected": "02734cab0a112994969ac1b6e64eb246b59088031a60c5d79a48f1515d1304f5",
+        "actual": "0ae86392053c425cb4aa13b2e75045e9e3a9173f7f0f7d213a36094ab4f8de60",
+        "bytes": 736,
+        "match": false
+      },
+      {
+        "relative": "samples/TGAC/sampling_5000/sample_001.txt",
+        "expected": "d9e8724e32105e87c202799fa01b12e0f671e0e8d8bbe9d7d7949937b404bba9",
+        "actual": "d9e8724e32105e87c202799fa01b12e0f671e0e8d8bbe9d7d7949937b404bba9",
+        "bytes": 1044150,
+        "match": true
+      },
+      {
+        "relative": "samples/TGAT/manifest.csv",
+        "expected": "e311743dfb94b82003287351743da8384e91db0b194da65f7e4f293d88902a5e",
+        "actual": "5970a7f4c16e18df03ba470fcb0093c480f0662a1838019c098e0a3e63750df4",
+        "bytes": 735,
+        "match": false
+      },
+      {
+        "relative": "samples/TGAT/sampling_5000/sample_001.txt",
+        "expected": "74cbd3fda55134800a3c02eaf8ad0643f734b00c2702114c2fd3fdbbdad0e29c",
+        "actual": "74cbd3fda55134800a3c02eaf8ad0643f734b00c2702114c2fd3fdbbdad0e29c",
+        "bytes": 1044158,
+        "match": true
+      },
+      {
+        "relative": "samples/TGCA/manifest.csv",
+        "expected": "b045c4fe255df03c0d75fba1cd691fe8057adbd460496eb72a6d1ef489788d20",
+        "actual": "ade97f5084cfbcebe488ac35a0f8f1d443349af57f446f70880d0584dee2f8f7",
+        "bytes": 720,
+        "match": false
+      },
+      {
+        "relative": "samples/TGCA/sampling_5000/sample_001.txt",
+        "expected": "f7549127d23ed897d5af46cbe2cd78224cdf2e5b17de4efafef8ec9927f9094c",
+        "actual": "f7549127d23ed897d5af46cbe2cd78224cdf2e5b17de4efafef8ec9927f9094c",
+        "bytes": 1044213,
+        "match": true
+      },
+      {
+        "relative": "samples/TGCC/manifest.csv",
+        "expected": "ffeaaf768b31e82e7d96ca778e6ab7a091db1a71b98d89b0214966d1bcd17110",
+        "actual": "489ca627e1adb0173896517b86b7cf30cdf78a4680b5857a9c311da50848dba2",
+        "bytes": 734,
+        "match": false
+      },
+      {
+        "relative": "samples/TGCC/sampling_5000/sample_001.txt",
+        "expected": "2396cfccea1dd982f880a3b7f75a6d89cb777b8d864db317eb5cac9da31d7b58",
+        "actual": "2396cfccea1dd982f880a3b7f75a6d89cb777b8d864db317eb5cac9da31d7b58",
+        "bytes": 1044166,
+        "match": true
+      },
+      {
+        "relative": "samples/TGCT/manifest.csv",
+        "expected": "ab1338791ff390bb85175be96f852eb16730d73a9c6b23e1da5369b429d85c1a",
+        "actual": "bc720f4df6e43d1644a2411bd4f14248cf2914f4e9e9b0459319da1e17579a59",
+        "bytes": 734,
+        "match": false
+      },
+      {
+        "relative": "samples/TGCT/sampling_5000/sample_001.txt",
+        "expected": "6d21cda08cdc24a41e417dfdddbfadede1c7cf995fd6257dc6538dfd1a9f6ea0",
+        "actual": "6d21cda08cdc24a41e417dfdddbfadede1c7cf995fd6257dc6538dfd1a9f6ea0",
+        "bytes": 1044157,
+        "match": true
+      },
+      {
+        "relative": "samples/TGTA/manifest.csv",
+        "expected": "1cfb12436babbf23050f896ce4dd1a866cb24491786e57956bd45a23976c9091",
+        "actual": "2fbc7749b7b48476cbb24107629f480e23022cf07d68019664e79ab74bfabc2d",
+        "bytes": 732,
+        "match": false
+      },
+      {
+        "relative": "samples/TGTA/sampling_5000/sample_001.txt",
+        "expected": "040cd81cc2fa9efa26ccc2e5fe39ad57de2105c2895048fcd890f830b1b78edb",
+        "actual": "040cd81cc2fa9efa26ccc2e5fe39ad57de2105c2895048fcd890f830b1b78edb",
+        "bytes": 1044103,
+        "match": true
+      },
+      {
+        "relative": "samples/TGTC/manifest.csv",
+        "expected": "15de6bdacba0667f6f7be6f8134df917bd34ed405141310a451828b7457dc8ef",
+        "actual": "222a967fdb12daf76e76a90f16c0c45bed923b8abccd9fc885a87d32ef8c967f",
+        "bytes": 735,
+        "match": false
+      },
+      {
+        "relative": "samples/TGTC/sampling_5000/sample_001.txt",
+        "expected": "ba430b449e7004d49031e43c258a8c0ec99ec07e4c25cb244b2ae8a6d6776b3b",
+        "actual": "ba430b449e7004d49031e43c258a8c0ec99ec07e4c25cb244b2ae8a6d6776b3b",
+        "bytes": 1044135,
+        "match": true
+      },
+      {
+        "relative": "samples/TGTT/manifest.csv",
+        "expected": "5ca758ca8fd6ca202333e49f681a5a370c9914621ec9f446b0a7201538785451",
+        "actual": "ded54de2a0077c432a605997292d0ec29167a52fe802ad7091df172d3a4b7033",
+        "bytes": 733,
+        "match": false
+      },
+      {
+        "relative": "samples/TGTT/sampling_5000/sample_001.txt",
+        "expected": "fc3a739b9742ec78aec2733515b2dd2ce9320eb70e716db206178c3dd67d4191",
+        "actual": "fc3a739b9742ec78aec2733515b2dd2ce9320eb70e716db206178c3dd67d4191",
+        "bytes": 1044117,
+        "match": true
+      },
+      {
+        "relative": "samples/file_bias_summary.csv",
+        "expected": "5ced42dc99988f1ec832f634e83167fd46129abf754ce1e20b19b76ca896c62b",
+        "actual": "5ced42dc99988f1ec832f634e83167fd46129abf754ce1e20b19b76ca896c62b",
+        "bytes": 14896,
+        "match": true
+      },
+      {
+        "relative": "samples/manifest_all.csv",
+        "expected": "ab0baaf3a20ebf0138d165c42f24564c8c48a80b9cecc318abba8f334cbbef0c",
+        "actual": "e7ea59293cdad3dd89721509fdadd3457931a0e099d018fa0d8f1996878e5cfa",
+        "bytes": 35550,
+        "match": false
+      },
+      {
+        "relative": "samples/oligo_abundance_profile.csv",
+        "expected": "b7daad3957f0660fff723486ea6d8f6dda4100635ead62b54c333952275e3ba6",
+        "actual": "b7daad3957f0660fff723486ea6d8f6dda4100635ead62b54c333952275e3ba6",
+        "bytes": 14823159,
+        "match": true
+      }
+    ]
+  },
+  "pool_sha256": "baff843607da7e24ab5b4f18f3ba6cac9e68c66c3d1957c6278fbabba57b1ce7",
+  "encoded": [
+    {
+      "prefix": "ACA",
+      "H": "57f144afe193c73faa7616338f87184ecf984c136d7601ffbdba38e80f47db2d",
+      "oligo": "b0e60eb969637abdfb47950c8968a48170f38671db3f3fbcdb967926954ab759",
+      "rows": 1500
+    },
+    {
+      "prefix": "ACG",
+      "H": "85ffbd3724aeaa2ac2d8075b9f94a386c4f00456aa09d51f71673d6852506acf",
+      "oligo": "274836dffd5ea4757d9a0318604d8c1b25d8a035d32eb79a20f6884d0edced6e",
+      "rows": 1500
+    },
+    {
+      "prefix": "ACT",
+      "H": "109bb05fdd2b127fd8739a514e594673c5ae7787fc5ee3d76e1035a0e6a8211c",
+      "oligo": "9b40cbeb1687b7c3ec3bdeca7d8680c37c0ccd525e5a63e1829ffabcf8c54ba3",
+      "rows": 1500
+    },
+    {
+      "prefix": "AGA",
+      "H": "369426e71d8cb1b6cad55f9ac07e475f05386f2b945aaa58790e61cdfece75c1",
+      "oligo": "b73df2588dc85d3a2e179df12a56e69f084f9de079074b64d8ffba7250c46e50",
+      "rows": 1500
+    },
+    {
+      "prefix": "AGC",
+      "H": "0bea2b933f81ae464e90b6a74ae54d38fd32ff412e4a1a5bc898ae637fa4879b",
+      "oligo": "f09c46c1a92e87ee3ffa712cba860325e570398dfdfd7793564fe4dae3cd7ee8",
+      "rows": 1500
+    },
+    {
+      "prefix": "AGT",
+      "H": "dcf0a3455cd8e807d4b42051d3e873f27fa967970f7901d1b5a0978e5a879a39",
+      "oligo": "26db1cf25d3cce88a79914c55848e05780e1456660e5246114f26c2465bc0d46",
+      "rows": 1500
+    },
+    {
+      "prefix": "ATC",
+      "H": "3cef709092a8b4c02791061bd6a93fca3865f6a66175c350f2bad45beb077414",
+      "oligo": "0ad423ee399e880b7c097e7e76717fd3744c9f787967a6f4753b330ac0c83515",
+      "rows": 1500
+    },
+    {
+      "prefix": "ATG",
+      "H": "5fdb3a79309be3774f9544f9adcd53e114a08bce8857aca5bb2152aeeed3a2a9",
+      "oligo": "4a96010b95825f566df5819b62ff2d20546c1ab1cf4f7050fff54ce5d6aaddaf",
+      "rows": 1500
+    },
+    {
+      "prefix": "CAC",
+      "H": "0e1306a09cbf1809c800be72478160443d2fc0e30116531d025f4d48559f94b0",
+      "oligo": "176d9a0de72f37546637c556ac6ae741310f77a6d819255199a43fa87a9db447",
+      "rows": 1500
+    },
+    {
+      "prefix": "CAG",
+      "H": "2f69e9719f9084ec6c63d5e98892bb97b7c0c1450dcddf9a5b46f6d7ee69b40f",
+      "oligo": "aba24b7e7f8e723bc3596daa24dff8fffe0af14580e160b4cecf93cb3a63fb1d",
+      "rows": 1500
+    },
+    {
+      "prefix": "CAT",
+      "H": "903a695f2234b3d67fe4c70f925c69b228152e3f0883b5a80c8036ac31a9a934",
+      "oligo": "52103e106811cf81e980d3a1778a7a1973b42932927256cafd417126da8aa56f",
+      "rows": 1500
+    },
+    {
+      "prefix": "CGA",
+      "H": "64a00ef2abf697ff8ef216d8dbb48cca6da23a9160c2fb851b1af952187c1cc4",
+      "oligo": "a894d1a00d2560383f5bc0230c0b041ce32d480e72dbb039abd438cf69a3014a",
+      "rows": 1500
+    },
+    {
+      "prefix": "CGT",
+      "H": "aedb05b7dff924c7873b31622ca66818a2bf9b61bc7d4c43d534dde8c93b7f22",
+      "oligo": "950a68d96ea582914071093f18c1d67c92fb1f4705ac304b89bc68f533429997",
+      "rows": 1500
+    },
+    {
+      "prefix": "CTA",
+      "H": "2416e5225c8412ba61d53375dbd6bce88ac98b24755532db616a5ea8357752af",
+      "oligo": "b3213d083f10625d893f7bdc49a9fe8f66556801d0923fae215cc4c3f411492a",
+      "rows": 1500
+    },
+    {
+      "prefix": "CTC",
+      "H": "96f202c0cbad389a366931d4fdaf4900f55279882bb5566d3dbfaffc53480b75",
+      "oligo": "30ab5e8dd526b81fcb4d9ee8a9b3dcf593c50e9ed154a80ae576e81df53e9901",
+      "rows": 1500
+    },
+    {
+      "prefix": "CTG",
+      "H": "3d29a41b9b2a922ae082d9ef712799d1df614c39a738898c7a9d561243074ffe",
+      "oligo": "375d371c01be851f13d127422c8716c25ee9ebe0eca9fb4175e15470f5a8488a",
+      "rows": 1500
+    },
+    {
+      "prefix": "GAC",
+      "H": "0070505a76aeec548660af62467bef857c0146051a90242346980bf3a39ff4a5",
+      "oligo": "004e2886623b5311e6c7b3c493c6b20d26acab2020f8cab65318c9188b143d02",
+      "rows": 1500
+    },
+    {
+      "prefix": "GAG",
+      "H": "67b9105b236cb9ea15815eb9b964ef1400458621fa29b35e637d107d667dec34",
+      "oligo": "46814200c106cbcd8d3dd472fb535ac692e31a9a0e23d3252fbd24a1bd58155b",
+      "rows": 1500
+    },
+    {
+      "prefix": "GAT",
+      "H": "12d91c6d62c7258977e3030029801615b624aadab7aa71c465e49138a60888ce",
+      "oligo": "1bc39c4958ba0ce3260ec636410fd41aabca33abede9e13353f45ef58c8336a8",
+      "rows": 1500
+    },
+    {
+      "prefix": "GCA",
+      "H": "1cbbb190147e87ef9d1785fa60dcb444e89948a2e05cf52bed4390e48ca6d0f7",
+      "oligo": "22f1cea8a3ba793eef747768cf56727110dec270b2d50133554084936b1641b8",
+      "rows": 1500
+    },
+    {
+      "prefix": "GCT",
+      "H": "668bd0625a7479f34dc35521404fed2f355bc68639812242ca8c6971438ae4be",
+      "oligo": "073394f5f38985a2c7a738c99b317920d5aedea63cdd40f9fe7459c4f46fab16",
+      "rows": 1500
+    },
+    {
+      "prefix": "GTA",
+      "H": "0df9c3ba8298b407008b984c2e8d59e7fe406c614f316f77ea5b043d4095831e",
+      "oligo": "1fbeca8324cfd3491924f54eb94d5ccf79f3c5c444d1419b0dee0c91c2fa97a6",
+      "rows": 1500
+    },
+    {
+      "prefix": "GTC",
+      "H": "b9b19d06cc8be2eec448b882f0ba67469b908c4f68183e0f5ead0a9d92ea107a",
+      "oligo": "d01afe23228d6099305f4c722ea67954b8589e57a45c05c887d8a1b5d1dd6bea",
+      "rows": 1500
+    },
+    {
+      "prefix": "GTG",
+      "H": "4f8ddbe93442dfca09d807bc6dfc9ad4b29bd28c8ed7a48ad75f8bc462e0dda4",
+      "oligo": "57a873dea9c0db65883042e73faee4cc7c47d20bddcc91faccb72cbc6aa5a958",
+      "rows": 1500
+    },
+    {
+      "prefix": "TAC",
+      "H": "4447f0eed344778cfeb4a3e0815d1637827868d4f7be0ce04a4f331db92eda03",
+      "oligo": "06a8eefc3a070f74e2fbf25464deda23ea24c730de0cc8ae3925f5029e897bff",
+      "rows": 1500
+    },
+    {
+      "prefix": "TAG",
+      "H": "e2a00d78bc2ddcaffc37df8cd58bf16a9876deb4773fde3dd2aee7d7eb1b7ec1",
+      "oligo": "172368f8cd8aa3180f691650643aaa0ddfb9034b930af731eac93c615a524668",
+      "rows": 1500
+    },
+    {
+      "prefix": "TCA",
+      "H": "cda66a7151accf9b7998bafcaf93ca10e251f6595340d246a4edb2359919c597",
+      "oligo": "943683909921363ef7738757ecc07789c63878c7c9337e547d26d75ca4cbabe0",
+      "rows": 1500
+    },
+    {
+      "prefix": "TCG",
+      "H": "3b8a28019e704aaf9dd939739d938e04f343d6fe771eee76a6754892cefbc003",
+      "oligo": "4d7886549205c92c68cda1c3e21ac62e85e181e3de794f20bd3bb232ae38c937",
+      "rows": 1500
+    },
+    {
+      "prefix": "TCT",
+      "H": "13e2406802202fa43c72b2eb78764d5cfb4eb0ebde0b483ec1a0b04bd080c398",
+      "oligo": "bd30dd4e475f28036ae32ab0b32742ce33091bf274a6b2af41d8a8094c9b01d6",
+      "rows": 1500
+    },
+    {
+      "prefix": "TGA",
+      "H": "d51e21ad715788f6261a758206f78fd552392885c2628393681f2141c71c0801",
+      "oligo": "b0491ab53dc1ece1776a971c286c9468de34b7daccfff06116e917da144d248b",
+      "rows": 1500
+    },
+    {
+      "prefix": "TGC",
+      "H": "2590cb374018f451e131146ae1df50803b19c90b046c994992f993c202542342",
+      "oligo": "309f3289bafa2a76e1082baba6b5b401890299daeedc5eda42232fdc06db6202",
+      "rows": 1500
+    },
+    {
+      "prefix": "TGT",
+      "H": "294850786fd142262918644794183f12d725d99648ef7b8e987ba710dad29434",
+      "oligo": "88d6f7d7f1fe15be765b74c07e65797c9ec1b3cdb703b0c5f10c5408a35c7bab",
+      "rows": 1500
+    }
+  ]
+}

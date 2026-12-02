@@ -1,0 +1,43 @@
+{
+  "base_M15_read": 3732.638888889,
+  "base_M7_read": 3565.972222222,
+  "candidates": {
+    "G2a": {
+      "M15_read": 3586.805555556,
+      "M7_read": 3473.958333333,
+      "delta15_read": -145.833333333,
+      "delta7_read": -92.013888889,
+      "delta7_sum_in_1000read_units": -53,
+      "new_ceiling_loss_file_count": 0,
+      "new_encoding_loss_pair_count": 0,
+      "pmf_sha256": "4dbe275d2946e80cbfdc63dda622c5e207519213c93c2e105522c111dd4a95ef",
+      "qualification": "PASS"
+    },
+    "G2b": {
+      "M15_read": 3626.736111111,
+      "M7_read": 3489.583333333,
+      "delta15_read": -105.902777778,
+      "delta7_read": -76.388888889,
+      "delta7_sum_in_1000read_units": -44,
+      "new_ceiling_loss_file_count": 0,
+      "new_encoding_loss_pair_count": 0,
+      "pmf_sha256": "1e2ec6426dd05d8bf64c85cc02fa14d0eeb19fd546e44faa682984b3e723829b",
+      "qualification": "PASS"
+    }
+  },
+  "decision_metric": "M7 (1000*sum(min(tau,7))/576), stage2 additional reads",
+  "g0_regression_mismatches": 0,
+  "input_sha256": {
+    "ALL_ARM_TAU_1728.csv": "1584e4bd00fb1ccfd884cc234314fd034be5207338654ff7cc381d3f983c0bd5",
+    "CEILING_1728.csv": "dbde9368f8bcb2a0b2ec058d85d3956c3f5e85e22b14cebc1732167b11beefd8",
+    "DESIGN_UNIT_KEYS_576.csv": "1539c6c6c685577b10238a2866de7aff46a4bd41c56bf4bf497666cd894e7e52",
+    "ENCODING_OUTCOME_576.csv": "139cc12add2440f7421fa43bcce527c9737647900c05055bb3b76c1d75294ba7",
+    "G0_REFERENCE_TAU_576.csv": "8d64406b4786454443cb23c9d31a1764bcb4a1d2a93e41f8a7788858dd464692",
+    "G0_TAU_576.csv": "aa5cd442162b7a312eaf7e9448fb07dd38b34c21b6c6dfece496221010524a4f",
+    "G2_PAIRING_1152.csv": "116d304bc3d9f09820b05f17e82ba08a13dc607342761ba40bcd9a8508578bc1"
+  },
+  "selected_candidate": "G2a",
+  "status": "READY_FOR_INDEPENDENT_DESIGN_REVIEW",
+  "threshold_delta7_read": "<= -75 exact, no rounding",
+  "unit_count": 576
+}

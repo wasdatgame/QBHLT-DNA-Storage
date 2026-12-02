@@ -1,0 +1,18 @@
+{
+  "status": "WITHDRAWN_BEFORE_ANY_G2_PERFORMANCE_EVALUATION",
+  "withdrawn_0p02": [
+    {
+      "candidate_id": "G2a",
+      "epsilon": 0.02,
+      "pmf_sha256": "e20644324df696b0a4ef85cde5e61dda236942e27ba470fa573d15ef96881cbd",
+      "evaluation_count": 0
+    },
+    {
+      "candidate_id": "G2b",
+      "epsilon": 0.02,
+      "pmf_sha256": "b8b39ddc1370cdf94a19c452216c03e3272778328e9e92ed8718711799a5739b",
+      "evaluation_count": 0
+    }
+  ],
+  "note": "기존 G2a/G2b ID 유지; PMF hash로 개정/철회 후보를 구분. 철회 두 개는 규칙상 평가 후보 수에 포함되지 않음(성능 평가 0회)."
+}

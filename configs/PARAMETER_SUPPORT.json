@@ -1,0 +1,62 @@
+[
+  {
+    "field": "Local / Global PMF",
+    "status": "REUSE_AFTER_BINDING",
+    "boundary": "Compiler/loader artifacts pin exact pair combinations. Change of PMF path needs copied config, checksum, normalization/identity review; no combinatorial approval."
+  },
+  {
+    "field": "K_l / N_l / K_g / N_g",
+    "status": "CODE_CHANGE_REQUIRED",
+    "boundary": "Some encoder CLI flags exist; wrappers, 3×Local, stage2 row numbering and normalizers fix 288/432/864/204; different geometry requires changes & tests."
+  },
+  {
+    "field": "Selector",
+    "status": "DIFFERENT_FROZEN_ARM_ONLY",
+    "boundary": "G2 is B. A needs its own actual launcher, selector code/selection proof and arms. Generic selector switching unverified."
+  },
+  {
+    "field": "Seed namespace",
+    "status": "REUSE_PREPARATION_METHOD_ONLY",
+    "boundary": "Seed labels and scope are frozen. New namespace must be isolated, re-derive and collision-check regenerated bindings; existing analysis approval cannot transfer."
+  },
+  {
+    "field": "Family/trial counts",
+    "status": "CODE_CHANGE_REQUIRED",
+    "boundary": "§7/8 manifests pin 64×13×2, 32×3 file units, explicit enc failure roster and key schemas."
+  },
+  {
+    "field": "Channel and CRC",
+    "status": "FROZEN_COMMAND_REBIND_OR_CODE_CHANGE",
+    "boundary": "Exact argv & compiled CRC/consensus rules. Exposed tool flags require fresh binding and review. Changed native CRC requires code changes; not tested."
+  },
+  {
+    "field": "Stage 1 / Stage 2 budgets",
+    "status": "CODE_CHANGE_REQUIRED_FOR_NEW_GRID",
+    "boundary": "5000 and stride1000, H15/H20 paths pinned; only frozen conditional extend branch. A new grid requires both execution & statistics adaptation."
+  },
+  {
+    "field": "Worker and native threads",
+    "status": "FROZEN_CONSTANTS",
+    "boundary": "Threading and guards pin worker<=4 and 1 native thread. Convenience config is metadata only until explicitly bound."
+  },
+  {
+    "field": "Disk/RAM protection",
+    "status": "FROZEN_CONSTANTS",
+    "boundary": "capacity.py constants and volume/path guard contracts. Override is unsupported by existing controller."
+  },
+  {
+    "field": "Statistics / bootstrap",
+    "status": "CODE_CHANGE_REQUIRED",
+    "boundary": "Estimator, 32-prefix paired draws, censoring, 10,000 repeats, thresholds pinned. Change requires renewed independent analysis verification."
+  },
+  {
+    "field": "Output and review roots",
+    "status": "FRESH_BINDING_REQUIRED",
+    "boundary": "Paths and longer Windows paths are contract-sensitive. Current controller uses HERE/m and fixed absolute command plan. Use phase5 fixture area first."
+  },
+  {
+    "field": "Study mode & approval",
+    "status": "FRESH_REVIEW_REQUIRED",
+    "boundary": "Template cannot authorize any launcher. Independent review and separate approval bound to the exact hashes."
+  }
+]

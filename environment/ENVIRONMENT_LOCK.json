@@ -1,0 +1,115 @@
+{
+  "phase": "4",
+  "scope": "file preservation and static dependency inventory; no executable launch",
+  "historical_reference": {
+    "captured_at_kst": "2026-10-28T17:04:44.7008504+09:00",
+    "cpu": [
+      {
+        "model": "AMD Ryzen 7 7800X3D 8-Core Processor",
+        "physical_cores": 8,
+        "logical_threads": 16
+      }
+    ],
+    "physical_cores": 8,
+    "logical_threads": 16,
+    "RAM": {
+      "installed_bytes": 34359738368,
+      "OS_visible_bytes": 33397125120
+    },
+    "OS": {
+      "Caption": "Microsoft Windows 11 Home",
+      "Version": "10.0.26200",
+      "BuildNumber": "26200",
+      "OSArchitecture": "64비트"
+    },
+    "system": {
+      "Manufacturer": "Micro-Star International Co., Ltd.",
+      "Model": "MS-7D75",
+      "TotalPhysicalMemory": 33397125120
+    },
+    "compiler": {
+      "posix_path": "/usr/bin/gcc",
+      "actual_windows_path": "$USER_PROFILE\\.cache\\qblt-reproduction-tools\\cygwin\\bin\\gcc.exe",
+      "version": "gcc (GCC) 14.4.0",
+      "sha256": "da7f5cee1bea2903bb76512312fda5d025dc2259e7fba3b9dbac82118e868600"
+    },
+    "python": {
+      "executable": "$USER_PROFILE\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "version": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+      "implementation": "CPython",
+      "numpy_version": "2.3.5"
+    },
+    "note02_cygwin_python": {
+      "executable": "$USER_PROFILE\\.cache\\qblt-reproduction-tools\\cygwin\\bin\\python3.12.exe",
+      "version": "Python 3.12.12"
+    },
+    "workers": 4,
+    "threads_per_worker": 1,
+    "concurrent_processes": 4,
+    "metadata_query_output": "$USER_PROFILE\\.cache\\qblt-reproduction-tools\\cygwin\\bin\\gcc.exe\ngcc (GCC) 14.4.0\nCopyright (C) 2024 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n$USER_PROFILE\\.cache\\qblt-reproduction-tools\\cygwin\\bin\\python3.12.exe\nPython 3.12.12\n",
+    "benchmark_executed": false,
+    "measurement_executed": false
+  },
+  "cygwin": {
+    "installed_count": 104,
+    "archive_name_cached": 104,
+    "offline_missing": [],
+    "package_cache_stage": "archive names matched; offline setup not executed"
+  },
+  "python_package_metadata_entries": 35,
+  "windows_system_imports_external": true,
+  "dynamic_DLLs_and_absolute_path_rebinding": "NOT_VERIFIED_PHASE5",
+  "deps_by_status": {
+    "COPIED_BYTE_VERIFIED_CURRENT": 30433,
+    "COPIED_MATCHES_DECLARED_SHA256": 4274,
+    "REFERENCE_IN_PLACE_DECLARED_HASH_NOT_RECHECKED": 57524,
+    "RESTRICTED_OR_SHARED_LEGACY_REFERENCE": 2,
+    "REFERENCE_IN_PLACE_SHA256_VERIFIED": 9,
+    "REFERENCE_IN_PLACE_ARCHIVE_INDEX_DIGEST": 1
+  },
+  "unique_objects": 30868,
+  "unique_vault_logical_bytes": 1067400365,
+  "source_locations_before_rebind": "PIPELINE_DEPENDENCY_MANIFEST.csv",
+  "PE_import_status": {
+    "HOST_WINDOWS_PROVIDER": 1545,
+    "STATIC_LOCAL_RESOLUTION": 338
+  },
+  "explicit_approved_fingerprints": [
+    {
+      "path": "C:/캡스톤 프로젝트/RESEARCH_TREE/omega_protocol/v1_global_stage/g2_s7_prelaunch_v1/CELL_COMMANDS_1664.jsonl",
+      "expected_sha256": "7d743c769c5e54d669cdcb2f87a780fd335fd1d413cceb5293652f2db0de1666",
+      "actual_sha256": "7d743c769c5e54d669cdcb2f87a780fd335fd1d413cceb5293652f2db0de1666",
+      "status": "COPIED_MATCHES_DECLARED_SHA256"
+    },
+    {
+      "path": "C:/캡스톤 프로젝트/RESEARCH_TREE/omega_protocol/v1_global_stage/g2_s7_production_v2/launch_approval_v1/G2_전체TUNING_ProductionController_v2_변경범위_독립검수_판정문_2026-11-25.md",
+      "expected_sha256": "55417254b250b351b4c9fe8cec4842a200eda16d62d7dec5f1c892a044a896a8",
+      "actual_sha256": "55417254b250b351b4c9fe8cec4842a200eda16d62d7dec5f1c892a044a896a8",
+      "status": "COPIED_MATCHES_DECLARED_SHA256"
+    },
+    {
+      "path": "C:/캡스톤 프로젝트/RESEARCH_TREE/omega_protocol/v1_global_stage/g2_s8_preparation_v1/launch_approval_v1/G2_확인실험_S8_사전검수_판정문_2026-11-27.md",
+      "expected_sha256": "dad028f623cd09482900434a2f6d48f1cca9b4d1af038713d670950d062c7de8",
+      "actual_sha256": "dad028f623cd09482900434a2f6d48f1cca9b4d1af038713d670950d062c7de8",
+      "status": "COPIED_MATCHES_DECLARED_SHA256"
+    },
+    {
+      "path": "C:/캡스톤 프로젝트/RESEARCH_TREE/omega_protocol/v1_global_stage/g2_s7_production_v2/PRODUCTION_CONTROLLER_FREEZE.json",
+      "expected_sha256": "0a62e44c1b8d5db0a0584d9773c265cce6bfe6e19c9b5c4c2e9879d22c8fecef",
+      "actual_sha256": "0a62e44c1b8d5db0a0584d9773c265cce6bfe6e19c9b5c4c2e9879d22c8fecef",
+      "status": "COPIED_MATCHES_DECLARED_SHA256"
+    },
+    {
+      "path": "C:/캡스톤 프로젝트/RESEARCH_TREE/omega_protocol/v1_global_stage/g2_s8_preparation_v1/CONFIRM_PRODUCTION_FREEZE.json",
+      "expected_sha256": "a0637b219e920c456df518cacbf9cf346972d784e0396259aca40785db74dc61",
+      "actual_sha256": "a0637b219e920c456df518cacbf9cf346972d784e0396259aca40785db74dc61",
+      "status": "COPIED_MATCHES_DECLARED_SHA256"
+    },
+    {
+      "path": "C:/캡스톤 프로젝트/RESEARCH_TREE/omega_protocol/v1_global_stage/g2_s8_preparation_v1/CONFIRM_CELL_COMMANDS_1664.jsonl",
+      "expected_sha256": "8b04e2e08492426a8f97468c9b7a13aecd176764506bb7ccd7f5d589db7c4d00",
+      "actual_sha256": "8b04e2e08492426a8f97468c9b7a13aecd176764506bb7ccd7f5d589db7c4d00",
+      "status": "COPIED_MATCHES_DECLARED_SHA256"
+    }
+  ]
+}

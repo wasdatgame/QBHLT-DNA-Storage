@@ -1,0 +1,387 @@
+{
+  "grids": {
+    "baseline": 0.025,
+    "G1": 0.05,
+    "G2": 0.01
+  },
+  "delta_L": 0.1,
+  "K": 288,
+  "N_local": 432,
+  "N_global": 204,
+  "global_c": 0.01,
+  "global_delta": 0.001,
+  "global_modes": [
+    "random",
+    "random"
+  ],
+  "arms": {
+    "A": "original semantics best-of-k, 1<=k<=100; next seed only when k=0",
+    "B": "ranking-OFF / BP-conditioned; first BP-success",
+    "C": "selection-free reference; first complete graph; score0"
+  },
+  "groups": [
+    "ACA",
+    "ACG",
+    "ACT",
+    "AGA",
+    "AGC",
+    "AGT",
+    "ATC",
+    "ATG",
+    "CAC",
+    "CAG",
+    "CAT",
+    "CGA",
+    "CGT",
+    "CTA",
+    "CTC",
+    "CTG",
+    "GAC",
+    "GAG",
+    "GAT",
+    "GCA",
+    "GCT",
+    "GTA",
+    "GTC",
+    "GTG",
+    "TAC",
+    "TAG",
+    "TCA",
+    "TCG",
+    "TCT",
+    "TGA",
+    "TGC",
+    "TGT"
+  ],
+  "block_order": "ATC",
+  "gate_prefixes": [
+    "ACA",
+    "ACG",
+    "ACT",
+    "AGA"
+  ],
+  "seeds": [
+    {
+      "prefix": "ACA",
+      "index": 1,
+      "seed": 1051,
+      "gseed": 1453
+    },
+    {
+      "prefix": "ACG",
+      "index": 2,
+      "seed": 2060,
+      "gseed": 2462
+    },
+    {
+      "prefix": "ACT",
+      "index": 3,
+      "seed": 3069,
+      "gseed": 3471
+    },
+    {
+      "prefix": "AGA",
+      "index": 4,
+      "seed": 4078,
+      "gseed": 4480
+    },
+    {
+      "prefix": "AGC",
+      "index": 5,
+      "seed": 5087,
+      "gseed": 5489
+    },
+    {
+      "prefix": "AGT",
+      "index": 6,
+      "seed": 6096,
+      "gseed": 6498
+    },
+    {
+      "prefix": "ATC",
+      "index": 7,
+      "seed": 7105,
+      "gseed": 7507
+    },
+    {
+      "prefix": "ATG",
+      "index": 8,
+      "seed": 8114,
+      "gseed": 8516
+    },
+    {
+      "prefix": "CAC",
+      "index": 9,
+      "seed": 9123,
+      "gseed": 9525
+    },
+    {
+      "prefix": "CAG",
+      "index": 10,
+      "seed": 10132,
+      "gseed": 10534
+    },
+    {
+      "prefix": "CAT",
+      "index": 11,
+      "seed": 11141,
+      "gseed": 11543
+    },
+    {
+      "prefix": "CGA",
+      "index": 12,
+      "seed": 12150,
+      "gseed": 12552
+    },
+    {
+      "prefix": "CGT",
+      "index": 13,
+      "seed": 13159,
+      "gseed": 13561
+    },
+    {
+      "prefix": "CTA",
+      "index": 14,
+      "seed": 14168,
+      "gseed": 14570
+    },
+    {
+      "prefix": "CTC",
+      "index": 15,
+      "seed": 15177,
+      "gseed": 15579
+    },
+    {
+      "prefix": "CTG",
+      "index": 16,
+      "seed": 16186,
+      "gseed": 16588
+    },
+    {
+      "prefix": "GAC",
+      "index": 17,
+      "seed": 17195,
+      "gseed": 17597
+    },
+    {
+      "prefix": "GAG",
+      "index": 18,
+      "seed": 18204,
+      "gseed": 18606
+    },
+    {
+      "prefix": "GAT",
+      "index": 19,
+      "seed": 19213,
+      "gseed": 19615
+    },
+    {
+      "prefix": "GCA",
+      "index": 20,
+      "seed": 20222,
+      "gseed": 20624
+    },
+    {
+      "prefix": "GCT",
+      "index": 21,
+      "seed": 21231,
+      "gseed": 21633
+    },
+    {
+      "prefix": "GTA",
+      "index": 22,
+      "seed": 22240,
+      "gseed": 22642
+    },
+    {
+      "prefix": "GTC",
+      "index": 23,
+      "seed": 23249,
+      "gseed": 23651
+    },
+    {
+      "prefix": "GTG",
+      "index": 24,
+      "seed": 24258,
+      "gseed": 24660
+    },
+    {
+      "prefix": "TAC",
+      "index": 25,
+      "seed": 25267,
+      "gseed": 25669
+    },
+    {
+      "prefix": "TAG",
+      "index": 26,
+      "seed": 26276,
+      "gseed": 26678
+    },
+    {
+      "prefix": "TCA",
+      "index": 27,
+      "seed": 27285,
+      "gseed": 27687
+    },
+    {
+      "prefix": "TCG",
+      "index": 28,
+      "seed": 28294,
+      "gseed": 28696
+    },
+    {
+      "prefix": "TCT",
+      "index": 29,
+      "seed": 29303,
+      "gseed": 29705
+    },
+    {
+      "prefix": "TGA",
+      "index": 30,
+      "seed": 30312,
+      "gseed": 30714
+    },
+    {
+      "prefix": "TGC",
+      "index": 31,
+      "seed": 31321,
+      "gseed": 31723
+    },
+    {
+      "prefix": "TGT",
+      "index": 32,
+      "seed": 32330,
+      "gseed": 32732
+    }
+  ],
+  "graphs_per_enc_seed": 1000,
+  "max_enc_seed_attempts": 5,
+  "wall_cap_seconds": 43200,
+  "workers": 4,
+  "wall_accounting": "per grid/arm continuous elapsed time from first original/Q gate run through full instrumented grid; cap includes verification overhead; arms run sequentially",
+  "pv_seed": 2026102701,
+  "pv_samples_per_symbol": 2000,
+  "pv_rng": "splitmix64; low32; zero->1; stream offset block_index*288*2000; all symbols sampled",
+  "occupancy_seed": 2026102702,
+  "occupancy_replicates": 100000,
+  "occupancy_rng": "numpy PCG64; grid order baseline,G1,G2; arm order A,B,C; blocks sorted prefix/ATC",
+  "occupancy_tail": "2*min(P[U_null<=U_obs], P[U_null>=U_obs]) with add-one correction; capped1",
+  "occupancy_p_family": "9 grid-arm primary occupancy comparisons; Holm with absent/incomplete comparison conservatively represented by p=1",
+  "bootstrap_seed": 2026102703,
+  "bootstrap_replicates": 10000,
+  "bootstrap_rng": "numpy PCG64; common 10000x32 prefix indices for all grids/arms",
+  "bootstrap_occupancy_z": "recompute analytic mean and variance of U_total conditional on fixed pi and observed m in resampled prefix multiset; point analytic z and MC primary z both reported; analytical bridge checked descriptively",
+  "source_paths": [
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\ACA\\source_ACAA.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\ACA\\source_ACAT.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\ACA\\source_ACAC.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\ACG\\source_ACGA.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\ACG\\source_ACGT.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\ACG\\source_ACGC.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\ACT\\source_ACTA.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\ACT\\source_ACTT.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\ACT\\source_ACTC.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\AGA\\source_AGAA.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\AGA\\source_AGAT.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\AGA\\source_AGAC.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\AGC\\source_AGCA.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\AGC\\source_AGCT.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\AGC\\source_AGCC.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\AGT\\source_AGTA.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\AGT\\source_AGTT.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\AGT\\source_AGTC.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\ATC\\source_ATCA.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\ATC\\source_ATCT.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\ATC\\source_ATCC.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\ATG\\source_ATGA.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\ATG\\source_ATGT.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\ATG\\source_ATGC.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\CAC\\source_CACA.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\CAC\\source_CACT.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\CAC\\source_CACC.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\CAG\\source_CAGA.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\CAG\\source_CAGT.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\CAG\\source_CAGC.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\CAT\\source_CATA.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\CAT\\source_CATT.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\CAT\\source_CATC.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\CGA\\source_CGAA.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\CGA\\source_CGAT.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\CGA\\source_CGAC.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\CGT\\source_CGTA.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\CGT\\source_CGTT.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\CGT\\source_CGTC.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\CTA\\source_CTAA.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\CTA\\source_CTAT.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\CTA\\source_CTAC.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\CTC\\source_CTCA.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\CTC\\source_CTCT.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\CTC\\source_CTCC.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\CTG\\source_CTGA.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\CTG\\source_CTGT.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\CTG\\source_CTGC.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\GAC\\source_GACA.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\GAC\\source_GACT.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\GAC\\source_GACC.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\GAG\\source_GAGA.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\GAG\\source_GAGT.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\GAG\\source_GAGC.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\GAT\\source_GATA.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\GAT\\source_GATT.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\GAT\\source_GATC.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\GCA\\source_GCAA.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\GCA\\source_GCAT.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\GCA\\source_GCAC.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\GCT\\source_GCTA.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\GCT\\source_GCTT.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\GCT\\source_GCTC.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\GTA\\source_GTAA.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\GTA\\source_GTAT.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\GTA\\source_GTAC.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\GTC\\source_GTCA.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\GTC\\source_GTCT.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\GTC\\source_GTCC.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\GTG\\source_GTGA.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\GTG\\source_GTGT.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\GTG\\source_GTGC.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\TAC\\source_TACA.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\TAC\\source_TACT.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\TAC\\source_TACC.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\TAG\\source_TAGA.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\TAG\\source_TAGT.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\TAG\\source_TAGC.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\TCA\\source_TCAA.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\TCA\\source_TCAT.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\TCA\\source_TCAC.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\TCG\\source_TCGA.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\TCG\\source_TCGT.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\TCG\\source_TCGC.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\TCT\\source_TCTA.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\TCT\\source_TCTT.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\TCT\\source_TCTC.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\TGA\\source_TGAA.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\TGA\\source_TGAT.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\TGA\\source_TGAC.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\TGC\\source_TGCA.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\TGC\\source_TGCT.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\TGC\\source_TGCC.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\TGT\\source_TGTA.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\TGT\\source_TGTT.txt",
+    "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random\\TGT\\source_TGTC.txt"
+  ],
+  "compiler": "gcc (GCC) 14.4.0",
+  "compile_flags": [
+    "-std=c99",
+    "-O2",
+    "-lm"
+  ],
+  "baseline_roots": {
+    "A": "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\encoding\\50%_qblt_encoded_96_0.025_0.1_0.01_0.001_random_random",
+    "B": "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\outputs\\result_note02_reproduction\\encoder\\B\\artifact",
+    "C": "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\outputs\\result_note02_reproduction\\encoder\\C\\artifact"
+  },
+  "baseline_candidate_coverage": "A/B fixed first4 prefixes only; full-stream historical q/replay unavailable; C reuse existing96block candidate log; do not infer missing A/B values",
+  "incomplete_policy": "No primary96block occupancy or32prefix bootstrap for incomplete arms; partial results descriptive only",
+  "unobserved_exact_degree_q": "NA; no pseudocount. C prediction NA if any positive nominal mass degree has zero attempts; report missing nominal mass",
+  "frozen_at": "2026-10-27T17:25:33.450496+09:00"
+}

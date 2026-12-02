@@ -1,0 +1,74 @@
+{
+  "root": "C:\\QBHLT_PHASE5_20261128_RESTORE",
+  "archive_count": 104,
+  "archive_command_errors": 19,
+  "pinned_native_tools": [
+    {
+      "tool": "cygwin1.dll",
+      "status": "EXACT_DEPLOYED_VAULT",
+      "sha256": "959048d1407074097af021708d87bdf5ac1a8f107ff963c8950cd6dc8f21afaf",
+      "package_sha256": null
+    },
+    {
+      "tool": "bash.exe",
+      "status": "EXACT_DEPLOYED_VAULT",
+      "sha256": "df601377e3c85f60df06a5a1b3be87ec2b1892580be86bd39d51e42c03bee2b1",
+      "package_sha256": null
+    },
+    {
+      "tool": "python3.12.exe",
+      "status": "EXACT_DEPLOYED_VAULT",
+      "sha256": "831786047d0c3f0cb6ab99fa2a13a57e478b8bd8398a93b69b7333bcd52f5e1e",
+      "package_sha256": null
+    },
+    {
+      "tool": "gcc.exe",
+      "status": "EXACT_DEPLOYED_VAULT",
+      "sha256": "da7f5cee1bea2903bb76512312fda5d025dc2259e7fba3b9dbac82118e868600",
+      "package_sha256": null
+    },
+    {
+      "tool": "g++.exe",
+      "status": "EXACT_DEPLOYED_VAULT",
+      "sha256": "86bec0e6bef5057ab9065082633d430db5bc443a74489452798818cb0e0c0bd3",
+      "package_sha256": null
+    },
+    {
+      "tool": "as.exe",
+      "status": "EXACT_DEPLOYED_VAULT",
+      "sha256": "c314b4bfd253cdc2acb9955d1599acb6ca8cf6314730165f7c8c3bbeadc9f7aa",
+      "package_sha256": null
+    },
+    {
+      "tool": "ld.exe",
+      "status": "EXACT_DEPLOYED_VAULT",
+      "sha256": "f6b6e5e8f2148173e814cce5bd662c984b8886ebe5e2f9c4bc37236a7dea242e",
+      "package_sha256": null
+    }
+  ],
+  "installed_windows_python_files": 2125,
+  "versions": {
+    "cygwin_python": {
+      "rc": 3221225781,
+      "stdout": "",
+      "stderr": ""
+    },
+    "cygwin_gcc": {
+      "rc": 3221225781,
+      "stdout": "",
+      "stderr": ""
+    },
+    "windows_python": {
+      "rc": 0,
+      "stdout": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]\r\nC:\\QBHLT_PHASE5_20261128_RESTORE\\python\\python.exe\r\n2.3.5\r\nC:\\QBHLT_PHASE5_20261128_RESTORE\\python\\Lib\\site-packages\\numpy\\__init__.py\r\n",
+      "stderr": ""
+    }
+  },
+  "host_providers": [
+    "C:\\WINDOWS\\System32\\tar.exe",
+    "C:\\WINDOWS\\System32",
+    "Windows NTFS and DLL search infrastructure"
+  ],
+  "seconds": 30.99,
+  "process_path": "C:\\QBHLT_PHASE5_20261128_RESTORE\\cygwin\\bin"
+}

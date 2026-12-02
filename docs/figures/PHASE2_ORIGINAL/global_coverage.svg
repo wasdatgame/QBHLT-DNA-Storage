@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="815" height="435" preserveAspectRatio="xMinYMin meet" viewBox="0 0 815 435" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="815" height="435"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-435)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="815" height="435" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="24" y="407" style="font-family: Helvetica-Bold; font-size: 19px;fill: rgb(12%,16%,20%); stroke:none;" transform="translate(0,814) scale(1,-1)">Global-only uncovered source symbols</text>
+			<text x="25" y="387" style="font-family: Helvetica; font-size: 10px;fill: rgb(12%,16%,20%); stroke:none;" transform="translate(0,774) scale(1,-1)">All selected complete H graphs in these groups. Combined local + global coverage is separate.</text>
+			<text x="88" y="350" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(12%,16%,20%); stroke:none;" transform="translate(0,700) scale(1,-1)">Uncovered per million symbol positions</text>
+			<text x="382.3095" y="18" style="font-family: Helvetica; font-size: 11px;fill: rgb(12%,16%,20%); stroke:none;" transform="translate(0,36) scale(1,-1)">Cohort and global law</text>
+			<path d="M 137.642857,62 L 137.642857,339 Z" style="stroke: rgb(84%,87%,89%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="114.85285714285715" y="46" style="font-family: Helvetica; font-size: 10px;fill: rgb(12%,16%,20%); stroke:none;" transform="translate(0,92) scale(1,-1)">design G0</text>
+			<path d="M 236.928571,62 L 236.928571,339 Z" style="stroke: rgb(84%,87%,89%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="211.35857142857142" y="46" style="font-family: Helvetica; font-size: 10px;fill: rgb(12%,16%,20%); stroke:none;" transform="translate(0,92) scale(1,-1)">design G2a</text>
+			<path d="M 336.214286,62 L 336.214286,339 Z" style="stroke: rgb(84%,87%,89%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="310.64428571428573" y="46" style="font-family: Helvetica; font-size: 10px;fill: rgb(12%,16%,20%); stroke:none;" transform="translate(0,92) scale(1,-1)">design G2b</text>
+			<path d="M 435.5,62 L 435.5,339 Z" style="stroke: rgb(84%,87%,89%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="421.325" y="46" style="font-family: Helvetica; font-size: 10px;fill: rgb(12%,16%,20%); stroke:none;" transform="translate(0,92) scale(1,-1)">S7 G0</text>
+			<path d="M 534.785714,62 L 534.785714,339 Z" style="stroke: rgb(84%,87%,89%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="517.8307142857143" y="46" style="font-family: Helvetica; font-size: 10px;fill: rgb(12%,16%,20%); stroke:none;" transform="translate(0,92) scale(1,-1)">S7 G2a</text>
+			<path d="M 634.071429,62 L 634.071429,339 Z" style="stroke: rgb(84%,87%,89%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="619.8964285714286" y="46" style="font-family: Helvetica; font-size: 10px;fill: rgb(12%,16%,20%); stroke:none;" transform="translate(0,92) scale(1,-1)">S8 G0</text>
+			<path d="M 733.357143,62 L 733.357143,339 Z" style="stroke: rgb(84%,87%,89%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="716.4021428571428" y="46" style="font-family: Helvetica; font-size: 10px;fill: rgb(12%,16%,20%); stroke:none;" transform="translate(0,92) scale(1,-1)">S8 G2a</text>
+			<path d="M 88,62 L 783,62 Z" style="stroke: rgb(84%,87%,89%); stroke-linecap: butt; stroke-width: 0.65;"/>
+			<text x="74.44" y="59.0" style="font-family: Helvetica; font-size: 10px;fill: rgb(12%,16%,20%); stroke:none;" transform="translate(0,118) scale(1,-1)">0</text>
+			<path d="M 88,131.25 L 783,131.25 Z" style="stroke: rgb(84%,87%,89%); stroke-linecap: butt; stroke-width: 0.65;"/>
+			<text x="68.88" y="128.25" style="font-family: Helvetica; font-size: 10px;fill: rgb(12%,16%,20%); stroke:none;" transform="translate(0,256) scale(1,-1)">50</text>
+			<path d="M 88,200.5 L 783,200.5 Z" style="stroke: rgb(84%,87%,89%); stroke-linecap: butt; stroke-width: 0.65;"/>
+			<text x="63.32" y="197.5" style="font-family: Helvetica; font-size: 10px;fill: rgb(12%,16%,20%); stroke:none;" transform="translate(0,395) scale(1,-1)">100</text>
+			<path d="M 88,269.75 L 783,269.75 Z" style="stroke: rgb(84%,87%,89%); stroke-linecap: butt; stroke-width: 0.65;"/>
+			<text x="63.32" y="266.75" style="font-family: Helvetica; font-size: 10px;fill: rgb(12%,16%,20%); stroke:none;" transform="translate(0,533) scale(1,-1)">150</text>
+			<path d="M 88,339 L 783,339 Z" style="stroke: rgb(84%,87%,89%); stroke-linecap: butt; stroke-width: 0.65;"/>
+			<text x="63.32" y="336.0" style="font-family: Helvetica; font-size: 10px;fill: rgb(12%,16%,20%); stroke:none;" transform="translate(0,672) scale(1,-1)">200</text>
+			<path d="M 88,62 L 783,62 Z" style="stroke: rgb(12%,16%,20%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<path d="M 88,62 L 88,339 Z" style="stroke: rgb(12%,16%,20%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<rect x="100.90714285714286" y="62.0" width="24.4904761904762" height="175.3291377314815" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,40%,52%); fill-rule: evenodd;"/>
+			<rect x="200.19285714285712" y="62.0" width="24.490476190476215" height="233.7721836419753" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,40%,52%); fill-rule: evenodd;"/>
+			<rect x="299.4785714285714" y="62.0" width="24.490476190476215" height="225.42317708333331" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,40%,52%); fill-rule: evenodd;"/>
+			<rect x="398.7642857142857" y="62.0" width="24.490476190476215" height="161.397804206944" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,40%,52%); fill-rule: evenodd;"/>
+			<rect x="498.04999999999995" y="62.0" width="24.49047619047633" height="182.5518853408638" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,40%,52%); fill-rule: evenodd;"/>
+			<rect x="597.3357142857143" y="62.0" width="24.490476190476215" height="142.73370116692033" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,40%,52%); fill-rule: evenodd;"/>
+			<rect x="696.6214285714285" y="62.0" width="24.490476190476215" height="152.9289655359861" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,40%,52%); fill-rule: evenodd;"/>
+			<rect x="100" y="357" width="10" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,40%,52%); fill-rule: evenodd;"/>
+			<text x="114" y="357" style="font-family: Helvetica; font-size: 9px;fill: rgb(12%,16%,20%); stroke:none;" transform="translate(0,714) scale(1,-1)">Realized</text>
+			<rect x="125.39761904761906" y="62.0" width="24.49047619047616" height="154.17573523249953" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(73%,28%,16%); fill-rule: evenodd;"/>
+			<rect x="224.68333333333334" y="62.0" width="24.490476190476187" height="172.70291233894093" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(73%,28%,16%); fill-rule: evenodd;"/>
+			<rect x="323.9690476190476" y="62.0" width="24.49047619047616" height="174.06998485920437" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(73%,28%,16%); fill-rule: evenodd;"/>
+			<rect x="423.2547619047619" y="62.0" width="24.49047619047616" height="154.17573523249953" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(73%,28%,16%); fill-rule: evenodd;"/>
+			<rect x="522.5404761904763" y="62.0" width="24.4904761904761" height="172.70291233894093" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(73%,28%,16%); fill-rule: evenodd;"/>
+			<rect x="621.8261904761905" y="62.0" width="24.490476190476215" height="154.17573523249953" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(73%,28%,16%); fill-rule: evenodd;"/>
+			<rect x="721.1119047619047" y="62.0" width="24.490476190476215" height="172.70291233894093" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(73%,28%,16%); fill-rule: evenodd;"/>
+			<rect x="245" y="357" width="10" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(73%,28%,16%); fill-rule: evenodd;"/>
+			<text x="259" y="357" style="font-family: Helvetica; font-size: 9px;fill: rgb(12%,16%,20%); stroke:none;" transform="translate(0,714) scale(1,-1)">Uniform nominal</text>
+			<rect x="149.88809523809522" y="62.0" width="24.490476190476215" height="185.7953079074127" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(36%,28%,57%); fill-rule: evenodd;"/>
+			<rect x="249.17380952380952" y="62.0" width="24.490476190476187" height="208.6469325288847" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(36%,28%,57%); fill-rule: evenodd;"/>
+			<rect x="348.4595238095238" y="62.0" width="24.490476190476272" height="210.12825934708565" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(36%,28%,57%); fill-rule: evenodd;"/>
+			<rect x="447.74523809523805" y="62.0" width="24.490476190476215" height="161.65148214554364" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(36%,28%,57%); fill-rule: evenodd;"/>
+			<rect x="547.0309523809524" y="62.0" width="24.490476190476215" height="181.22777661854846" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(36%,28%,57%); fill-rule: evenodd;"/>
+			<rect x="646.3166666666667" y="62.0" width="24.490476190476215" height="144.7773122143371" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(36%,28%,57%); fill-rule: evenodd;"/>
+			<rect x="745.6023809523809" y="62.0" width="24.490476190476215" height="162.1917601931131" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(36%,28%,57%); fill-rule: evenodd;"/>
+			<rect x="390" y="357" width="10" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(36%,28%,57%); fill-rule: evenodd;"/>
+			<text x="404" y="357" style="font-family: Helvetica; font-size: 9px;fill: rgb(12%,16%,20%); stroke:none;" transform="translate(0,714) scale(1,-1)">Uniform given row degrees</text>
+		</g>
+	</g>
+</svg>

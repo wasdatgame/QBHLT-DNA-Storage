@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="815" height="435" preserveAspectRatio="xMinYMin meet" viewBox="0 0 815 435" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="815" height="435"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-435)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="815" height="435" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="24" y="407" style="font-family: Helvetica-Bold; font-size: 19px;fill: rgb(12%,16%,20%); stroke:none;" transform="translate(0,814) scale(1,-1)">Degree-one Global rows in the design replay records</text>
+			<text x="25" y="387" style="font-family: Helvetica; font-size: 10px;fill: rgb(12%,16%,20%); stroke:none;" transform="translate(0,774) scale(1,-1)">Recorded row IDs, removing the Stage 1 closure. 568 Stage 1 failures per arm and checkpoint.</text>
+			<text x="88" y="350" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(12%,16%,20%); stroke:none;" transform="translate(0,700) scale(1,-1)">Residual degree-one rows per checkpoint</text>
+			<text x="374.967" y="18" style="font-family: Helvetica; font-size: 11px;fill: rgb(12%,16%,20%); stroke:none;" transform="translate(0,36) scale(1,-1)">Additional read budget H</text>
+			<path d="M 88,62 L 88,339 Z" style="stroke: rgb(84%,87%,89%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="82.72" y="46" style="font-family: Helvetica; font-size: 10px;fill: rgb(12%,16%,20%); stroke:none;" transform="translate(0,92) scale(1,-1)">1k</text>
+			<path d="M 187.285714,62 L 187.285714,339 Z" style="stroke: rgb(84%,87%,89%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="182.00571428571428" y="46" style="font-family: Helvetica; font-size: 10px;fill: rgb(12%,16%,20%); stroke:none;" transform="translate(0,92) scale(1,-1)">3k</text>
+			<path d="M 286.571429,62 L 286.571429,339 Z" style="stroke: rgb(84%,87%,89%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="281.2914285714286" y="46" style="font-family: Helvetica; font-size: 10px;fill: rgb(12%,16%,20%); stroke:none;" transform="translate(0,92) scale(1,-1)">5k</text>
+			<path d="M 385.857143,62 L 385.857143,339 Z" style="stroke: rgb(84%,87%,89%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="380.57714285714286" y="46" style="font-family: Helvetica; font-size: 10px;fill: rgb(12%,16%,20%); stroke:none;" transform="translate(0,92) scale(1,-1)">7k</text>
+			<path d="M 485.142857,62 L 485.142857,339 Z" style="stroke: rgb(84%,87%,89%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="479.86285714285714" y="46" style="font-family: Helvetica; font-size: 10px;fill: rgb(12%,16%,20%); stroke:none;" transform="translate(0,92) scale(1,-1)">9k</text>
+			<path d="M 584.428571,62 L 584.428571,339 Z" style="stroke: rgb(84%,87%,89%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="576.3685714285715" y="46" style="font-family: Helvetica; font-size: 10px;fill: rgb(12%,16%,20%); stroke:none;" transform="translate(0,92) scale(1,-1)">11k</text>
+			<path d="M 683.714286,62 L 683.714286,339 Z" style="stroke: rgb(84%,87%,89%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="675.6542857142857" y="46" style="font-family: Helvetica; font-size: 10px;fill: rgb(12%,16%,20%); stroke:none;" transform="translate(0,92) scale(1,-1)">13k</text>
+			<path d="M 783,62 L 783,339 Z" style="stroke: rgb(84%,87%,89%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="774.94" y="46" style="font-family: Helvetica; font-size: 10px;fill: rgb(12%,16%,20%); stroke:none;" transform="translate(0,92) scale(1,-1)">15k</text>
+			<path d="M 88,62 L 783,62 Z" style="stroke: rgb(84%,87%,89%); stroke-linecap: butt; stroke-width: 0.65;"/>
+			<text x="74.44" y="59.0" style="font-family: Helvetica; font-size: 10px;fill: rgb(12%,16%,20%); stroke:none;" transform="translate(0,118) scale(1,-1)">0</text>
+			<path d="M 88,108.166667 L 783,108.166667 Z" style="stroke: rgb(84%,87%,89%); stroke-linecap: butt; stroke-width: 0.65;"/>
+			<text x="74.44" y="105.16666666666666" style="font-family: Helvetica; font-size: 10px;fill: rgb(12%,16%,20%); stroke:none;" transform="translate(0,210) scale(1,-1)">2</text>
+			<path d="M 88,154.333333 L 783,154.333333 Z" style="stroke: rgb(84%,87%,89%); stroke-linecap: butt; stroke-width: 0.65;"/>
+			<text x="74.44" y="151.33333333333331" style="font-family: Helvetica; font-size: 10px;fill: rgb(12%,16%,20%); stroke:none;" transform="translate(0,302) scale(1,-1)">4</text>
+			<path d="M 88,200.5 L 783,200.5 Z" style="stroke: rgb(84%,87%,89%); stroke-linecap: butt; stroke-width: 0.65;"/>
+			<text x="74.44" y="197.5" style="font-family: Helvetica; font-size: 10px;fill: rgb(12%,16%,20%); stroke:none;" transform="translate(0,395) scale(1,-1)">6</text>
+			<path d="M 88,246.666667 L 783,246.666667 Z" style="stroke: rgb(84%,87%,89%); stroke-linecap: butt; stroke-width: 0.65;"/>
+			<text x="74.44" y="243.66666666666666" style="font-family: Helvetica; font-size: 10px;fill: rgb(12%,16%,20%); stroke:none;" transform="translate(0,487) scale(1,-1)">8</text>
+			<path d="M 88,292.833333 L 783,292.833333 Z" style="stroke: rgb(84%,87%,89%); stroke-linecap: butt; stroke-width: 0.65;"/>
+			<text x="68.88" y="289.83333333333337" style="font-family: Helvetica; font-size: 10px;fill: rgb(12%,16%,20%); stroke:none;" transform="translate(0,579) scale(1,-1)">10</text>
+			<path d="M 88,339 L 783,339 Z" style="stroke: rgb(84%,87%,89%); stroke-linecap: butt; stroke-width: 0.65;"/>
+			<text x="68.88" y="336.0" style="font-family: Helvetica; font-size: 10px;fill: rgb(12%,16%,20%); stroke:none;" transform="translate(0,672) scale(1,-1)">12</text>
+			<path d="M 88,62 L 783,62 Z" style="stroke: rgb(12%,16%,20%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<path d="M 88,62 L 88,339 Z" style="stroke: rgb(12%,16%,20%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<polyline points="88 104.1027, 137.6429 135.6391, 187.2857 159.6571, 236.9286 179.1642, 286.5714 194.4853, 336.2143 206.7991, 385.8571 217.528, 435.5 228.7446, 485.1429 236.4255, 534.7857 244.1064, 584.4286 250.2836, 634.0714 254.9978, 683.7143 259.8339, 733.3571 263.4915, 783 266.9459" style="stroke: rgb(12%,40%,52%); stroke-linecap: butt; stroke-width: 2.0; fill: None; fill-rule: evenodd;"/>
+			<path d="M 100,361 L 112,361 Z" style="stroke: rgb(12%,40%,52%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="115" y="358" style="font-family: Helvetica; font-size: 9px;fill: rgb(12%,16%,20%); stroke:none;" transform="translate(0,716) scale(1,-1)">G0</text>
+			<polyline points="88 111.9868, 137.6429 150.4726, 187.2857 179.2048, 236.9286 203.2229, 286.5714 221.7952, 336.2143 236.588, 385.8571 249.4708, 435.5 262.0285, 485.1429 271.8226, 534.7857 280.7227, 584.4286 287.7534, 634.0714 293.6055, 683.7143 299.2138, 733.3571 303.2777, 783 307.2198" style="stroke: rgb(73%,28%,16%); stroke-linecap: butt; stroke-width: 2.0; fill: None; fill-rule: evenodd;"/>
+			<path d="M 240,361 L 252,361 Z" style="stroke: rgb(73%,28%,16%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="255" y="358" style="font-family: Helvetica; font-size: 9px;fill: rgb(12%,16%,20%); stroke:none;" transform="translate(0,716) scale(1,-1)">G2a</text>
+			<polyline points="88 109.9142, 137.6429 146.9369, 187.2857 174.3281, 236.9286 197.3301, 286.5714 214.6832, 336.2143 229.029, 385.8571 241.5461, 435.5 253.7786, 485.1429 263.207, 534.7857 271.7413, 584.4286 278.5688, 634.0714 283.8113, 683.7143 289.1351, 733.3571 293.1178, 783 296.8973" style="stroke: rgb(36%,28%,57%); stroke-linecap: butt; stroke-width: 2.0; fill: None; fill-rule: evenodd; stroke-dasharray: 6, 3;"/>
+			<path d="M 380,361 L 392,361 Z" style="stroke: rgb(36%,28%,57%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="395" y="358" style="font-family: Helvetica; font-size: 9px;fill: rgb(12%,16%,20%); stroke:none;" transform="translate(0,716) scale(1,-1)">G2b</text>
+		</g>
+	</g>
+</svg>

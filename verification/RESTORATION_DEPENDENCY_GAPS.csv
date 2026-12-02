@@ -1,0 +1,10 @@
+﻿component,status,evidence,remaining_limit
+Vault,PASS,"EVIDENCE/VAULT_RECHECK.json; 30,868 objects",Verified bytes and lengths
+Public lineage records,PASS_WITH_SUPPLEMENT,64 pinned JSON in EVIDENCE/PUBLIC_FIXTURE/SUPPLEMENT,Phase 4 Vault did not contain the standalone public bindings
+Cygwin whole environment,FIXTURE_PASS_OTHER_INSTALL_NOT_VERIFIED,EVIDENCE/PACKAGE_EXTRACTION.json; CYGWIN_MOUNT_RESTORATION.json,Unneeded symlink entries and full installer hooks not verified
+Actual DLL paths,PASS_IN_OBSERVED_SCOPE,EVIDENCE/PUBLIC_FIXTURE/RUNS.json,Selection of observable process modules. Full filesystem tracing and all descendants unverified
+Offline GCC,PASS_OUTPUT_BINARY_NOT_IDENTICAL,EVIDENCE/PUBLIC_FIXTURE/SCOPE_AND_PROOF.json,Rebuilt PMF/CDF probe output exact. Old/new executable byte digests differ
+Windows host,EXTERNAL_REQUIRED,"System32 tar, NTFS, OS DLLs and Job Object APIs",Other OS versions not tested
+Absolute-path preparation tools,KEEP_UNTESTED,Phase 4 and active fixture command evidence,"Legacy locked paths, shared seed manifest and old HELDOUT-bound preflight not used"
+Test Controller,PASS_SYNTHETIC_ONLY,EVIDENCE/SCHEDULER_SMOKE.json,No full production or H20 authorization path executed
+Non-selected C / A / B,KEEP,Phase 4 classification plus Phase 5 overlay,No per-file alternative or complete regeneration proof

@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "stage2_min_tau_sums": {
+    "G0": [
+      1032,
+      1062
+    ],
+    "G2a": [
+      990,
+      1018
+    ]
+  },
+  "delta_M7_exact_numerator": -42000,
+  "delta_M7_exact_denominator": 288,
+  "new_encoding_loss": 0,
+  "new_ceiling_loss": 0,
+  "pairing_status": "PASS",
+  "G0_tau_regression_288": "PASS",
+  "candidate": "G2a",
+  "independent_review": "PENDING",
+  "input_sha256": {
+    "G0_TAU_288.csv": "acd43da947a0b2fe694726e990d7421bdd320830486142cf7fca7dcd38c035b9",
+    "G2a_TAU_288.csv": "c9de41ac22c084e1224de79c7b7045bda88cd1e813ee28a56171e815a962a39a",
+    "PAIRING_SUMMARY.json": "e1db2ea9e2e6f5c1a5264875b3cbee056b291398f4970d3050af47e088a3b7f6",
+    "G0_TUNING_TAU_REGRESSION.json": "f21dbf38ef26f293c2af87dd30b19026202d0fdba8b8cc1f73294c9b5cd524c3",
+    "RESERVED_READ_APPROVAL_BINDING.json": "008b2ffda876262a917a5757cbb8ac2cbf350d0f23d00cf56b6214ba95bdc836"
+  },
+  "reserved_contract_sha256": "37ddbd74c7da547e3c69e20848ce09a2992baf911dce3fcf41725cc1d3fb4f40",
+  "heldout_opened": false
+}

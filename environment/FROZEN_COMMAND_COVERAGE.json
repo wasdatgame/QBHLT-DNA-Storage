@@ -1,0 +1,82 @@
+{
+  "S7": {
+    "source": "C:/캡스톤 프로젝트/RESEARCH_TREE/omega_protocol/v1_global_stage/g2_s7_prelaunch_v1/CELL_COMMANDS_1664.jsonl",
+    "counts": {
+      "cells": 1664,
+      "sample": 1664,
+      "cluster": 1664,
+      "local": 1664,
+      "trace": 1664,
+      "ceiling": 128,
+      "extend_trace": 1664
+    },
+    "native_or_script_paths": {
+      "sample": [
+        "$USER_PROFILE/.cache/qblt-reproduction-tools/cygwin/bin/bash.exe",
+        "$USER_PROFILE/.cache/qblt-reproduction-tools/cygwin/bin/python3.12.exe",
+        "C:/캡스톤 프로젝트/RESEARCH_TREE/outputs/result_note02_reproduction/decoder/source/sampling_total_gaussian_file.py"
+      ],
+      "cluster": [
+        "$USER_PROFILE/.cache/qblt-reproduction-tools/cygwin/bin/bash.exe",
+        "C:/캡스톤 프로젝트/RESEARCH_TREE/outputs/result_note02_reproduction/decoder/source/qblt_exact_cluster_consensus_crc.exe"
+      ],
+      "local": [
+        "$USER_PROFILE/.cache/qblt-reproduction-tools/cygwin/bin/bash.exe",
+        "$USER_PROFILE/.cache/qblt-reproduction-tools/cygwin/bin/python3.12.exe",
+        "C:/캡스톤 프로젝트/RESEARCH_TREE/outputs/result_note02_reproduction/decoder/source/decoding_file.py"
+      ],
+      "trace": [
+        "$USER_PROFILE/.cache/qblt-reproduction-tools/cygwin/bin/bash.exe",
+        "C:/캡스톤 프로젝트/RESEARCH_TREE/omega_protocol/v1_global_stage/posthoc_stage2_trace_288/build/qblt_fallback_stage2_trace.exe"
+      ],
+      "ceiling": [
+        "$USER_PROFILE/.cache/qblt-reproduction-tools/cygwin/bin/bash.exe",
+        "C:/캡스톤 프로젝트/RESEARCH_TREE/omega_protocol/v1_diagnostics/instrumentation/ceiling_driver.exe"
+      ],
+      "extend_trace": [
+        "$USER_PROFILE/.cache/qblt-reproduction-tools/cygwin/bin/bash.exe",
+        "C:/캡스톤 프로젝트/RESEARCH_TREE/omega_protocol/v1_global_stage/posthoc_stage2_trace_288/build/qblt_fallback_stage2_trace.exe"
+      ]
+    }
+  },
+  "S8": {
+    "source": "C:/캡스톤 프로젝트/RESEARCH_TREE/omega_protocol/v1_global_stage/g2_s8_preparation_v1/CONFIRM_CELL_COMMANDS_1664.jsonl",
+    "counts": {
+      "cells": 1664,
+      "sample": 1664,
+      "cluster": 1664,
+      "local": 1664,
+      "trace": 1664,
+      "ceiling": 128,
+      "extend_trace": 1664
+    },
+    "native_or_script_paths": {
+      "sample": [
+        "$USER_PROFILE/.cache/qblt-reproduction-tools/cygwin/bin/bash.exe",
+        "$USER_PROFILE/.cache/qblt-reproduction-tools/cygwin/bin/python3.12.exe",
+        "C:/캡스톤 프로젝트/RESEARCH_TREE/outputs/result_note02_reproduction/decoder/source/sampling_total_gaussian_file.py"
+      ],
+      "cluster": [
+        "$USER_PROFILE/.cache/qblt-reproduction-tools/cygwin/bin/bash.exe",
+        "C:/캡스톤 프로젝트/RESEARCH_TREE/outputs/result_note02_reproduction/decoder/source/qblt_exact_cluster_consensus_crc.exe"
+      ],
+      "local": [
+        "$USER_PROFILE/.cache/qblt-reproduction-tools/cygwin/bin/bash.exe",
+        "$USER_PROFILE/.cache/qblt-reproduction-tools/cygwin/bin/python3.12.exe",
+        "C:/캡스톤 프로젝트/RESEARCH_TREE/outputs/result_note02_reproduction/decoder/source/decoding_file.py"
+      ],
+      "trace": [
+        "$USER_PROFILE/.cache/qblt-reproduction-tools/cygwin/bin/bash.exe",
+        "C:/캡스톤 프로젝트/RESEARCH_TREE/omega_protocol/v1_global_stage/posthoc_stage2_trace_288/build/qblt_fallback_stage2_trace.exe"
+      ],
+      "ceiling": [
+        "$USER_PROFILE/.cache/qblt-reproduction-tools/cygwin/bin/bash.exe",
+        "C:/캡스톤 프로젝트/RESEARCH_TREE/omega_protocol/v1_diagnostics/instrumentation/ceiling_driver.exe"
+      ],
+      "extend_trace": [
+        "$USER_PROFILE/.cache/qblt-reproduction-tools/cygwin/bin/bash.exe",
+        "C:/캡스톤 프로젝트/RESEARCH_TREE/omega_protocol/v1_global_stage/posthoc_stage2_trace_288/build/qblt_fallback_stage2_trace.exe"
+      ]
+    }
+  }
+}

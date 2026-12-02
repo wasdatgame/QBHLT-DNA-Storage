@@ -1,0 +1,90 @@
+{
+  "RB1": {
+    "K": 288,
+    "states": [
+      259,
+      144,
+      29
+    ],
+    "weights": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "expected_degree_floor": 9.637110755116503,
+    "candidate_score": 0.22101849871650164,
+    "relaxed_optimum": 0.4849527687193092,
+    "absolute_gap": 0.26393427000280756,
+    "candidate_comparisons": [
+      {
+        "candidate": "RSD",
+        "surrogate": 0.21700748653948393,
+        "mean": 9.761289441709103,
+        "meets_floor": true
+      },
+      {
+        "candidate": "LOCAL_G1",
+        "surrogate": 0.20991383820554663,
+        "mean": 9.465431418350969,
+        "meets_floor": false
+      },
+      {
+        "candidate": "LOCAL_G2",
+        "surrogate": 0.2227653812396661,
+        "mean": 9.461145262168442,
+        "meets_floor": false
+      },
+      {
+        "candidate": "RB1",
+        "surrogate": 0.22101849871650164,
+        "mean": 9.637110755116503,
+        "meets_floor": true
+      }
+    ],
+    "coverage_probability_upper_bound": 4.116633979386022e-07
+  },
+  "G2a": {
+    "K": 864,
+    "states": [
+      778,
+      432,
+      86
+    ],
+    "weights": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "expected_degree_floor": 37.24705284506658,
+    "candidate_score": 0.20990764378195076,
+    "relaxed_optimum": 0.47899939000865205,
+    "absolute_gap": 0.2690917462267013,
+    "candidate_comparisons": [
+      {
+        "candidate": "G0",
+        "surrogate": 0.19613896154089497,
+        "mean": 37.706825566853254,
+        "meets_floor": true
+      },
+      {
+        "candidate": "GLOBAL_G1",
+        "surrogate": 0.19699264952209192,
+        "mean": 17.923638140451672,
+        "meets_floor": false
+      },
+      {
+        "candidate": "G2a",
+        "surrogate": 0.20990764378195076,
+        "mean": 37.24705284506658,
+        "meets_floor": true
+      },
+      {
+        "candidate": "G2b",
+        "surrogate": 0.20836381789378147,
+        "mean": 37.215098300709656,
+        "meets_floor": false
+      }
+    ],
+    "coverage_probability_upper_bound": 0.00012469524356602233
+  }
+}

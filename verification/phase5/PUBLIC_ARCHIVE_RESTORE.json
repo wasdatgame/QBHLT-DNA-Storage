@@ -1,0 +1,946 @@
+{
+  "status": "PASS",
+  "archive": {
+    "scope": "S7",
+    "key": "G0/r02_t01",
+    "root": "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\omega_protocol\\v1_global_stage\\g2_s7_prelaunch_v1\\m\\H15\\G0\\r02_t01",
+    "archive": "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\omega_protocol\\v1_global_stage\\g2_s7_prelaunch_v1\\m\\H15\\G0\\r02_t01\\review\\raw.tar.xz",
+    "manifest": "C:\\캡스톤 프로젝트\\RESEARCH_TREE\\omega_protocol\\v1_global_stage\\g2_s7_prelaunch_v1\\m\\H15\\G0\\r02_t01\\review\\RESTORE_SHA256.json",
+    "archive_sha256": "b7a0101a2dad43cba1255eadd12b7603882dbed3b7807e9edbb3a69abd27eda8",
+    "restore_manifest_sha256": "c154b9b89475f324728b03f0923d128024b27368a5176bd261d34e3401f1b2d4",
+    "status": "PASS_ARCHIVE_BYTES_AND_EXISTING_READBACK",
+    "archive_bytes": 35661848,
+    "contents": 408,
+    "stem_members": 195
+  },
+  "member_comparisons": [
+    {
+      "path": "C:\\QBHLT_PHASE5_20261128_RESTORE\\public_archive_restored02\\ceiling\\ceiling.csv",
+      "member": "ceiling/ceiling.csv",
+      "sha256": "8521b006591c809b53b5e18d4ebfcc84d827c077e80febae0d9e207e5860b66a",
+      "bytes": 3690
+    },
+    {
+      "path": "C:\\QBHLT_PHASE5_20261128_RESTORE\\public_archive_restored02\\clustered\\ACAA\\sampling_5000\\sample_001_crc_passed_consensus.txt",
+      "member": "clustered/ACAA/sampling_5000/sample_001_crc_passed_consensus.txt",
+      "sha256": "10ac19f178f073348efeedd5ace4ccb9c2bb5ac1741c1d869f628b85dd9c1452",
+      "bytes": 62282
+    },
+    {
+      "path": "C:\\QBHLT_PHASE5_20261128_RESTORE\\public_archive_restored02\\fallback\\fallback_per_trial.csv",
+      "member": "fallback/fallback_per_trial.csv",
+      "sha256": "32f8201b335ad06389c49c4f69c1d3bbfff6a2c143728a73b7b5d886651bf4b0",
+      "bytes": 90720
+    },
+    {
+      "path": "C:\\QBHLT_PHASE5_20261128_RESTORE\\public_archive_restored02\\r02_t01.csv",
+      "member": "r02_t01.csv",
+      "sha256": "2c33ae1e33edf9582f2ab308e1146a135e8775eb72bd5f29c34ac9c9c0d5d5a4",
+      "bytes": 10674607
+    },
+    {
+      "path": "C:\\QBHLT_PHASE5_20261128_RESTORE\\public_archive_restored02\\samples\\ACAA\\sampling_5000\\sample_001.txt",
+      "member": "samples/ACAA/sampling_5000/sample_001.txt",
+      "sha256": "55dea7354008993a18d4ed82496e5c2616f341880bd0d3b1b37df6fefc365c50",
+      "bytes": 1044133
+    },
+    {
+      "path": "C:\\QBHLT_PHASE5_20261128_RESTORE\\public_archive_restored02\\samples\\oligo_abundance_profile.csv",
+      "member": "samples/oligo_abundance_profile.csv",
+      "sha256": "b7daad3957f0660fff723486ea6d8f6dda4100635ead62b54c333952275e3ba6",
+      "bytes": 14823159
+    }
+  ],
+  "exact_csv_after_explicit_metadata_exclusion": [
+    {
+      "member": "clustered/summary_all.csv",
+      "fields": [
+        "clusters_file",
+        "crc_pass_consensus_file",
+        "input_file"
+      ],
+      "row_matches": 96
+    },
+    {
+      "member": "local/decode_results_all.csv",
+      "fields": [
+        "input_file"
+      ],
+      "row_matches": 96
+    },
+    {
+      "member": "samples/ACAA/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/ACAC/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/ACAT/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/ACGA/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/ACGC/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/ACGT/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/ACTA/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/ACTC/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/ACTT/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/AGAA/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/AGAC/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/AGAT/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/AGCA/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/AGCC/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/AGCT/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/AGTA/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/AGTC/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/AGTT/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/ATCA/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/ATCC/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/ATCT/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/ATGA/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/ATGC/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/ATGT/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/CACA/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/CACC/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/CACT/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/CAGA/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/CAGC/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/CAGT/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/CATA/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/CATC/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/CATT/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/CGAA/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/CGAC/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/CGAT/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/CGTA/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/CGTC/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/CGTT/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/CTAA/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/CTAC/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/CTAT/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/CTCA/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/CTCC/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/CTCT/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/CTGA/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/CTGC/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/CTGT/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/GACA/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/GACC/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/GACT/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/GAGA/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/GAGC/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/GAGT/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/GATA/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/GATC/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/GATT/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/GCAA/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/GCAC/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/GCAT/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/GCTA/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/GCTC/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/GCTT/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/GTAA/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/GTAC/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/GTAT/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/GTCA/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/GTCC/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/GTCT/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/GTGA/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/GTGC/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/GTGT/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/manifest_all.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 96
+    },
+    {
+      "member": "samples/TACA/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/TACC/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/TACT/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/TAGA/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/TAGC/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/TAGT/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/TCAA/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/TCAC/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/TCAT/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/TCGA/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/TCGC/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/TCGT/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/TCTA/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/TCTC/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/TCTT/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/TGAA/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/TGAC/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/TGAT/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/TGCA/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/TGCC/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/TGCT/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/TGTA/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/TGTC/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    },
+    {
+      "member": "samples/TGTT/manifest.csv",
+      "fields": [
+        "elapsed_seconds",
+        "input_name",
+        "output_file"
+      ],
+      "row_matches": 1
+    }
+  ],
+  "seconds": 1.6075987999793142
+}

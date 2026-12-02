@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "source": "frozen AuditController, synthetic path only",
+  "primary": [
+    {
+      "path": "C:\\QBHLT_PHASE5_20261128_RESTORE\\project\\omega_protocol\\v1_global_stage\\g2_s7_operational_audit_v1\\controller.py",
+      "sha256": "a8e1ed468304f0b0a1facbd0c43f9dd6d249b82813499f67e72403141d02e8db"
+    },
+    {
+      "path": "C:\\QBHLT_PHASE5_20261128_RESTORE\\project\\omega_protocol\\v1_global_stage\\g2_s7_operational_audit_v1\\operating_guard.py",
+      "sha256": "a4fc8466bcbd0134d1129daf9a7f51aee915ac1e8728f3c2e476af684836aa1a"
+    },
+    {
+      "path": "C:\\QBHLT_PHASE5_20261128_RESTORE\\project\\omega_protocol\\v1_global_stage\\g2_s7_readiness_v1\\readiness_controller.py",
+      "sha256": "feef107cbc80c042d48eb2de1b03911903fcf84c33924518a7b4cb92f726c9b1"
+    },
+    {
+      "path": "C:\\QBHLT_PHASE5_20261128_RESTORE\\project\\omega_protocol\\v1_global_stage\\g2_s7_readiness_v1\\replay_readiness.py",
+      "sha256": "e13c0b52dd3732d7199ab7b65f0f62e58556c02bf8a0b71cf7343c270b1d2ff5"
+    },
+    {
+      "path": "C:\\QBHLT_PHASE5_20261128_RESTORE\\project\\omega_protocol\\v1_global_stage\\g1_tuning\\windows_process_tree_v8.py",
+      "sha256": "6241a249be5349b630b06872b79d5785d7fcb90431edc9f7c898534da9dfedf7"
+    }
+  ],
+  "first": [
+    {
+      "disposition": "EXECUTED",
+      "key": "small_b",
+      "token": "35135aaa6cc23891b40cb3f378c53a17a1127210ce60e125ccf03efcfdaec458",
+      "process_tree_empty": true
+    },
+    {
+      "disposition": "EXECUTED",
+      "key": "small_a",
+      "token": "4fc82b26aecb47d2868c4efbe3581732a3e7cbcc6c2efb32062c08170a05eeb8",
+      "process_tree_empty": true
+    }
+  ],
+  "second": [
+    {
+      "disposition": "REUSED",
+      "key": "small_a",
+      "process_tree_empty": true,
+      "token": "4fc82b26aecb47d2868c4efbe3581732a3e7cbcc6c2efb32062c08170a05eeb8"
+    },
+    {
+      "disposition": "REUSED",
+      "key": "small_b",
+      "process_tree_empty": true,
+      "token": "35135aaa6cc23891b40cb3f378c53a17a1127210ce60e125ccf03efcfdaec458"
+    }
+  ],
+  "production_controller_executed": false
+}

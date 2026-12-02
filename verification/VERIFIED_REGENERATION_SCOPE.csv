@@ -1,0 +1,12 @@
+﻿asset,count,status,test_basis,limit
+Public H and oligo,64,EXACT_FIXTURE,"32 Quad-Block; H/oligo and 48,000 DNA rows",Public fixture only
+Public Stage 1 Raw Read,96,EXACT_FIXTURE,Native sampler relocation kept fixed seed and arguments,Does not claim native replay for all Cell
+Public CRC Consensus,96,EXACT_FIXTURE,Native consensus and CRC after sampling,Does not claim native replay for all Cell
+Public Stage 2 trace/fallback/ceiling,3,EXACT_FIXTURE,Native fallback and structural ceiling,Does not claim native replay for all Cell
+Retained archive members,6,EXACT_RESTORED_FIXTURE,Representative tar.xz member extraction and regenerated output,Full member extraction reused original verified receipts
+§7 and §8 raw.tar.xz,3328,EXACT_CURRENT_ARCHIVE_AND_PRIOR_READBACK,Current archive file sha and both commit and restore capsule hashes,Not a native replay
+Uncompressed Stage 1/2 archive duplicates,654680,EXACT_CURRENT_FILE_VS_ARCHIVE_MEMBER_HASH,Current source read against archived member original SHA; full archive verified,Return to original path requires archive restoration
+Pool.txt,256,EXACT_CONCATENATION,Actual file and fixed existing oligo sequence hashing,Oligo shards and input binding files must remain
+Pool source-symbol mirrors,24540,EXACT_VAULT_SOURCE,Candidate bytes match the canonical Phase 4 source object,Physical source filenames require restoration before native run
+Python source-backed cache,966,SOURCE_LINK_VERIFIED,Actual cache not frozen and adjacent source SHA verified,Regenerate via Python. Old pyc header clock not claimed
+Other originals,,KEEP_UNVERIFIED,No full replay or verified counterpart,Do not delete unlisted files

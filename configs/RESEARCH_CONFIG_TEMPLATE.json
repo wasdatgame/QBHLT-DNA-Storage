@@ -1,0 +1,87 @@
+{
+  "schema_version": "QBHLT-FUTURE-RESEARCH-DRAFT-1",
+  "status": "DRAFT_NO_EXECUTION_AUTHORITY",
+  "study": {
+    "name": null,
+    "stage": "SMALL_EXPLORATORY_PREPARATION",
+    "comparison_arms": [],
+    "require_independent_prelaunch_review": true,
+    "approval_receipt": null
+  },
+  "distribution": {
+    "local": {
+      "path": null,
+      "sha256": null,
+      "format": "LOADER_DEFINITION_ONLY"
+    },
+    "global": {
+      "path": null,
+      "sha256": null,
+      "format": "LOADER_DEFINITION_ONLY"
+    }
+  },
+  "geometry": {
+    "file_symbols": 288,
+    "local_strands": 432,
+    "global_symbols": 864,
+    "global_strands": 204,
+    "files_per_quad_block": 3
+  },
+  "selector": {
+    "policy": "B",
+    "same_in_both_arms": true
+  },
+  "randomness": {
+    "namespace": null,
+    "families": 64,
+    "trials": 13,
+    "seed_registry": null,
+    "collision_report": null,
+    "shared_sampling_and_local_crn": true,
+    "frozen_prefix_order": null
+  },
+  "channel": {
+    "contract_path": null,
+    "contract_sha256": null,
+    "abundance_and_crc_interpretation": null
+  },
+  "budget": {
+    "stage1_reads": 5000,
+    "stage2_first": 0,
+    "stage2_stride": 1000,
+    "h15_initial_max": 15000,
+    "h20_max_if_predeclared_gate": 20000,
+    "extension_gate": null
+  },
+  "resources": {
+    "max_workers": 4,
+    "threads_per_native_job": 1,
+    "task_reserve_bytes": 400000000,
+    "ram_floor_bytes": 3000000000,
+    "ram_reserved_per_slot_bytes": 700000000,
+    "disk_admission_floor_bytes": 22600000000,
+    "disk_emergency_floor_bytes": 20000000000,
+    "review_append_upper_bytes": 1000000000,
+    "plan_h15_bytes": 330000000000,
+    "plan_h20_increment_bytes": 58000000000
+  },
+  "analysis": {
+    "estimand": "FROZEN_REFERENCE_NOT_ADOPTED",
+    "alpha": null,
+    "cluster": "prefix",
+    "bootstrap_repeats": 10000,
+    "bootstrap_indices_file": null,
+    "horizon_censor": "INF"
+  },
+  "outputs": {
+    "candidate_workspace": null,
+    "measurement_root": null,
+    "review_bundle_root": null,
+    "output_root_not_under_signed_runs": true
+  },
+  "binding": {
+    "config_schema_is_consumed_by_current_controllers": false,
+    "phase5_restore_test": "NOT_PERFORMED",
+    "required_new_binding_id": null
+  }
+}

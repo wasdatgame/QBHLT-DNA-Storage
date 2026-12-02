@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="490" height="226" preserveAspectRatio="xMinYMin meet" viewBox="0 0 490 226" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="490" height="226"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-226)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="8" y="215" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(8%,15%,20%); stroke:none;" transform="translate(0,430) scale(1,-1)">Replicate count</text>
+			<path d="M 52,36 L 470,36 Z" style="stroke: rgb(83%,88%,89%); stroke-linecap: butt; stroke-width: 0.48;"/>
+			<text x="41.7744" y="33.0" style="font-family: Helvetica; font-size: 7.6px;fill: rgb(29%,38%,42%); stroke:none;" transform="translate(0,66) scale(1,-1)">0</text>
+			<path d="M 52,52.333333 L 470,52.333333 Z" style="stroke: rgb(83%,88%,89%); stroke-linecap: butt; stroke-width: 0.48;"/>
+			<text x="33.3232" y="49.33333333333333" style="font-family: Helvetica; font-size: 7.6px;fill: rgb(29%,38%,42%); stroke:none;" transform="translate(0,98) scale(1,-1)">500</text>
+			<path d="M 52,68.666667 L 470,68.666667 Z" style="stroke: rgb(83%,88%,89%); stroke-linecap: butt; stroke-width: 0.48;"/>
+			<text x="29.0976" y="65.66666666666666" style="font-family: Helvetica; font-size: 7.6px;fill: rgb(29%,38%,42%); stroke:none;" transform="translate(0,131) scale(1,-1)">1000</text>
+			<path d="M 52,85 L 470,85 Z" style="stroke: rgb(83%,88%,89%); stroke-linecap: butt; stroke-width: 0.48;"/>
+			<text x="29.0976" y="82.0" style="font-family: Helvetica; font-size: 7.6px;fill: rgb(29%,38%,42%); stroke:none;" transform="translate(0,164) scale(1,-1)">1500</text>
+			<path d="M 52,101.333333 L 470,101.333333 Z" style="stroke: rgb(83%,88%,89%); stroke-linecap: butt; stroke-width: 0.48;"/>
+			<text x="29.0976" y="98.33333333333333" style="font-family: Helvetica; font-size: 7.6px;fill: rgb(29%,38%,42%); stroke:none;" transform="translate(0,196) scale(1,-1)">2000</text>
+			<path d="M 52,117.666667 L 470,117.666667 Z" style="stroke: rgb(83%,88%,89%); stroke-linecap: butt; stroke-width: 0.48;"/>
+			<text x="29.0976" y="114.66666666666667" style="font-family: Helvetica; font-size: 7.6px;fill: rgb(29%,38%,42%); stroke:none;" transform="translate(0,229) scale(1,-1)">2500</text>
+			<path d="M 52,134 L 470,134 Z" style="stroke: rgb(83%,88%,89%); stroke-linecap: butt; stroke-width: 0.48;"/>
+			<text x="29.0976" y="131.0" style="font-family: Helvetica; font-size: 7.6px;fill: rgb(29%,38%,42%); stroke:none;" transform="translate(0,262) scale(1,-1)">3000</text>
+			<path d="M 52,150.333333 L 470,150.333333 Z" style="stroke: rgb(83%,88%,89%); stroke-linecap: butt; stroke-width: 0.48;"/>
+			<text x="29.0976" y="147.33333333333331" style="font-family: Helvetica; font-size: 7.6px;fill: rgb(29%,38%,42%); stroke:none;" transform="translate(0,294) scale(1,-1)">3500</text>
+			<path d="M 52,166.666667 L 470,166.666667 Z" style="stroke: rgb(83%,88%,89%); stroke-linecap: butt; stroke-width: 0.48;"/>
+			<text x="29.0976" y="163.66666666666666" style="font-family: Helvetica; font-size: 7.6px;fill: rgb(29%,38%,42%); stroke:none;" transform="translate(0,327) scale(1,-1)">4000</text>
+			<path d="M 52,183 L 470,183 Z" style="stroke: rgb(83%,88%,89%); stroke-linecap: butt; stroke-width: 0.48;"/>
+			<text x="29.0976" y="180.0" style="font-family: Helvetica; font-size: 7.6px;fill: rgb(29%,38%,42%); stroke:none;" transform="translate(0,360) scale(1,-1)">4500</text>
+			<text x="72.26286666666668" y="23" style="font-family: Helvetica; font-size: 7.6px;fill: rgb(29%,38%,42%); stroke:none;" transform="translate(0,46) scale(1,-1)">-220</text>
+			<text x="127.99620000000003" y="23" style="font-family: Helvetica; font-size: 7.6px;fill: rgb(29%,38%,42%); stroke:none;" transform="translate(0,46) scale(1,-1)">-200</text>
+			<text x="183.7295333333333" y="23" style="font-family: Helvetica; font-size: 7.6px;fill: rgb(29%,38%,42%); stroke:none;" transform="translate(0,46) scale(1,-1)">-180</text>
+			<text x="239.46286666666666" y="23" style="font-family: Helvetica; font-size: 7.6px;fill: rgb(29%,38%,42%); stroke:none;" transform="translate(0,46) scale(1,-1)">-160</text>
+			<text x="295.1962" y="23" style="font-family: Helvetica; font-size: 7.6px;fill: rgb(29%,38%,42%); stroke:none;" transform="translate(0,46) scale(1,-1)">-140</text>
+			<text x="350.9295333333333" y="23" style="font-family: Helvetica; font-size: 7.6px;fill: rgb(29%,38%,42%); stroke:none;" transform="translate(0,46) scale(1,-1)">-120</text>
+			<text x="406.6628666666667" y="23" style="font-family: Helvetica; font-size: 7.6px;fill: rgb(29%,38%,42%); stroke:none;" transform="translate(0,46) scale(1,-1)">-100</text>
+			<text x="464.509" y="23" style="font-family: Helvetica; font-size: 7.6px;fill: rgb(29%,38%,42%); stroke:none;" transform="translate(0,46) scale(1,-1)">-80</text>
+			<path d="M 52,36 L 470,36 Z" style="stroke: rgb(8%,15%,20%); stroke-linecap: butt; stroke-width: 0.7;"/>
+			<path d="M 52,36 L 52,183 Z" style="stroke: rgb(8%,15%,20%); stroke-linecap: butt; stroke-width: 0.7;"/>
+			<text x="178.51999999999998" y="8" style="font-family: Helvetica; font-size: 8px;fill: rgb(8%,15%,20%); stroke:none;" transform="translate(0,16) scale(1,-1)">Expected-read difference (Read), 10-read bins</text>
+			<polyline points="65.93333 36.13067, 93.8 49.09933, 121.6667 128.9693, 149.5333 172.1873, 177.4 45.73467, 205.2667 36, 233.1333 36, 261 36, 288.8667 36, 316.7333 36, 344.6 36.45733, 372.4667 38.254, 400.3333 36.098, 428.2 73.07667, 456.0667 70.65933" style="stroke: rgb(4%,40%,45%); stroke-linecap: butt; stroke-width: 1.85; fill: None; fill-rule: evenodd;"/>
+			<polyline points="65.93333 36.196, 93.8 54.19533, 121.6667 144.1593, 149.5333 142.7547, 177.4 38.254, 205.2667 36, 233.1333 36, 261 36, 288.8667 36, 316.7333 36, 344.6 36.32667, 372.4667 38.646, 400.3333 36.26133, 428.2 108.03, 456.0667 51.84333" style="stroke: rgb(73%,30%,17%); stroke-linecap: butt; stroke-width: 1.85; fill: None; fill-rule: evenodd;"/>
+			<path d="M 52,197 L 65,197 Z" style="stroke: rgb(4%,40%,45%); stroke-linecap: butt; stroke-width: 2.2;"/>
+			<text x="69" y="194" style="font-family: Helvetica; font-size: 7.9px;fill: rgb(8%,15%,20%); stroke:none;" transform="translate(0,388) scale(1,-1)">S7</text>
+			<path d="M 189,197 L 202,197 Z" style="stroke: rgb(73%,30%,17%); stroke-linecap: butt; stroke-width: 2.2;"/>
+			<text x="206" y="194" style="font-family: Helvetica; font-size: 7.9px;fill: rgb(8%,15%,20%); stroke:none;" transform="translate(0,388) scale(1,-1)">S8</text>
+		</g>
+	</g>
+</svg>

@@ -1,0 +1,92 @@
+[
+  {
+    "id": "01",
+    "phase": "PMF 입력",
+    "reuse": "g2_definition_lock_windows_preflight_2026_11_24_attempt02/lock_packet",
+    "proof": "validated candidate ID and exact source hash"
+  },
+  {
+    "id": "02",
+    "phase": "PMF/CDF 생성·검증",
+    "reuse": "v1_candidate_prereq/pmf_loader.h; g1_freeze/generate_g1.c; lock_packet/generate_g2_revised_candidates.py",
+    "proof": "stored binary64 table, CDF with zero and boundary probe"
+  },
+  {
+    "id": "03",
+    "phase": "수학 사전 분석",
+    "reuse": "lock_packet/rebuild_freeze_math_check.py; Phase 2 distribution.py",
+    "proof": "support and moments, p0/p1 theoretical only"
+  },
+  {
+    "id": "04",
+    "phase": "모집단·규칙",
+    "reuse": "g2_tuning_section7_prep_v1/plan_section7.py; RULES_V1_IMMUTABLE.md",
+    "proof": "roster and pre-specified estimand, effective extension rule"
+  },
+  {
+    "id": "05",
+    "phase": "Seed namespace·충돌",
+    "reuse": "g2_definition_lock_windows_preflight_2026_11_24_attempt02/preflight_b.py",
+    "proof": "seed registry and collision proof; protected inputs remain external"
+  },
+  {
+    "id": "06",
+    "phase": "CRN",
+    "reuse": "g2_s7_prelaunch_v1/bind_commands.py; g2_s8_preparation_v1/bind_confirmation.py",
+    "proof": "paired argv and shared random source binding"
+  },
+  {
+    "id": "07",
+    "phase": "인코딩",
+    "reuse": "g2_s8_preparation_v1/encode_confirmation.py",
+    "proof": "success/failure receipts before next stage"
+  },
+  {
+    "id": "08",
+    "phase": "DNA 제약·payload",
+    "reuse": "g2_definition_lock_windows_preflight_2026_11_24_attempt02/preflight_a.py; encode_confirmation.py",
+    "proof": "hash-bound structure/constraints/audit"
+  },
+  {
+    "id": "09",
+    "phase": "Local 동일성·Global 적용",
+    "reuse": "preflight_a.py; encode_confirmation.py",
+    "proof": "matched local and distribution proof"
+  },
+  {
+    "id": "10",
+    "phase": "Pool",
+    "reuse": "g2_s8_preparation_v1/bind_confirmation.py:create_pool",
+    "proof": "paired pool ordering plus exclusions and hash"
+  },
+  {
+    "id": "11",
+    "phase": "실제 명령",
+    "reuse": "bind_commands.py; bind_confirmation.py",
+    "proof": "immutable typed argument vectors and command ledger"
+  },
+  {
+    "id": "12",
+    "phase": "Controller 연결",
+    "reuse": "g2_s7_production_v2/frozen_inputs.py; production_confirm.py:verified_corpus",
+    "proof": "all dependencies proved, independent review pending"
+  },
+  {
+    "id": "13",
+    "phase": "용량",
+    "reuse": "g2_s7_production_v2/capacity.py; g2_s7_readiness_v1/disk_readiness.py",
+    "proof": "measured same drive and predeclared ram/disk stop budgets"
+  },
+  {
+    "id": "14",
+    "phase": "사전검수",
+    "reuse": "g2_s8_preparation_v1/package_confirmation.py; g2_s7_production_v2/build_delta_package.py",
+    "proof": "scope-labeled manifest, paths/hashes, no performance execution"
+  },
+  {
+    "id": "15",
+    "phase": "사용자 승인 대기",
+    "reuse": "production.py / production_confirm.py: --approval, --approval-sha256",
+    "proof": "signed/authorized record bound to fresh exact plan, otherwise stop"
+  }
+]

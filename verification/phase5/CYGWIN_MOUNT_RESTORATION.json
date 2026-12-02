@@ -1,0 +1,26 @@
+{
+  "mounts": [
+    {
+      "cygwin_mount": "/usr/bin",
+      "mapped_to": "C:\\QBHLT_PHASE5_20261128_RESTORE\\cygwin\\bin",
+      "new_files": 411
+    },
+    {
+      "cygwin_mount": "/usr/lib",
+      "mapped_to": "C:\\QBHLT_PHASE5_20261128_RESTORE\\cygwin\\lib",
+      "new_files": 4831
+    }
+  ],
+  "probes": {
+    "cygwin_python": {
+      "rc": 0,
+      "stdout": "3.12.12 (main, Oct 11 2025, 11:03:47) [GCC 13.4.0]\n/usr/bin/python3.12.exe\n['/usr/lib/python312.zip', '/usr/lib/python3.12', '/usr/lib/python3.12/lib-dynload']\n",
+      "stderr": ""
+    },
+    "cygwin_gcc": {
+      "rc": 0,
+      "stdout": "gcc (GCC) 14.4.0\nCopyright (C) 2024 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+      "stderr": ""
+    }
+  }
+}

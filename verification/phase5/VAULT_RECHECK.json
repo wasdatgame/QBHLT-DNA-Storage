@@ -1,0 +1,9 @@
+{
+  "vault_integrity": "PASS",
+  "manifest_rows": 92243,
+  "objects_checked": 30868,
+  "bytes_checked": 1067400365,
+  "unresolved_source_rows": {},
+  "errors": [],
+  "restore_or_execution_test": "NOT_PERFORMED_PHASE4"
+}
